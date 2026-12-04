@@ -3,6 +3,8 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { scienceItems } from "./science-items.mjs";
 import { extraTopics } from "./extra-topics.mjs";
+import { curriculumTopics } from "./curriculum-topics.mjs";
+import { levelFor } from "./level-map.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
@@ -1116,9 +1118,10 @@ const baseItems = [
 ];
 
 /** @type {Item[]} */
-const items = [...baseItems, ...scienceItems, ...extraTopics];
+const items = [...baseItems, ...scienceItems, ...extraTopics, ...curriculumTopics];
 
 const header = `import { applyEnrichment } from "./enrichments";
+import type { Level } from "./levels";
 
 export type Category =
   | "생활가전"
@@ -1131,6 +1134,8 @@ export type Category =
   | "화학"
   | "지구과학";
 
+export type { Level };
+
 export type QuizQuestion = {
   question: string;
   options: [string, string, string, string];
@@ -1142,6 +1147,7 @@ export type Thing = {
   slug: string;
   name: string;
   category: Category;
+  level: Level;
   summary: string;
   steps: [string, string, string];
   everydayLink: string;
@@ -1177,10 +1183,12 @@ const body = items
       }`,
       )
       .join(",\n");
+    const level = levelFor(t.slug);
     return `  {
     slug: ${JSON.stringify(t.slug)},
     name: ${JSON.stringify(t.name)},
     category: ${JSON.stringify(t.category)},
+    level: ${JSON.stringify(level)},
     summary: ${JSON.stringify(t.summary)},
     steps: ${JSON.stringify(t.steps)},
     everydayLink: ${JSON.stringify(t.everydayLink)},
@@ -1207,6 +1215,10 @@ export function getAllThings(): Thing[] {
 
 export function getAllSlugs(): string[] {
   return things.map((t) => t.slug);
+}
+
+export function getThingsByLevel(level: Level): Thing[] {
+  return getAllThings().filter((t) => t.level === level);
 }
 `;
 

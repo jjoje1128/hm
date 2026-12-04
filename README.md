@@ -1,7 +1,6 @@
-# 원리탐험
+# 손안의 박물관
 
-일상 속 사물과 자연 현상의 원리를, 수식 없이 사진·도해·쉬운 설명으로 알아보는 학습 웹앱입니다.  
-가전·전자부터 생물·화학·지구과학까지 주제별 슬라이드쇼로 탐험할 수 있습니다.
+초·중·고·대학 난이도로 나누어, 일상과 교육과정의 과학 원리를 사진·도해·쉬운 설명으로 탐험하는 학습 웹앱입니다.
 
 ## 실행 방법
 
@@ -12,8 +11,6 @@ npm run dev
 
 브라우저에서 [http://localhost:3456](http://localhost:3456) 을 엽니다.
 
-프로덕션 빌드:
-
 ```bash
 npm run build
 npm start
@@ -21,11 +18,17 @@ npm start
 
 ## 사용 방법
 
-1. 홈에서 주제를 검색·필터하거나 카드를 고릅니다.
-2. 각 주제는 소개 → 3단계 설명 → 일상 연결 → 도해 → 퀴즈 → 추천 주제 슬라이드입니다.
-3. 슬라이드마다 다른 Wikimedia 사진을 보여 줍니다. 좌우 화살표·스와이프로 넘길 수 있습니다.
+1. 왼쪽(모바일에서는 상단)에서 **초등학교 / 중학교 / 고등학교 / 대학교** 난이도를 고릅니다.
+2. 주제 카드를 열어 슬라이드를 넘깁니다. 사진은 위쪽 칸에 전체가 보이고, 설명은 아래 칸에 따로 있습니다.
+3. 퀴즈와 추천 주제로 이어서 탐험할 수 있습니다.
+
+## 주제 데이터
+
+- `scripts/generate-things.mjs` — 주제 생성
+- `scripts/curriculum-topics.mjs` — 2022 개정 과학과 교육과정 보충 주제
+- `scripts/level-map.mjs` — 난이도 배치
+- `scripts/fetch-galleries.mjs` — 슬라이드용 Wikimedia 사진 수집
 
 ## 기술 스택
 
-- Next.js (App Router) · TypeScript · Tailwind CSS
-- 이미지는 Wikimedia Commons / Wikipedia 자료를 사용합니다.
+Next.js (App Router) · TypeScript · Tailwind CSS

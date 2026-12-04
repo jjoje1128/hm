@@ -17,11 +17,11 @@ const body = Noto_Sans_KR({
 
 export const metadata: Metadata = {
   title: {
-    default: "원리탐험",
-    template: "%s · 원리탐험",
+    default: "손안의 박물관",
+    template: "%s · 손안의 박물관",
   },
   description:
-    "수식 없이 도해와 쉬운 설명으로 배우는 사물의 작동원리. 퀴즈로 이해를 확인해 보세요.",
+    "초·중·고·대학 수준으로 나누어, 사진과 도해로 과학 원리를 탐험하는 손안의 박물관.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -38,11 +38,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
         <Header />
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
           {children}
         </main>
         <footer className="border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-          원리탐험 · 도해로 배우는 작동원리
+          손안의 박물관 · 사진과 도해로 배우는 과학 원리
         </footer>
       </body>
     </html>

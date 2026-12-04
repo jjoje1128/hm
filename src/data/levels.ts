@@ -1,0 +1,39 @@
+export type Level = "elementary" | "middle" | "high" | "university";
+
+export type LevelMeta = {
+  id: Level;
+  label: string;
+  short: string;
+  description: string;
+};
+
+export const LEVELS: LevelMeta[] = [
+  {
+    id: "elementary",
+    label: "초등학교",
+    short: "초등",
+    description: "관찰·생활 속 현상 중심으로 원리의 첫 감을 잡아요.",
+  },
+  {
+    id: "middle",
+    label: "중학교",
+    short: "중등",
+    description: "힘·물질·생명·지구를 개념과 실험으로 이어 가요.",
+  },
+  {
+    id: "high",
+    label: "고등학교",
+    short: "고등",
+    description: "통합과학·선택 과목 수준의 원리와 모델을 다뤄요.",
+  },
+  {
+    id: "university",
+    label: "대학교",
+    short: "대학",
+    description: "전공 입문 수준의 모델과 정량적 사고를 소개해요.",
+  },
+];
+
+export function getLevelMeta(id: Level): LevelMeta {
+  return LEVELS.find((l) => l.id === id) ?? LEVELS[0];
+}

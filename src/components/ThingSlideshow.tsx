@@ -7,6 +7,7 @@ import PrincipleFigure from "@/components/PrincipleFigure";
 import Quiz from "@/components/Quiz";
 import type { ThingGallery, ThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
+import { getLevelMeta } from "@/data/levels";
 import { getRelated } from "@/data/relations";
 import { getThingImage } from "@/data/thing-images";
 import { getThingBySlug } from "@/data/things";
@@ -19,10 +20,23 @@ type Slide =
       body: string;
       badge?: string;
       photoIndex: number;
+      photoHint: string;
     }
-  | { kind: "figure"; photoIndex: number }
-  | { kind: "quiz"; photoIndex: number }
-  | { kind: "related"; photoIndex: number };
+  | {
+      kind: "figure";
+      photoIndex: number;
+      photoHint: string;
+    }
+  | {
+      kind: "quiz";
+      photoIndex: number;
+      photoHint: string;
+    }
+  | {
+      kind: "related";
+      photoIndex: number;
+      photoHint: string;
+    };
 
 const STEP_LABELS = ["쉬운 설명", "원리 이해하기", "더 깊이 보기"] as const;
 
@@ -49,6 +63,7 @@ export default function ThingSlideshow({
   thing: Thing;
   gallery?: ThingGallery;
 }) {
+  const level = getLevelMeta(thing.level);
   const related = useMemo(() => {
     return getRelated(thing.slug, 4)
       .map((r) => {
@@ -71,8 +86,9 @@ export default function ThingSlideshow({
         label: "소개",
         title: thing.name,
         body: thing.summary,
-        badge: thing.category,
+        badge: `${thing.category} · ${level.label}`,
         photoIndex: 0,
+        photoHint: `${thing.name}의 대표 모습`,
       },
       ...thing.steps.map((body, i) => ({
         kind: "caption" as const,
@@ -81,6 +97,7 @@ export default function ThingSlideshow({
         body,
         badge: thing.captions[i],
         photoIndex: i + 1,
+        photoHint: thing.captions[i],
       })),
       {
         kind: "caption",
@@ -88,13 +105,28 @@ export default function ThingSlideshow({
         title: "일상 속 연결고리",
         body: thing.everydayLink,
         photoIndex: 4,
+        photoHint: "일상에서 만나는 장면",
       },
-      { kind: "figure", photoIndex: 5 },
-      { kind: "quiz", photoIndex: 6 },
+      {
+        kind: "figure",
+        photoIndex: 5,
+        photoHint: "원리를 한눈에 보는 도해용 장면",
+      },
+      {
+        kind: "quiz",
+        photoIndex: 6,
+        photoHint: "이해 확인을 돕는 장면",
+      },
     ];
-    if (related.length > 0) list.push({ kind: "related", photoIndex: 7 });
+    if (related.length > 0) {
+      list.push({
+        kind: "related",
+        photoIndex: 7,
+        photoHint: "이어지는 탐험 주제",
+      });
+    }
     return list;
-  }, [thing, related.length]);
+  }, [thing, related.length, level.label]);
 
   const [index, setIndex] = useState(0);
   const total = slides.length;
@@ -129,8 +161,15 @@ export default function ThingSlideshow({
 
   const [touchX, setTouchX] = useState<number | null>(null);
   const isSvg = photo?.src.toLowerCase().endsWith(".svg") ?? false;
-  const isContentHeavy =
-    slide.kind === "figure" || slide.kind === "quiz" || slide.kind === "related";
+
+  const slideLabel =
+    slide.kind === "caption"
+      ? slide.label
+      : slide.kind === "figure"
+        ? "원리 도해"
+        : slide.kind === "quiz"
+          ? "퀴즈"
+          : "추천 주제";
 
   return (
     <div className="space-y-4">
@@ -142,15 +181,12 @@ export default function ThingSlideshow({
           ← 목록으로
         </Link>
         <p className="text-sm text-slate-500 dark:text-slate-400">
-          슬라이드 {index + 1} / {total}
-          {gallery?.slides && gallery.slides.length > 1
-            ? ` · 사진 ${gallery.slides.length}장`
-            : ""}
+          {level.short} · 슬라이드 {index + 1}/{total}
         </p>
       </div>
 
       <div
-        className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-slate-900 shadow-lg dark:border-slate-700"
+        className="overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-lg dark:border-slate-700 dark:bg-slate-950"
         onTouchStart={(e) => setTouchX(e.changedTouches[0]?.clientX ?? null)}
         onTouchEnd={(e) => {
           if (touchX == null) return;
@@ -159,138 +195,121 @@ export default function ThingSlideshow({
           setTouchX(null);
         }}
       >
-        <div
-          className={`relative w-full ${isContentHeavy ? "min-h-[70vh]" : "aspect-[4/5] sm:aspect-[16/10] sm:min-h-[420px]"}`}
-        >
+        <div className="relative aspect-[16/10] w-full bg-slate-100 dark:bg-slate-900 sm:aspect-[2/1]">
           {photo ? (
             <Image
               key={photo.src}
               src={photo.src}
-              alt={photo.alt}
+              alt={photo.alt || slide.photoHint}
               fill
               priority={index === 0}
               unoptimized={isSvg}
-              className={`object-cover transition duration-500 ${isContentHeavy ? "opacity-35 blur-[1px]" : "opacity-100"}`}
+              className="object-contain p-1 sm:p-2"
               sizes="(max-width: 768px) 100vw, 960px"
             />
           ) : (
-            <div className="absolute inset-0 bg-gradient-to-br from-slate-700 to-teal-900" />
+            <div className="absolute inset-0 bg-gradient-to-br from-slate-200 to-teal-100 dark:from-slate-800 dark:to-teal-950" />
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/20" />
+        </div>
 
-          <div className="absolute left-4 right-4 top-4 z-10 flex items-start justify-between gap-3">
-            <span className="rounded-full bg-black/45 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
-              {slide.kind === "caption"
-                ? slide.label
-                : slide.kind === "figure"
-                  ? "원리 도해"
-                  : slide.kind === "quiz"
-                    ? "퀴즈"
-                    : "추천 주제"}
+        <div className="space-y-3 border-t border-slate-200 bg-white px-4 py-4 dark:border-slate-800 dark:bg-slate-950 sm:px-5 sm:py-5">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800 dark:bg-teal-950 dark:text-teal-200">
+              {slideLabel}
             </span>
+            {slide.kind === "caption" && slide.badge && (
+              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                {slide.badge}
+              </span>
+            )}
             {photo && (
-              <span className="max-w-[50%] truncate rounded-full bg-black/35 px-3 py-1 text-[10px] text-white/80 backdrop-blur">
-                {photo.credit}
+              <span className="ml-auto max-w-full truncate text-[11px] text-slate-400">
+                {photo.credit} · {slide.photoHint}
               </span>
             )}
           </div>
 
           {slide.kind === "caption" && (
-            <div className="absolute inset-x-0 bottom-0 z-10 p-4 sm:p-6">
-              <div className="rounded-2xl bg-black/55 p-4 text-white shadow-xl backdrop-blur-md sm:p-5">
-                {slide.badge && (
-                  <p className="mb-2 text-xs font-medium text-teal-200">
-                    {slide.badge}
-                  </p>
-                )}
-                <h2 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
-                  {slide.title}
-                </h2>
-                <p className="mt-3 max-h-[40vh] overflow-y-auto text-[15px] leading-7 text-white/95 sm:text-base">
-                  {slide.body}
-                </p>
-              </div>
+            <div>
+              <h2 className="font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+                {slide.title}
+              </h2>
+              <p className="mt-3 text-[15px] leading-7 text-slate-700 dark:text-slate-200 sm:text-base">
+                {slide.body}
+              </p>
             </div>
           )}
 
           {slide.kind === "figure" && (
-            <div className="absolute inset-0 z-10 overflow-y-auto p-4 pt-14 sm:p-6 sm:pt-16">
-              <div className="mx-auto max-w-3xl rounded-2xl bg-white/95 p-4 shadow-xl dark:bg-slate-950/95 sm:p-5">
-                <h2 className="mb-1 font-display text-xl font-bold text-slate-900 dark:text-white">
-                  원리 도해
-                </h2>
-                <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">
-                  번호는 앞 슬라이드의 1·2·3단계와 같아요.
-                </p>
-                <PrincipleFigure thing={thing} />
-              </div>
+            <div>
+              <h2 className="mb-1 font-display text-xl font-bold text-slate-900 dark:text-white">
+                원리 도해
+              </h2>
+              <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">
+                번호는 앞 슬라이드의 1·2·3단계와 같아요.
+              </p>
+              <PrincipleFigure thing={thing} />
             </div>
           )}
 
           {slide.kind === "quiz" && (
-            <div className="absolute inset-0 z-10 overflow-y-auto p-4 pt-14 sm:p-6 sm:pt-16">
-              <div className="mx-auto max-w-3xl rounded-2xl bg-white/95 p-4 shadow-xl dark:bg-slate-950/95 sm:p-5">
-                <Quiz questions={thing.quiz} thingSlug={thing.slug} />
-              </div>
-            </div>
+            <Quiz questions={thing.quiz} thingSlug={thing.slug} />
           )}
 
           {slide.kind === "related" && (
-            <div className="absolute inset-0 z-10 overflow-y-auto p-4 pt-14 sm:p-6 sm:pt-16">
-              <div className="mx-auto max-w-3xl space-y-4 rounded-2xl bg-white/95 p-4 shadow-xl dark:bg-slate-950/95 sm:p-5">
-                <div>
-                  <h2 className="font-display text-xl font-bold text-slate-900 dark:text-white">
-                    추천 주제
-                  </h2>
-                  <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-                    이 원리와 이어지는 주제로 계속 탐험해 보세요.
-                  </p>
-                </div>
-                <ul className="grid gap-3 sm:grid-cols-2">
-                  {related.map((r) => {
-                    const img = r.image;
-                    const svg = img?.src.toLowerCase().endsWith(".svg");
-                    return (
-                      <li key={r.slug}>
-                        <Link
-                          href={`/things/${r.slug}`}
-                          className="flex gap-3 overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-teal-400 dark:border-slate-700 dark:bg-slate-900"
-                        >
-                          <div className="relative h-20 w-24 shrink-0 bg-slate-100 dark:bg-slate-800">
-                            {img && (
-                              <Image
-                                src={img.src}
-                                alt={img.alt}
-                                fill
-                                unoptimized={svg}
-                                className="object-cover"
-                                sizes="96px"
-                              />
-                            )}
-                          </div>
-                          <div className="min-w-0 py-2 pr-2">
-                            <p className="font-display font-bold text-slate-900 dark:text-white">
-                              {r.thing.name}
-                            </p>
-                            <p className="mt-1 line-clamp-2 text-xs text-slate-500 dark:text-slate-400">
-                              {r.reason}
-                            </p>
-                          </div>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
+            <div className="space-y-4">
+              <div>
+                <h2 className="font-display text-xl font-bold text-slate-900 dark:text-white">
+                  추천 주제
+                </h2>
+                <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                  이 원리와 이어지는 주제로 계속 탐험해 보세요.
+                </p>
               </div>
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {related.map((r) => {
+                  const img = r.image;
+                  const svg = img?.src.toLowerCase().endsWith(".svg");
+                  return (
+                    <li key={r.slug}>
+                      <Link
+                        href={`/things/${r.slug}`}
+                        className="flex gap-3 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 transition hover:border-teal-400 dark:border-slate-700 dark:bg-slate-900"
+                      >
+                        <div className="relative h-20 w-24 shrink-0 bg-slate-100 dark:bg-slate-800">
+                          {img && (
+                            <Image
+                              src={img.src}
+                              alt={img.alt}
+                              fill
+                              unoptimized={svg}
+                              className="object-cover"
+                              sizes="96px"
+                            />
+                          )}
+                        </div>
+                        <div className="min-w-0 py-2 pr-2">
+                          <p className="font-display font-bold text-slate-900 dark:text-white">
+                            {r.thing.name}
+                          </p>
+                          <p className="mt-1 line-clamp-2 text-xs text-slate-500 dark:text-slate-400">
+                            {r.reason}
+                          </p>
+                        </div>
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
           )}
         </div>
 
-        <div className="flex items-center justify-between gap-3 border-t border-white/10 bg-slate-950/95 px-3 py-3 sm:px-4">
+        <div className="flex items-center justify-between gap-3 border-t border-slate-200 bg-slate-50 px-3 py-3 dark:border-slate-800 dark:bg-slate-900/80 sm:px-4">
           <button
             type="button"
             onClick={() => go(index - 1)}
-            className="rounded-xl bg-white/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/20 disabled:opacity-30"
+            className="rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-100 disabled:opacity-30 dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700"
             disabled={index === 0}
           >
             이전
@@ -305,8 +324,8 @@ export default function ThingSlideshow({
                 onClick={() => setIndex(i)}
                 className={`h-2.5 rounded-full transition ${
                   i === index
-                    ? "w-6 bg-teal-400"
-                    : "w-2.5 bg-white/30 hover:bg-white/50"
+                    ? "w-6 bg-teal-500"
+                    : "w-2.5 bg-slate-300 hover:bg-slate-400 dark:bg-slate-600"
                 }`}
               />
             ))}
@@ -315,7 +334,7 @@ export default function ThingSlideshow({
           <button
             type="button"
             onClick={() => go(index + 1)}
-            className="rounded-xl bg-teal-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-teal-400 disabled:opacity-30"
+            className="rounded-xl bg-teal-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-teal-500 disabled:opacity-30"
             disabled={index === total - 1}
           >
             {index === total - 1 ? "끝" : "다음"}
@@ -324,8 +343,8 @@ export default function ThingSlideshow({
       </div>
 
       <p className="text-center text-xs text-slate-500 dark:text-slate-400">
-        좌우 화살표 키 · 스와이프로도 넘길 수 있어요. 슬라이드마다 다른 사진을
-        보여 줍니다.
+        사진은 위쪽 칸에 전체를 보여 주고, 설명은 아래 칸에 따로 둡니다. 좌우
+        화살표·스와이프로 넘길 수 있어요.
       </p>
     </div>
   );
