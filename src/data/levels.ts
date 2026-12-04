@@ -30,7 +30,7 @@ export const LEVELS: LevelMeta[] = [
     id: "university",
     label: "대학교",
     short: "대학",
-    description: "물리학·전자기학·열역학처럼 학문(전공) 단위로 큰 지도를 보여 줘요.",
+    description: "자연과학대학·공과대학 이공계에서 배우는 학문(전공·핵심 과목) 단위를 소개해요.",
   },
 ];
 

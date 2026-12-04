@@ -4,6 +4,7 @@ import { dirname, join } from "node:path";
 import { scienceItems } from "./science-items.mjs";
 import { extraTopics } from "./extra-topics.mjs";
 import { curriculumTopics } from "./curriculum-topics.mjs";
+import { universityFields } from "./university-fields.mjs";
 import { levelFor } from "./level-map.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -1118,7 +1119,13 @@ const baseItems = [
 ];
 
 /** @type {Item[]} */
-const items = [...baseItems, ...scienceItems, ...extraTopics, ...curriculumTopics];
+const items = [
+  ...baseItems,
+  ...scienceItems,
+  ...extraTopics,
+  ...curriculumTopics,
+  ...universityFields,
+];
 
 const header = `import { applyEnrichment } from "./enrichments";
 import type { Level } from "./levels";

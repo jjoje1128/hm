@@ -164,15 +164,41 @@ const TITLES = {
   "molecular-biology": ["Molecular biology", "Central dogma of molecular biology"],
   "fluid-dynamics": ["Fluid dynamics", "Bernoulli's principle"],
   "semiconductor-physics": ["Semiconductor", "P–n junction", "Band gap"],
-  physics: ["Physics", "Isaac Newton", "Laboratory"],
+  physics: ["Physics", "Laboratory", "Particle physics"],
   electromagnetism: ["Electromagnetism", "Maxwell's equations", "Electromagnetic radiation"],
-  "classical-mechanics": ["Classical mechanics", "Newton's laws of motion"],
-  "quantum-mechanics": ["Quantum mechanics", "Schrödinger equation", "Wave function"],
+  "classical-mechanics": ["Classical mechanics", "Newton's laws of motion", "Pendulum"],
+  "quantum-mechanics": ["Quantum mechanics", "Wave function", "Atomic orbital"],
   "chemistry-field": ["Chemistry", "Chemical laboratory", "Periodic table"],
   "biology-field": ["Biology", "Cell biology", "Ecology"],
   "earth-science-field": ["Earth science", "Geology", "Meteorology"],
   astronomy: ["Astronomy", "Telescope", "Observatory"],
+  mathematics: ["Mathematics", "Geometry", "Calculus"],
+  statistics: ["Statistics", "Normal distribution", "Histogram"],
+  biochemistry: ["Biochemistry", "Enzyme", "Metabolism"],
+  oceanography: ["Oceanography", "Ocean current", "Phytoplankton"],
+  "mechanical-engineering": ["Mechanical engineering", "Gear", "Internal combustion engine"],
+  "electrical-engineering": ["Electrical engineering", "Electronic circuit", "Transformer"],
+  "chemical-engineering": ["Chemical engineering", "Distillation", "Chemical reactor"],
+  "civil-engineering": ["Civil engineering", "Bridge", "Dam"],
+  "materials-science": ["Materials science", "Crystal structure", "Alloy"],
+  "computer-science": ["Computer science", "Algorithm", "Central processing unit"],
+  "industrial-engineering": ["Industrial engineering", "Assembly line", "Operations research"],
+  "aerospace-engineering": ["Aerospace engineering", "Jet engine", "Rocket"],
+  "naval-architecture": ["Naval architecture", "Ship", "Hull (watercraft)"],
+  "architectural-engineering": ["Architectural engineering", "Building", "HVAC"],
+  "environmental-engineering": ["Environmental engineering", "Water treatment", "Air pollution"],
+  "nuclear-engineering": ["Nuclear engineering", "Nuclear reactor", "Nuclear fission"],
+  "energy-resources": ["Energy development", "Petroleum", "Geothermal energy"],
+  "biomedical-engineering": ["Biomedical engineering", "Medical imaging", "Prosthesis"],
+  "semiconductor-engineering": ["Semiconductor device fabrication", "Integrated circuit", "Wafer (electronics)"],
+  "artificial-intelligence": ["Artificial intelligence", "Neural network (machine learning)", "Machine learning"],
 };
+
+function looksLikePerson(src = "") {
+  return /(portrait|bust|statue|einstein|newton|maxwell|galileo|darwin|mendel|faraday|planck|bohr|feynman|hawking|tesla|edison|aristotle|archimedes|curie|pasteur|by_[a-z]|portrait_of)/i.test(
+    src,
+  );
+}
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
@@ -306,8 +332,20 @@ for (const slug of slugs) {
     console.log("err", slug, e.message);
   }
 
-  const list = uniq(collected).slice(0, 8);
-  if (list.length === 0) {
+  const unique = uniq(collected);
+  const people = unique.filter((s) => looksLikePerson(s));
+  const concepts = unique.filter((s) => !looksLikePerson(s));
+  // 소개에만 인물 허용, 나머지는 개념 사진
+  const list = [
+    ...(people[0] ? [people[0]] : []),
+    ...concepts,
+  ]
+    .filter((s, i, arr) => arr.indexOf(s) === i)
+    .slice(0, 8);
+  // 개념만으로도 충분하면 인물 없이도 OK
+  const finalList =
+    concepts.length >= 4 ? [concepts[0], ...concepts.slice(1)].slice(0, 8) : list;
+  if (finalList.length === 0) {
     console.log("empty", slug);
     continue;
   }
@@ -320,8 +358,8 @@ for (const slug of slugs) {
   });
 
   galleries[slug] = {
-    cover: mk(list[0], 0),
-    slides: list.map((src, i) => mk(src, i)),
+    cover: mk(finalList[0], 0),
+    slides: finalList.map((src, i) => mk(src, i)),
   };
   done++;
   console.log(`${done}/${slugs.length} ${slug} x${list.length}`);
