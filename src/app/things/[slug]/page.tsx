@@ -2,7 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PrincipleFigure from "@/components/PrincipleFigure";
 import Quiz from "@/components/Quiz";
-import StepAccordion from "@/components/StepAccordion";
+import RelatedTopics from "@/components/RelatedTopics";
+import StepGuide from "@/components/StepGuide";
 import ThingPhoto from "@/components/ThingPhoto";
 import { getThingImage } from "@/data/thing-images";
 import { getAllSlugs, getThingBySlug } from "@/data/things";
@@ -71,6 +72,19 @@ export default async function ThingDetailPage({
         </section>
       )}
 
+      <section className="space-y-3" aria-labelledby="steps-heading">
+        <h2
+          id="steps-heading"
+          className="text-xl font-bold text-slate-800 dark:text-slate-100"
+        >
+          단계별 설명
+        </h2>
+        <p className="text-sm text-slate-500 dark:text-slate-400">
+          위에서 아래로, 쉬운 말 → 원리 → 조금 더 깊게 이어집니다.
+        </p>
+        <StepGuide steps={thing.steps} />
+      </section>
+
       <section className="space-y-3" aria-labelledby="figure-heading">
         <h2
           id="figure-heading"
@@ -79,19 +93,10 @@ export default async function ThingDetailPage({
           원리 도해
         </h2>
         <p className="text-sm text-slate-500 dark:text-slate-400">
-          번호가 붙은 그림을 보며 구조를 먼저 파악해 보세요.
+          아래 번호(1·2·3)는 바로 위 설명의 단계와 맞춰 두었어요. 그림을 가리키며
+          다시 읽어 보세요.
         </p>
         <PrincipleFigure thing={thing} />
-      </section>
-
-      <section className="space-y-3" aria-labelledby="steps-heading">
-        <h2
-          id="steps-heading"
-          className="text-xl font-bold text-slate-800 dark:text-slate-100"
-        >
-          단계별 설명
-        </h2>
-        <StepAccordion steps={thing.steps} />
       </section>
 
       <section
@@ -108,6 +113,8 @@ export default async function ThingDetailPage({
           {thing.everydayLink}
         </p>
       </section>
+
+      <RelatedTopics slug={thing.slug} />
 
       <Quiz questions={thing.quiz} thingSlug={thing.slug} />
     </article>

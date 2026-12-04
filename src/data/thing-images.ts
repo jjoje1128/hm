@@ -454,6 +454,126 @@ export const thingImages: Record<string, ThingImage> = {
     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Geodynamo_Between_Reversals.gif",
     "alt": "지구 자기장 관련 사진",
     "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "state-change": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Phase_change_-_en.svg",
+    "alt": "상태 변화 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "friction": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Friction_Animation_2_Blocks.gif",
+    "alt": "마찰 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "pressure": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Pressure_exerted_by_collisions.svg",
+    "alt": "압력 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "eye-vision": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Human_eye_with_blood_vessels.jpg",
+    "alt": "눈의 시각 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "mitosis": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Animal_cell_cycle-en.svg",
+    "alt": "체세포 분열 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "transpiration": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Transpiration_Overview.svg",
+    "alt": "증산 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "fermentation": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Phylogenetic_tree_of_bacteria_and_archaea%2C_highlighting_those_that_carry_out_fermentation.png",
+    "alt": "발효 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "vaccine": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Smallpox_vaccine.jpg",
+    "alt": "백신 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "neutralization": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Titolazione.gif",
+    "alt": "중화 반응 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "rainbow": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Double-alaskan-rainbow.jpg",
+    "alt": "무지개 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "aurora": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
+    "alt": "오로라 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "typhoon": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sinlaku_2026-04-12_2100z.png",
+    "alt": "태풍 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "fossil": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fossil_Diversity.png",
+    "alt": "화석 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "erosion": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Eroding_rill_in_field_in_eastern_Germany.jpg",
+    "alt": "침식과 풍화 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "heat-transfer": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Convection-snapshot.png",
+    "alt": "열의 이동 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "reflection": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg",
+    "alt": "빛의 반사 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "buoyancy": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Buoyancy.svg",
+    "alt": "부력 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "sound-wave": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Thoth08BigasDrumEvansChalmette.jpg",
+    "alt": "소리(음파) 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "ecosystem": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+    "alt": "생태계 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "pH-scale": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/PH_scale_3.jpg",
+    "alt": "pH 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "diffusion": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Diffusion.svg",
+    "alt": "확산 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "carbon-cycle": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Carbon_cycle.jpg",
+    "alt": "탄소 순환 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "inertia": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Poids_fonte_2_kg_00.jpg",
+    "alt": "관성 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
+  },
+  "density": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Alcoholmeter.jpg",
+    "alt": "밀도 관련 사진",
+    "credit": "Wikipedia / Wikimedia Commons"
   }
 };
 

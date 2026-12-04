@@ -2,6 +2,7 @@ import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { scienceItems } from "./science-items.mjs";
+import { extraTopics } from "./extra-topics.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
@@ -1115,9 +1116,11 @@ const baseItems = [
 ];
 
 /** @type {Item[]} */
-const items = [...baseItems, ...scienceItems];
+const items = [...baseItems, ...scienceItems, ...extraTopics];
 
-const header = `export type Category =
+const header = `import { applyEnrichment } from "./enrichments";
+
+export type Category =
   | "생활가전"
   | "전자·반도체"
   | "에너지"
@@ -1194,7 +1197,12 @@ const footer = `
 ];
 
 export function getThingBySlug(slug: string): Thing | undefined {
-  return things.find((t) => t.slug === slug);
+  const raw = things.find((t) => t.slug === slug);
+  return raw ? applyEnrichment(raw) : undefined;
+}
+
+export function getAllThings(): Thing[] {
+  return things.map((t) => applyEnrichment(t));
 }
 
 export function getAllSlugs(): string[] {
