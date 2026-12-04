@@ -1130,7 +1130,8 @@ const items = [
 const header = `import { applyEnrichment } from "./enrichments";
 import type { Level } from "./levels";
 
-export type Category =
+/** 초·중·고 주제 카테고리. 대학은 학과명 문자열을 그대로 씁니다. */
+export type SchoolCategory =
   | "생활가전"
   | "전자·반도체"
   | "에너지"
@@ -1140,6 +1141,8 @@ export type Category =
   | "생물"
   | "화학"
   | "지구과학";
+
+export type Category = SchoolCategory | string;
 
 export type { Level };
 
@@ -1160,10 +1163,11 @@ export type Thing = {
   everydayLink: string;
   figure: string;
   captions: [string, string, string];
-  quiz: [QuizQuestion, QuizQuestion, QuizQuestion];
+  /** 대학 학문 소개에는 퀴즈를 두지 않습니다. */
+  quiz?: [QuizQuestion, QuizQuestion, QuizQuestion];
 };
 
-export const CATEGORIES: Category[] = [
+export const CATEGORIES: SchoolCategory[] = [
   "생활가전",
   "전자·반도체",
   "에너지",
@@ -1180,17 +1184,25 @@ export const things: Thing[] = [
 
 const body = items
   .map((t) => {
-    const quiz = t.quiz
-      .map(
-        (q) => `      {
+    const level = levelFor(t.slug);
+    const hasQuiz =
+      level !== "university" &&
+      Array.isArray(t.quiz) &&
+      t.quiz.length === 3;
+    const quizBlock = hasQuiz
+      ? `quiz: [
+${t.quiz
+  .map(
+    (q) => `      {
         question: ${JSON.stringify(q.q)},
         options: ${JSON.stringify(q.options)},
         answerIndex: ${q.a},
         explanation: ${JSON.stringify(q.e)},
       }`,
-      )
-      .join(",\n");
-    const level = levelFor(t.slug);
+  )
+  .join(",\n")}
+    ],`
+      : "";
     return `  {
     slug: ${JSON.stringify(t.slug)},
     name: ${JSON.stringify(t.name)},
@@ -1201,9 +1213,7 @@ const body = items
     everydayLink: ${JSON.stringify(t.everydayLink)},
     figure: ${JSON.stringify(t.figure)},
     captions: ${JSON.stringify(t.captions)},
-    quiz: [
-${quiz}
-    ],
+    ${quizBlock}
   }`;
   })
   .join(",\n");

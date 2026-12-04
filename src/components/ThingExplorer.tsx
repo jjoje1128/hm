@@ -7,16 +7,30 @@ import MuseumDirectory from "@/components/MuseumDirectory";
 import { LEVELS, type Level } from "@/data/levels";
 import { museums } from "@/data/museums";
 import { getThingImage } from "@/data/thing-images";
-import { CATEGORIES, type Category, type Thing } from "@/data/things";
+import { CATEGORIES, type Thing } from "@/data/things";
 
 type SidebarTab = Level | "museums";
 
 export default function ThingExplorer({ things }: { things: Thing[] }) {
   const [tab, setTab] = useState<SidebarTab>("elementary");
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<Category | "전체">("전체");
+  const [category, setCategory] = useState<string>("전체");
 
   const level = tab === "museums" ? null : tab;
+
+  const categoryOptions = useMemo(() => {
+    if (!level) return [] as string[];
+    if (level === "university") {
+      return [
+        ...new Set(
+          things.filter((t) => t.level === "university").map((t) => t.category),
+        ),
+      ].sort((a, b) => a.localeCompare(b, "ko"));
+    }
+    return CATEGORIES.filter((c) =>
+      things.some((t) => t.level === level && t.category === c),
+    );
+  }, [things, level]);
 
   const filtered = useMemo(() => {
     if (!level) return [];
@@ -27,7 +41,8 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
       const matchQuery =
         !q ||
         t.name.toLowerCase().includes(q) ||
-        t.summary.toLowerCase().includes(q);
+        t.summary.toLowerCase().includes(q) ||
+        t.category.toLowerCase().includes(q);
       return matchLevel && matchCat && matchQuery;
     });
   }, [things, level, query, category]);
@@ -157,7 +172,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
               >
                 전체
               </button>
-              {CATEGORIES.map((c) => (
+              {categoryOptions.map((c) => (
                 <button
                   key={c}
                   type="button"
@@ -175,7 +190,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
 
             {filtered.length === 0 ? (
               <p className="rounded-2xl border border-dashed border-slate-300 bg-white/50 px-4 py-10 text-center text-sm text-slate-500 dark:border-slate-700 dark:bg-slate-900/40 dark:text-slate-400">
-                검색 결과가 없어요. 다른 난이도·이름·카테고리를 시도해 보세요.
+                검색 결과가 없어요. 다른 난이도·이름·학과를 시도해 보세요.
               </p>
             ) : (
               <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">

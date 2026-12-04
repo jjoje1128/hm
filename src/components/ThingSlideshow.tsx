@@ -101,16 +101,19 @@ export default function ThingSlideshow({
         photoIndex: 4,
         photoHint: "일상에서 만나는 장면",
       },
-      {
+    ];
+    // 대학 학문 소개에는 퀴즈를 넣지 않습니다.
+    if (thing.level !== "university" && thing.quiz?.length === 3) {
+      list.push({
         kind: "quiz",
         photoIndex: 5,
         photoHint: "이해 확인을 돕는 장면",
-      },
-    ];
+      });
+    }
     if (related.length > 0) {
       list.push({
         kind: "related",
-        photoIndex: 6,
+        photoIndex: list.length,
         photoHint: "이어지는 탐험 주제",
       });
     }
@@ -227,7 +230,7 @@ export default function ThingSlideshow({
             </div>
           )}
 
-          {slide.kind === "quiz" && (
+          {slide.kind === "quiz" && thing.quiz && (
             <Quiz questions={thing.quiz} thingSlug={thing.slug} />
           )}
 

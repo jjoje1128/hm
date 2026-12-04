@@ -30,7 +30,7 @@ export const LEVELS: LevelMeta[] = [
     id: "university",
     label: "대학교",
     short: "대학",
-    description: "자연과학대학·공과대학 이공계에서 배우는 학문(전공·핵심 과목) 단위를 소개해요.",
+    description: "자연과학·공과대학 학과별로 학문 소개를 살펴요. 퀴즈 없이 개념만 따라가 보세요.",
   },
 ];
 
