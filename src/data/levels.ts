@@ -30,7 +30,7 @@ export const LEVELS: LevelMeta[] = [
     id: "university",
     label: "대학교",
     short: "대학",
-    description: "자연과학·공과대학 학과별로 학문 소개를 살펴요. 퀴즈 없이 개념만 따라가 보세요.",
+    description: "학과를 고르면 그 학과에서 배우는 대표 학문(과목)을 소개해요. 퀴즈 없이 개념만 따라가 보세요.",
   },
 ];
 

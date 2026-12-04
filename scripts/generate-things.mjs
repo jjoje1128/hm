@@ -1127,6 +1127,8 @@ const items = [
   ...universityFields,
 ];
 
+const universitySlugs = new Set(universityFields.map((t) => t.slug));
+
 const header = `import { applyEnrichment } from "./enrichments";
 import type { Level } from "./levels";
 
@@ -1184,7 +1186,9 @@ export const things: Thing[] = [
 
 const body = items
   .map((t) => {
-    const level = levelFor(t.slug);
+    const level = universitySlugs.has(t.slug)
+      ? "university"
+      : levelFor(t.slug);
     const hasQuiz =
       level !== "university" &&
       Array.isArray(t.quiz) &&

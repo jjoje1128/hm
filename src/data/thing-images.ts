@@ -3917,13 +3917,13 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "friction": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Heat_by_friction.webm/500px-Heat_by_friction.webm.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Friction_Animation_2_Blocks.gif",
       "alt": "마찰 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Heat_by_friction.webm/500px-Heat_by_friction.webm.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Friction_Animation_2_Blocks.gif",
         "alt": "마찰 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
@@ -3935,6 +3935,11 @@ export const thingGalleries: Record<string, ThingGallery> = {
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Bathpool_-_GWR_150266_Bristol_train_in_the_snow.JPG/1280px-Bathpool_-_GWR_150266_Bristol_train_in_the_snow.JPG",
         "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Static_Friction_%26_Kinetic_Friction.jpeg/1280px-Static_Friction_%26_Kinetic_Friction.jpeg",
+        "alt": "심화 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -4370,24 +4375,29 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "typhoon": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG/1280px-Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sinlaku_2026-04-12_2100z.png",
       "alt": "태풍 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG/1280px-Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sinlaku_2026-04-12_2100z.png",
         "alt": "태풍 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sinlaku_2026-04-12_2100z.png",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG/1280px-Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG",
         "alt": "쉬운 설명·개념 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cumulus_clouds_in_fair_weather.jpeg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg",
         "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cumulus_clouds_in_fair_weather.jpeg",
+        "alt": "심화 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -6593,13 +6603,13 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "physics": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Einstein1921_by_F_Schmutzer_2.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/1280px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
       "alt": "물리학 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Einstein1921_by_F_Schmutzer_2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/1280px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
         "alt": "물리학 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
@@ -6611,6 +6621,26 @@ export const thingGalleries: Record<string, ThingGallery> = {
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/CMS_Higgs-event.jpg",
         "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/At_Manchester_2023_2023_006.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2008-07-02_Eye_wash_station.jpg/1280px-2008-07-02_Eye_wash_station.jpg",
+        "alt": "물리학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/At_Manchester_2023_2023_006.jpg/1280px-At_Manchester_2023_2023_006.jpg",
+        "alt": "물리학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Chemielabor_des_18._Jahrhunderts%2C_Naturhistorisches_Museum_Wien.jpg/1280px-Chemielabor_des_18._Jahrhunderts%2C_Naturhistorisches_Museum_Wien.jpg",
+        "alt": "물리학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -6700,13 +6730,13 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "quantum-mechanics": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hydrogen_Density_Plots.png",
       "alt": "양자역학 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hydrogen_Density_Plots.png",
         "alt": "양자역학 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
@@ -6716,8 +6746,23 @@ export const thingGalleries: Record<string, ThingGallery> = {
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Guassian_Dispersion.gif",
         "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Indeterminacy_principle.gif",
+        "alt": "양자역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Quantum_dot.png",
+        "alt": "양자역학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -7765,6 +7810,3756 @@ export const thingGalleries: Record<string, ThingGallery> = {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Complex-adaptive-system.jpg/1280px-Complex-adaptive-system.jpg",
         "alt": "인공지능 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "calculus": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maria_Gaetana_Agnesi.jpg",
+      "alt": "미적분학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maria_Gaetana_Agnesi.jpg",
+        "alt": "미적분학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NautilusCutawayLogarithmicSpiral.jpg/1280px-NautilusCutawayLogarithmicSpiral.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg/1280px-Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ibn_al-Haytham_crop.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Tangent_function_animation.gif",
+        "alt": "미적분학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Integral_Riemann_sum.png",
+        "alt": "미적분학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Line-Integral.gif",
+        "alt": "미적분학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Numerical_quadrature_4up.png",
+        "alt": "미적분학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "linear-algebra": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Periodic_identity_function.gif",
+      "alt": "선형대수학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Periodic_identity_function.gif",
+        "alt": "선형대수학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "real-analysis": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Attracteur_%C3%A9trange_de_Lorenz.png",
+      "alt": "해석학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Attracteur_%C3%A9trange_de_Lorenz.png",
+        "alt": "해석학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Limit-at-infinity-graph.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "abstract-algebra": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dedekind.jpeg",
+      "alt": "대수학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dedekind.jpeg",
+        "alt": "대수학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ringhierarchy.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "probability-theory": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Combined_Cumulative_Distribution_Graphs.png/1280px-Combined_Cumulative_Distribution_Graphs.png",
+      "alt": "확률론 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Combined_Cumulative_Distribution_Graphs.png/1280px-Combined_Cumulative_Distribution_Graphs.png",
+        "alt": "확률론 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/IllustrationCentralTheorem.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Empirical_CLT_-_Figure_-_040711.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/IllustrationCentralTheorem.png/1280px-IllustrationCentralTheorem.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "regression-analysis": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Normdist_regression.png",
+      "alt": "회귀분석 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Normdist_regression.png",
+        "alt": "회귀분석 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/CurveWeightHeight.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Galton%27s_correlation_diagram_1875.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Scatter_plot.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Speed_of_cars_and_distance_to_stop.png",
+        "alt": "회귀분석와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "experimental-design": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Response_surface_metodology.jpg",
+      "alt": "실험계획법 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Response_surface_metodology.jpg",
+        "alt": "실험계획법 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Balance_%C3%A0_tabac_1850.JPG",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/No_block_vs_block_chart.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Response_surface_metodology.jpg/1280px-Response_surface_metodology.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/ANOVA_no_fit.png",
+        "alt": "실험계획법와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/ANOVA_very_good_fit.jpg",
+        "alt": "실험계획법 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Effect_size.png",
+        "alt": "실험계획법 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Example_ANOVA_Table.png",
+        "alt": "실험계획법 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "optics": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/CircularPolarizer.jpg/1280px-CircularPolarizer.jpg",
+      "alt": "광학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/CircularPolarizer.jpg/1280px-CircularPolarizer.jpg",
+        "alt": "광학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dieselrainbow.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Firesunset2edit.jpg/1280px-Firesunset2edit.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Human_eye_with_limbal_ring%2C_anterior_view.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ibn_Sahl_manuscript.jpg",
+        "alt": "광학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jonquil_flowers_at_f32.jpg/1280px-Jonquil_flowers_at_f32.jpg",
+        "alt": "광학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Double-lens_burning_apparatus%2C_Ehrenfried_Walther_von_Tschirnhaus%2C_Kieslingswalde_%28today_Slawonice%2C_Poland%29%2C_c._1690_-_Mathematisch-Physikalischer_Salon%2C_Dresden_-_DSC08133.JPG",
+        "alt": "광학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/A_Diagram_for_a_Spherical_Lens_Equation_with_Paraxial_Rays%2C_2024-08-27.png/1280px-A_Diagram_for_a_Spherical_Lens_Equation_with_Paraxial_Rays%2C_2024-08-27.png",
+        "alt": "광학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "statistical-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Gibbs-Elementary_principles_in_statistical_mechanics.png",
+      "alt": "통계역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Gibbs-Elementary_principles_in_statistical_mechanics.png",
+        "alt": "통계역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Simulation_of_gas_for_relaxation_demonstration.gif",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Stellar_MB.png/1280px-Stellar_MB.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "inorganic-chemistry": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Potassium-oxide-3D-vdW.png",
+      "alt": "무기화학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Potassium-oxide-3D-vdW.png",
+        "alt": "무기화학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/CoEDTA-anion-3D-balls.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Decaborane-3D-balls.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fe4S4-3D-vdW.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ferricyanide-3D.png",
+        "alt": "무기화학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/N-butyllithium-tetramer-3D-balls.png",
+        "alt": "무기화학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nitrogen-dioxide-3D-vdW.png",
+        "alt": "무기화학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Cisplatin-3D-balls.png",
+        "alt": "무기화학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "physical-chemistry": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lomonosov_Chymiae_Physicae_1752.jpg/1280px-Lomonosov_Chymiae_Physicae_1752.jpg",
+      "alt": "물리화학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lomonosov_Chymiae_Physicae_1752.jpg/1280px-Lomonosov_Chymiae_Physicae_1752.jpg",
+        "alt": "물리화학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Aerogelflower_filtered.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Aerogelflower_filtered.jpg/1280px-Aerogelflower_filtered.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Potassium_%26_water_39.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TASNEE_001.jpg/1280px-TASNEE_001.jpg",
+        "alt": "물리화학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg",
+        "alt": "물리화학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_Taste_of_ESPRESSO.jpg/1280px-A_Taste_of_ESPRESSO.jpg",
+        "alt": "물리화학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg",
+        "alt": "물리화학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "analytical-chemistry": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Gas_Chromatography_Laboratory.jpg",
+      "alt": "분석화학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Gas_Chromatography_Laboratory.jpg",
+        "alt": "분석화학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/1_MV_accelerator_mass_spectrometer.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/3D-SIM-3_Prophase_3_color.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Analytical_instrument.png/1280px-Analytical_instrument.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Bunsen-Kirchhoff.jpg",
+        "alt": "분석화학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Calibration_curve.png/1280px-Calibration_curve.png",
+        "alt": "분석화학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Flame_test.jpg",
+        "alt": "분석화학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "cell-biology": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/1280px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+      "alt": "세포생물학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/1280px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+        "alt": "세포생물학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Issoria_lathonia.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nobel_Laureates_1042_%2830647248184%29.jpg/1280px-Nobel_Laureates_1042_%2830647248184%29.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Animal_cell_NIH.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/C_elegans_stained.jpg",
+        "alt": "세포생물학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cell_differentiation.jpg",
+        "alt": "세포생물학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cells_from_different_germ_layers.webp/1280px-Cells_from_different_germ_layers.webp",
+        "alt": "세포생물학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Brocadia_anammoxidans.jpg",
+        "alt": "세포생물학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "genetics": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chromatin_Structures.png/1280px-Chromatin_Structures.png",
+      "alt": "유전학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chromatin_Structures.png/1280px-Chromatin_Structures.png",
+        "alt": "유전학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/DNA_Overview2.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Drosophila_melanogaster_-_side_%28aka%29.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ecoli_colonies.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png",
+        "alt": "유전학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Benzopyrene_DNA_adduct_1JDG.png",
+        "alt": "유전학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/DNA-ligand-by-Abalone.png",
+        "alt": "유전학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chromosome_structure.png",
+        "alt": "유전학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "geology": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Grand_canyon_march_2013.jpg",
+      "alt": "지질학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Grand_canyon_march_2013.jpg",
+        "alt": "지질학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Agiospavlos_DM_2004_IMG003_Felsenformation_nahe.JPG/1280px-Agiospavlos_DM_2004_IMG003_Felsenformation_nahe.JPG",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Antecline_%28PSF%29.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Badlands_at_Sunset.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Book-hawaii-vtorov-142.jpg",
+        "alt": "지질학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Brunton.JPG/1280px-Brunton.JPG",
+        "alt": "지질학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cheshire_Cat_%285121607167%29.jpg/1280px-Cheshire_Cat_%285121607167%29.jpg",
+        "alt": "지질학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Cycle_of_rocks_2.png/1280px-Cycle_of_rocks_2.png",
+        "alt": "지질학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "atmospheric-science": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
+      "alt": "대기과학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
+        "alt": "대기과학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/CALIPSO_-_Artist_Concept_2.jpg/1280px-CALIPSO_-_Artist_Concept_2.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cumulus_clouds_in_fair_weather.jpeg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ISS-48_Towering_cumulonimbus_and_other_clouds_over_the_Earth_%282%29.jpg/1280px-ISS-48_Towering_cumulonimbus_and_other_clouds_over_the_Earth_%282%29.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
+        "alt": "대기과학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/1280px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg",
+        "alt": "대기과학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/16-008-NASA-2015RecordWarmGlobalYearSince1880-20160120.png/1280px-16-008-NASA-2015RecordWarmGlobalYearSince1880-20160120.png",
+        "alt": "대기과학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Day5pressureforecast.png",
+        "alt": "대기과학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "geophysics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
+      "alt": "지구물리학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
+        "alt": "지구물리학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Convection-snapshot.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Earth_gravity.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/EastHanSeismograph.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Geodynamo_Between_Reversals.gif",
+        "alt": "지구물리학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif",
+        "alt": "지구물리학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Seismogram.gif",
+        "alt": "지구물리학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Seismometer-iceland.JPG/1280px-Seismometer-iceland.JPG",
+        "alt": "지구물리학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "astrophysics": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+      "alt": "천체물리학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+        "alt": "천체물리학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/NIEdot362.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Triangle_of_everything_-_Stellar_Evolution.png",
+        "alt": "천체물리학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/1280px-Black_hole_-_Messier_87.jpg",
+        "alt": "천체물리학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/CygnusLoopSmall.jpg",
+        "alt": "천체물리학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Diagram_of_the_life_of_Sun-like_stars.jpg/1280px-Diagram_of_the_life_of_Sun-like_stars.jpg",
+        "alt": "천체물리학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "observational-astronomy": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mayall_Telescope.jpg",
+      "alt": "관측천문학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mayall_Telescope.jpg",
+        "alt": "관측천문학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Astronoomiahuvilised.jpg/1280px-Astronoomiahuvilised.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Crab_Nebula_in_Multiple_Wavelengths.png/1280px-Crab_Nebula_in_Multiple_Wavelengths.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/La_Silla_Poses_for_an_Ultra_HD_Shoot.jpg/1280px-La_Silla_Poses_for_an_Ultra_HD_Shoot.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Observat%C3%B3rium_Skalnat%C3%A9_pleso_1.jpg/1280px-Observat%C3%B3rium_Skalnat%C3%A9_pleso_1.jpg",
+        "alt": "관측천문학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Openstax_Astronomy_EM_spectrum_and_atmosphere.jpg",
+        "alt": "관측천문학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "cosmology": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+      "alt": "우주론 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+        "alt": "우주론 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/CMB_Timeline300_no_WMAP.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/CMB_Timeline300_no_WMAP.jpg/1280px-CMB_Timeline300_no_WMAP.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Big_bang_inflation_vs_standard_genericchart.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gravitational_lens_found_in_the_DESI_Legacy_Surveys_data_%28noirlab2104c%29.jpg/1280px-Gravitational_lens_found_in_the_DESI_Legacy_Surveys_data_%28noirlab2104c%29.jpg",
+        "alt": "우주론와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/End_of_universe.jpg",
+        "alt": "우주론 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/2MASS_LSS_chart-NEW_Nasa.jpg",
+        "alt": "우주론 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg",
+        "alt": "우주론 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "physical-oceanography": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/AYool_topography_15min.png",
+      "alt": "물리해양학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/AYool_topography_15min.png",
+        "alt": "물리해양학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/AYool_topography_15min.png/1280px-AYool_topography_15min.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Annual_mean_sea_surface_sea_water_density_%28World_Ocean_Atlas_2009%29.png/1280px-Annual_mean_sea_surface_sea_water_density_%28World_Ocean_Atlas_2009%29.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Atlantic-trench.JPG/1280px-Atlantic-trench.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/El-nino.png",
+        "alt": "물리해양학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Isabel_2003-09-15_1530Z.jpg/1280px-Isabel_2003-09-15_1530Z.jpg",
+        "alt": "물리해양학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Corrientes-oceanicas.png",
+        "alt": "물리해양학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "물리해양학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "marine-biology": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Tide_pools_in_santa_cruz.jpg",
+      "alt": "해양생물학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Tide_pools_in_santa_cruz.jpg",
+        "alt": "해양생물학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Aerial_view_of_Slapton_Sands_and_northern_part_of_Ley_-_geograph.org.uk_-_1434412.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Black-browed_albatross.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/BlueMarble-2001-2002.jpg/1280px-BlueMarble-2001-2002.jpg",
+        "alt": "해양생물학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Callyspongia_sp._%28Tube_sponge%29.jpg/1280px-Callyspongia_sp._%28Tube_sponge%29.jpg",
+        "alt": "해양생물학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Challenger.jpg",
+        "alt": "해양생물학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Chelonia_mydas_and_bubbles.jpg/1280px-Chelonia_mydas_and_bubbles.jpg",
+        "alt": "해양생물학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "marine-geology": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif",
+      "alt": "해양지질학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif",
+        "alt": "해양지질학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2015-04-14_18-20-14_Sonne_SO239_157ROV11_Logo_original.jpg/1280px-2015-04-14_18-20-14_Sonne_SO239_157ROV11_Logo_original.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Magnetometer2004USNavy.jpg/1280px-Magnetometer2004USNavy.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/MIT_12.007_Geobiology%2C_Spring_2007_-_Atlantic_Seafloor_Spreading.jpg/1280px-MIT_12.007_Geobiology%2C_Spring_2007_-_Atlantic_Seafloor_Spreading.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Polarityshift.gif",
+        "alt": "해양지질학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ridge_render.jpg",
+        "alt": "해양지질학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Waves_in_pacifica_1.jpg/1280px-Waves_in_pacifica_1.jpg",
+        "alt": "해양지질학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Earth_seafloor_crust_age_1996_-_2.png/1280px-Earth_seafloor_crust_age_1996_-_2.png",
+        "alt": "해양지질학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "solid-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Leonhard_Euler_2.jpg",
+      "alt": "고체역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Leonhard_Euler_2.jpg",
+        "alt": "고체역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Cmec_stress_ball_f02_t6.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Cmec_stress_defn_f02_t6.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Inca_bridge.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "dynamics-of-machines": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/SteamEngine_Boulton%26Watt_1784.png/1280px-SteamEngine_Boulton%26Watt_1784.png",
+      "alt": "동역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/SteamEngine_Boulton%26Watt_1784.png/1280px-SteamEngine_Boulton%26Watt_1784.png",
+        "alt": "동역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/T%C3%BAnel_de_viento%2C_v%C3%B3rtice_de_Von_Karman.gif",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Woman_operator_operating_milling_machine_-_DPLA_-_34dc4b36bfa1d73f44c4d6983b12f77c_%28cropped%29.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Antikythera_Fragment_A_%28Front%29.webp/1280px-Antikythera_Fragment_A_%28Front%29.webp",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Bonsack_machine.png/1280px-Bonsack_machine.png",
+        "alt": "동역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/De_re_metallica_-_stamp_ore_crusher_%28125711574%29.jpg/1280px-De_re_metallica_-_stamp_ore_crusher_%28125711574%29.jpg",
+        "alt": "동역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/De_re_metallica_-_water_wheel_%28125711501%29.jpg/1280px-De_re_metallica_-_water_wheel_%28125711501%29.jpg",
+        "alt": "동역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Flint_hand_axe.JPG",
+        "alt": "동역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "engineering-thermodynamics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Carnot_engine_%28hot_body_-_working_body_-_cold_body%29.jpg",
+      "alt": "공업열역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Carnot_engine_%28hot_body_-_working_body_-_cold_body%29.jpg",
+        "alt": "공업열역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Eight_founding_schools.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kurzzeitfotografie_sektkorken_06-19-s02_2017-09-03_01_hinnerk-ruemenapf_exif.jpg/1280px-Kurzzeitfotografie_sektkorken_06-19-s02_2017-09-03_01_hinnerk-ruemenapf_exif.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Heat_engine.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Rankine_cycle_layout.png",
+        "alt": "공업열역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Abspannportal.jpg/1280px-Abspannportal.jpg",
+        "alt": "공업열역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rankine_cycle_Ts.png",
+        "alt": "공업열역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rankine_cycle_layout.png/1280px-Rankine_cycle_layout.png",
+        "alt": "공업열역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "machine-design": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Machine_Design_Magazine_Logo.png",
+      "alt": "기계설계 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Machine_Design_Magazine_Logo.png",
+        "alt": "기계설계 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Action_arc.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Action_length.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Action_line.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Action_path.jpg",
+        "alt": "기계설계와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Action_plane.jpg",
+        "alt": "기계설계 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Action_zone.jpg",
+        "alt": "기계설계 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Addendum_teeth.jpg",
+        "alt": "기계설계 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "control-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Boulton_and_Watt_centrifugal_governor-MJ.jpg",
+      "alt": "제어공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Boulton_and_Watt_centrifugal_governor-MJ.jpg",
+        "alt": "제어공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Complex-adaptive-system.jpg/1280px-Complex-adaptive-system.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Industrial_control_loop.jpg/1280px-Industrial_control_loop.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Analogue_control_loop_evolution.png/1280px-Analogue_control_loop_evolution.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/DTK4848V01.jpg",
+        "alt": "제어공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nozzle_and_flapper_proportional_controller.png/1280px-Nozzle_and_flapper_proportional_controller.png",
+        "alt": "제어공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/PID_Compensation_Animated.gif",
+        "alt": "제어공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/PID_filter.gif",
+        "alt": "제어공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "ee-electromagnetics": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plasma_globe_60th.jpg/1280px-Plasma_globe_60th.jpg",
+      "alt": "전자기학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plasma_globe_60th.jpg/1280px-Plasma_globe_60th.jpg",
+        "alt": "전자기학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/A_Treatise_on_Electricity_and_Magnetism_Volume_2_003.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cat_demonstrating_static_cling_with_styrofoam_peanuts.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Electromagneticwave3D.gif",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Magnetic_core.jpg",
+        "alt": "전자기학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Magnetosphere_rendition.jpg",
+        "alt": "전자기학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
+        "alt": "전자기학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_television_antenna_in_Kakinada.JPG",
+        "alt": "전자기학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "circuit-theory": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
+      "alt": "회로이론 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
+        "alt": "회로이론 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ohm3.gif",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Transmission_line_animation3.gif",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "signals-and-systems": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Seismic_Data_Processing.jpg",
+      "alt": "신호및시스템 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Seismic_Data_Processing.jpg",
+        "alt": "신호및시스템 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Cosine_Series_Plus_Noise.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Cosine_Series_Plus_Noise_TFM.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Signal_processing_system.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/CQT-piano-chord.png",
+        "alt": "신호및시스템와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fourier_transform_time_and_frequency_domains_%28small%29.gif",
+        "alt": "신호및시스템 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Onfreq.png",
+        "alt": "신호및시스템 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Crystal_Filter_45MHz.png",
+        "alt": "신호및시스템 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "digital-logic": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/80486dx2-large.jpg/1280px-80486dx2-large.jpg",
+      "alt": "디지털공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/80486dx2-large.jpg/1280px-80486dx2-large.jpg",
+        "alt": "디지털공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/HitachiJ100A.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/JohnsonCounter2.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Relogio_binario.JPG/1280px-Relogio_binario.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dual-edge-triggered-flip-flop-XOR.png",
+        "alt": "디지털공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/EarleLatch-lowres.gif",
+        "alt": "디지털공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "electronic-circuits": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Intel_8742_153056995.jpg",
+      "alt": "전자회로 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Intel_8742_153056995.jpg",
+        "alt": "전자회로 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Common_Base_amplifier.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Intel_8742_153056995.jpg/1280px-Intel_8742_153056995.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/PExdcr01CJC.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Protoboard_circuito_multivibradores.jpg",
+        "alt": "전자회로와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Simple_electrical_schematic_with_Ohms_law.png",
+        "alt": "전자회로 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ua741_opamp.jpg",
+        "alt": "전자회로 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/250kHz-sine-slew-limited-animation-MCP6004.gif",
+        "alt": "전자회로 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "communication-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Erdfunkstelle_Raisting_2.jpg",
+      "alt": "통신공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Erdfunkstelle_Raisting_2.jpg",
+        "alt": "통신공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Encoding_communication.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Fibreoptic.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/OptischerTelegraf.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Radio_towers_on_Sandia_Peak_-_closeup.jpg",
+        "alt": "통신공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Amfm3-en-de.gif",
+        "alt": "통신공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Radio_towers_on_Sandia_Peak_-_closeup.jpg/1280px-Radio_towers_on_Sandia_Peak_-_closeup.jpg",
+        "alt": "통신공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "power-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/500kV_3-Phase_Transmission_Lines.png",
+      "alt": "전력공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/500kV_3-Phase_Transmission_Lines.png",
+        "alt": "전력공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/500kV_3-Phase_Transmission_Lines.png/1280px-500kV_3-Phase_Transmission_Lines.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Abspannportal.jpg/1280px-Abspannportal.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cavite%2C_Batangas_jf0557_11.jpg/1280px-Cavite%2C_Batangas_jf0557_11.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Electicaltransmissionlines3800ppx.JPG/1280px-Electicaltransmissionlines3800ppx.JPG",
+        "alt": "전력공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/20110313-TokyoTower.jpg/1280px-20110313-TokyoTower.jpg",
+        "alt": "전력공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/A_network_diagram_of_the_%27nesta_case1354_pegase_high_voltage%27_electrical_power_system.png/1280px-A_network_diagram_of_the_%27nesta_case1354_pegase_high_voltage%27_electrical_power_system.png",
+        "alt": "전력공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Philips_N4422_without_background.png",
+        "alt": "전력공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "transport-phenomena": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TASNEE_001.jpg/1280px-TASNEE_001.jpg",
+      "alt": "전달현상 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TASNEE_001.jpg/1280px-TASNEE_001.jpg",
+        "alt": "전달현상 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Convection-snapshot.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Air_cooler.jpg/1280px-Air_cooler.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Appareil_Ingenhousz.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Biochar.jpg",
+        "alt": "전달현상와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Erbe.gif",
+        "alt": "전달현상 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Fireplace_%2860857557%29_%28cropped%29.jpg",
+        "alt": "전달현상 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Heat-transmittance-means2.jpg",
+        "alt": "전달현상 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "reaction-engineering": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TASNEE_001.jpg/1280px-TASNEE_001.jpg",
+      "alt": "반응공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TASNEE_001.jpg/1280px-TASNEE_001.jpg",
+        "alt": "반응공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Jpg250210929-1120373.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Batch_reactor.2.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Chemical_reactor_CSTR_AISI_316.JPG/1280px-Chemical_reactor_CSTR_AISI_316.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Final_half_coil_vessel.JPG",
+        "alt": "반응공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Catalysts.JPG",
+        "alt": "반응공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/CataylstExampleSulfuricAcidPlant.jpg",
+        "alt": "반응공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ceolite_nax.JPG",
+        "alt": "반응공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "separation-processes": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bubble_Cap_Trays.PNG",
+      "alt": "분리공정 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bubble_Cap_Trays.PNG",
+        "alt": "분리공정 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colonne_distillazione.jpg/1280px-Colonne_distillazione.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Distillation_of_dry_and_oxygen-free_toluene.jpg/1280px-Distillation_of_dry_and_oxygen-free_toluene.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Dorf_Lore_-_Schnaps-Destillation.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hieronymus_Brunschwig_Liber_de_arte_Distillandi_CHF_AQ13x3.jpg/1280px-Hieronymus_Brunschwig_Liber_de_arte_Distillandi_CHF_AQ13x3.jpg",
+        "alt": "분리공정와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "process-control": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Analogue_control_loop_evolution.png/1280px-Analogue_control_loop_evolution.png",
+      "alt": "공정제어 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Analogue_control_loop_evolution.png/1280px-Analogue_control_loop_evolution.png",
+        "alt": "공정제어 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/DTK4848V01.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nozzle_and_flapper_proportional_controller.png/1280px-Nozzle_and_flapper_proportional_controller.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/PID_Compensation_Animated.gif",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/PID_filter.gif",
+        "alt": "공정제어와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/BASF_Schwarzheide_GmbH_Werksansicht_01.jpg",
+        "alt": "공정제어 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/BASF_Schwarzheide_GmbH_Werksansicht_01.jpg/1280px-BASF_Schwarzheide_GmbH_Werksansicht_01.jpg",
+        "alt": "공정제어 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colonne_distillazione.jpg/1280px-Colonne_distillazione.jpg",
+        "alt": "공정제어 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "structural-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/SpaceFrame02.png",
+      "alt": "구조역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/SpaceFrame02.png",
+        "alt": "구조역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Caterham7spaceframe-front.jpg/1280px-Caterham7spaceframe-front.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ahmaskoski_road_bridge.JPG/1280px-Ahmaskoski_road_bridge.JPG",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Parallam_support_beam.jpg/1280px-Parallam_support_beam.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/RRTrussBridgeSideView.jpg",
+        "alt": "구조역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_type_of_truss_used_in_roofing.jpg/1280px-A_type_of_truss_used_in_roofing.jpg",
+        "alt": "구조역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Auckland_Harbour_Bridge_Watchman.jpg/1280px-Auckland_Harbour_Bridge_Watchman.jpg",
+        "alt": "구조역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bank_of_china_night.jpg",
+        "alt": "구조역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "soil-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Leaning_Tower_of_Pisa_JD03092007.jpg",
+      "alt": "토질역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Leaning_Tower_of_Pisa_JD03092007.jpg",
+        "alt": "토질역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Angleofrepose.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/BAB_A73_BW57-1_Schachtbau.jpg/1280px-BAB_A73_BW57-1_Schachtbau.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/CapillaryTube.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Consolidation_spring_analogy.jpg/1280px-Consolidation_spring_analogy.jpg",
+        "alt": "토질역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/DilatingBeachSandClose.JPG/1280px-DilatingBeachSandClose.JPG",
+        "alt": "토질역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Drymud-IMG_2920.JPG/1280px-Drymud-IMG_2920.JPG",
+        "alt": "토질역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/E_logP_criticalStateLine.JPG",
+        "alt": "토질역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "hydraulics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Open_Channel.png",
+      "alt": "수리학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Open_Channel.png",
+        "alt": "수리학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Segovia_Aqueduct.JPG/1280px-Segovia_Aqueduct.JPG",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sigiriya_moat_and_garden2.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Table_of_Hydraulics_and_Hydrostatics%2C_Cyclopaedia%2C_Volume_1.jpg/1280px-Table_of_Hydraulics_and_Hydrostatics%2C_Cyclopaedia%2C_Volume_1.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Tuebingen-gerstenmuehle.jpg/1280px-Tuebingen-gerstenmuehle.jpg",
+        "alt": "수리학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Arizona_cap_canal.jpg",
+        "alt": "수리학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "reinforced-concrete": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Talbruecke-Bruenn_2005-08-04.jpg",
+      "alt": "철근콘크리트 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Talbruecke-Bruenn_2005-08-04.jpg",
+        "alt": "철근콘크리트 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Concrete_spall_%28interior_of_unit%29.jpg/1280px-Concrete_spall_%28interior_of_unit%29.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Concrete_wall_cracking_as_its_steel_reinforcing_cracks_and_swells_9061v.jpg/1280px-Concrete_wall_cracking_as_its_steel_reinforcing_cracks_and_swells_9061v.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Concrete_wall_cracking_as_steel_reinforcing_corrodes_and_swells_9058.jpg/1280px-Concrete_wall_cracking_as_steel_reinforcing_corrodes_and_swells_9058.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Expo58_building_Philips.jpg/1280px-Expo58_building_Philips.jpg",
+        "alt": "철근콘크리트와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Fideo_o%E2%80%99r_trawst_concrit_olaf_yn_cael_ei_osod_%E2%80%93_Tach_2016_Last_concrete_beam_installation_%E2%80%93_2016.webm/1280px-Fideo_o%E2%80%99r_trawst_concrit_olaf_yn_cael_ei_osod_%E2%80%93_Tach_2016_Last_concrete_beam_installation_%E2%80%93_2016.webm.jpg",
+        "alt": "철근콘크리트 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/MIT_4.401_Introduction_to_Building_Technology%2C_Spring_2006_-_Reinforced_and_Prestressed_Concrete_-_3048302726.jpg",
+        "alt": "철근콘크리트 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Maison_de_logement_des_ouvriers_de_l%27usine_Coignet_2020_6.jpg/1280px-Maison_de_logement_des_ouvriers_de_l%27usine_Coignet_2020_6.jpg",
+        "alt": "철근콘크리트 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "crystallography": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Stohrem.jpg",
+      "alt": "결정학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Stohrem.jpg",
+        "alt": "결정학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/EBSD_%28001%29_Si.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sodium-chloride-3D-ionic.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/XBio_illustration_%E2%80%93_X-ray_Crystallography.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Diamond_and_graphite2.jpg",
+        "alt": "결정학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Fig-1-X-ray-chrystallography-of-DNA.gif",
+        "alt": "결정학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Fitting_a_model_into_electron_density.gif",
+        "alt": "결정학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Freezed_XRD.jpg/1280px-Freezed_XRD.jpg",
+        "alt": "결정학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "polymer-materials": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Single_Polymer_Chains_AFM.jpg",
+      "alt": "고분자재료 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Single_Polymer_Chains_AFM.jpg",
+        "alt": "고분자재료 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Atactic-2D-skeletal.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Chlorine_attack1.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/DNA_animation.gif",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Plastic_household_items.jpg",
+        "alt": "고분자재료와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Ziploc_bag_made_from_LDPE.jpg/1280px-A_Ziploc_bag_made_from_LDPE.jpg",
+        "alt": "고분자재료 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Alexander_Parkes_Blue_Plaque.jpg",
+        "alt": "고분자재료 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bales_of_PET_bottles_stacked.jpg/1280px-Bales_of_PET_bottles_stacked.jpg",
+        "alt": "고분자재료 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "metallic-materials": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Processing_gold.jpg",
+      "alt": "금속재료 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Processing_gold.jpg",
+        "alt": "금속재료 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Iron_electrolytic_and_1cm3_cube.jpg/1280px-Iron_electrolytic_and_1cm3_cube.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/AlubronzeCuAl20v500.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bochumer_Verein-08-50124.jpg/1280px-Bochumer_Verein-08-50124.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Grave_offerings.jpg/1280px-Grave_offerings.jpg",
+        "alt": "금속재료와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Heat-Treating-Furnace.jpg",
+        "alt": "금속재료 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://en.wikipedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "alt": "금속재료 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Alloy_and_metal_samples_-_Beryllium-Copper%2C_Inconel%2C_Steel%2C_Titanium%2C_Aluminum%2C_Magnesium.jpg",
+        "alt": "금속재료 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "materials-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Tensile_testing_on_a_coir_composite.jpg",
+      "alt": "재료역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Tensile_testing_on_a_coir_composite.jpg",
+        "alt": "재료역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Al_tensile_test.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aluminiumzugprobe_01.jpg/1280px-Aluminiumzugprobe_01.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aluminiumzugprobe_02.jpg/1280px-Aluminiumzugprobe_02.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Inspekt_desk_50kN_IMGP8563.jpg/1280px-Inspekt_desk_50kN_IMGP8563.jpg",
+        "alt": "재료역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tensile_specimen-round_and_flat.jpg",
+        "alt": "재료역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Tensile_testing_on_a_coir_composite.jpg/1280px-Tensile_testing_on_a_coir_composite.jpg",
+        "alt": "재료역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/DuctileFailure.jpg",
+        "alt": "재료역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "algorithms": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Diagram_for_the_computation_of_Bernoulli_numbers.jpg/1280px-Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+      "alt": "알고리즘 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Diagram_for_the_computation_of_Bernoulli_numbers.jpg/1280px-Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+        "alt": "알고리즘 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://en.wikipedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Merge_sort_animation.gif",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heawood_graph_and_map_on_torus.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "operating-systems": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Diagram_of_a_security_descriptor_for_a_file_on_Windows.png",
+      "alt": "운영체제 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Diagram_of_a_security_descriptor_for_a_file_on_Windows.png",
+        "alt": "운영체제 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Dolphin_FileManager.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/IBM_system_360-50_console_-_MfK_Bern.jpg/1280px-IBM_system_360-50_console_-_MfK_Bern.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Layers_of_a_Linux_system.png/1280px-Layers_of_a_Linux_system.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Concepts-_Program_vs._Process_vs._Thread.jpg",
+        "alt": "운영체제와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Concepts-_Program_vs._Process_vs._Thread.jpg/1280px-Concepts-_Program_vs._Process_vs._Thread.jpg",
+        "alt": "운영체제 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Htop_3.0.1_screenshot.png/1280px-Htop_3.0.1_screenshot.png",
+        "alt": "운영체제 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/KSysGuard_5.22.0_process_table_screenshot.png/1280px-KSysGuard_5.22.0_process_table_screenshot.png",
+        "alt": "운영체제 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "computer-networks": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Internet_map_1024.jpg",
+      "alt": "컴퓨터네트워크 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Internet_map_1024.jpg",
+        "alt": "컴퓨터네트워크 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adsl_connections.jpg/1280px-Adsl_connections.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Fibreoptic.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ForeRunnerLE_25_ATM_Network_Interface_%281%29.jpg/1280px-ForeRunnerLE_25_ATM_Network_Interface_%281%29.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/SRI_First_Internetworked_Connection_diagram.jpg",
+        "alt": "컴퓨터네트워크와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/SRI_Packet_Radio_Van.jpg",
+        "alt": "컴퓨터네트워크 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/ASR9006.jpg",
+        "alt": "컴퓨터네트워크 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/ARPANET_first_router_2.jpg/1280px-ARPANET_first_router_2.jpg",
+        "alt": "컴퓨터네트워크 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "databases": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/DVD_Rental_Query.png",
+      "alt": "데이터베이스 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/DVD_Rental_Query.png",
+        "alt": "데이터베이스 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/CodasylB.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Database_models.jpg/1280px-Database_models.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Process_of_database_design_v2.png/1280px-Process_of_database_design_v2.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/RDBMS_structure.png",
+        "alt": "데이터베이스와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://en.wikipedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "alt": "데이터베이스 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "operations-research": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Leonid_Kantorovich_1975.jpg",
+      "alt": "운영연구 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Leonid_Kantorovich_1975.jpg",
+        "alt": "운영연구 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kammhuber_Line_Map_-_Agent_Tegal.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg/1280px-Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/JohnvonNeumann-LosAlamos.gif",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "production-management": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Production_Cycle.jpg",
+      "alt": "생산관리 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Production_Cycle.jpg",
+        "alt": "생산관리 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Planning_department_bulletin_board%2C_1911.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Teenage_Engineering_Pocket_Operators_-_PO-14_sub_%26_stock_cartons_-_2015_NAMM_Show.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ledger.png/1280px-Ledger.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Teenage_Engineering_Pocket_Operators_-_PO-14_sub_%26_stock_cartons_-_2015_NAMM_Show.jpg/1280px-Teenage_Engineering_Pocket_Operators_-_PO-14_sub_%26_stock_cartons_-_2015_NAMM_Show.jpg",
+        "alt": "생산관리와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Wolfsburg_VW-Werk.jpg",
+        "alt": "생산관리 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Cromford_1771_mill.jpg",
+        "alt": "생산관리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Factory_Automation_Robotics_Palettizing_Bread.jpg/1280px-Factory_Automation_Robotics_Palettizing_Bread.jpg",
+        "alt": "생산관리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "quality-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fotothek_df_n-04_0000019.jpg",
+      "alt": "품질공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fotothek_df_n-04_0000019.jpg",
+        "alt": "품질공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Women_workers_checking_25-pounder_artillery_shells_at_the_small_arms_factory_of_J_%26_F_Pool_Ltd_in_Hayle%2C_Cornwall%2C_1943._TR660.jpg/1280px-Women_workers_checking_25-pounder_artillery_shells_at_the_small_arms_factory_of_J_%26_F_Pool_Ltd_in_Hayle%2C_Cornwall%2C_1943._TR660.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Example_Control_Chart_-_DSE_Si_Etch.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Example_Control_Chart_-_DSE_Si_Etch.jpg/1280px-Example_Control_Chart_-_DSE_Si_Etch.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "aerodynamics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Wright_Glider_1902.jpg",
+      "alt": "공기역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Wright_Glider_1902.jpg",
+        "alt": "공기역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Airplane_vortex_edit.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Airplane_vortex_edit.jpg/1280px-Airplane_vortex_edit.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/3840x1080_F16_OpenFOAM.jpg/1280px-3840x1080_F16_OpenFOAM.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Smooth_Finish_Makes_Smooth_Flying_Art.IWMPST14268.jpg",
+        "alt": "공기역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/WB_Wind_Tunnel.jpg/1280px-WB_Wind_Tunnel.jpg",
+        "alt": "공기역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg/1280px-1915ca_abger_fluegel_%28cropped_and_mirrored%29.jpg",
+        "alt": "공기역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Airfoil_Kutta_condition.jpg/1280px-Airfoil_Kutta_condition.jpg",
+        "alt": "공기역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "propulsion": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/F100_F-15_engine.JPG",
+      "alt": "추진공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/F100_F-15_engine.JPG",
+        "alt": "추진공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/20140308-Jet_engine_airflow_during_take-off.jpg/1280px-20140308-Jet_engine_airflow_during_take-off.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CS-1_kis%C3%A9rleti_rep%C3%BCl%C5%91g%C3%A9p_g%C3%A1zturbina.jpg/1280px-CS-1_kis%C3%A9rleti_rep%C3%BCl%C5%91g%C3%A9p_g%C3%A1zturbina.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/ECAM.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/F100_F-15_engine.JPG/1280px-F100_F-15_engine.JPG",
+        "alt": "추진공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gas_turbine_efficiency.png",
+        "alt": "추진공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Gloster_Meteor_III_ExCC.jpg",
+        "alt": "추진공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/JT9D_on_747.JPG/1280px-JT9D_on_747.JPG",
+        "alt": "추진공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "flight-dynamics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cessna_172S_Skyhawk_%E2%80%98G-JMKE%E2%80%99_%2845077563364%29.jpg",
+      "alt": "비행역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cessna_172S_Skyhawk_%E2%80%98G-JMKE%E2%80%99_%2845077563364%29.jpg",
+        "alt": "비행역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lockheed_Martin_F-22A_Raptor_JSOH.jpg/1280px-Lockheed_Martin_F-22A_Raptor_JSOH.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aircraft_tail.JPG/1280px-Aircraft_tail.JPG",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aviation_%28Nouveaau_Larousse%2Cc._1900%29_DSCN2832.jpg/1280px-Aviation_%28Nouveaau_Larousse%2Cc._1900%29_DSCN2832.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Boeing_777-200LR_banking_over_mountain.jpg/1280px-Boeing_777-200LR_banking_over_mountain.jpg",
+        "alt": "비행역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cessna_172S_Skyhawk_%E2%80%98G-JMKE%E2%80%99_%2845077563364%29.jpg/1280px-Cessna_172S_Skyhawk_%E2%80%98G-JMKE%E2%80%99_%2845077563364%29.jpg",
+        "alt": "비행역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Color_Photographed_B-17E_in_Flight.jpg/1280px-Color_Photographed_B-17E_in_Flight.jpg",
+        "alt": "비행역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Colorado_Springs_Hot_Air_Balloon_Competition.jpg/1280px-Colorado_Springs_Hot_Air_Balloon_Competition.jpg",
+        "alt": "비행역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "spacecraft-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Soyuz_TMA-7_spacecraft2edit1.jpg",
+      "alt": "우주공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Soyuz_TMA-7_spacecraft2edit1.jpg",
+        "alt": "우주공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NASA_spacecraft_comparison.jpg/1280px-NASA_spacecraft_comparison.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Apollo_16_LM.jpg/1280px-Apollo_16_LM.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Apollo_17_Command_Module_AS17-145-22261HR.jpg/1280px-Apollo_17_Command_Module_AS17-145-22261HR.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Hubble_Space_Telescope_%2827946391011%29.jpg/1280px-Hubble_Space_Telescope_%2827946391011%29.jpg",
+        "alt": "우주공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Iss016e034191.jpg/1280px-Iss016e034191.jpg",
+        "alt": "우주공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "ship-hydrodynamics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Matthew_Baker_-_Bionique.jpg",
+      "alt": "선체유체역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Matthew_Baker_-_Bionique.jpg",
+        "alt": "선체유체역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Plano_formas.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Plano_formas.jpg/1280px-Plano_formas.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Royal_Navy_MTB_5.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ship%27s_hull_shape_en.png",
+        "alt": "선체유체역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ship%27s_hull_visible.jpg",
+        "alt": "선체유체역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ship-propeller_2000.jpg",
+        "alt": "선체유체역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/en/a/a8/F._P._Smith%27s_original_1836_screw_propeller_patent.jpg",
+        "alt": "선체유체역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "ship-structures": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Albatun_Dod.jpg",
+      "alt": "선박구조 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Albatun_Dod.jpg",
+        "alt": "선박구조 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Containerterminal_Altenwerder_%28Hamburg-Altenwerder%29.Iris_Bolten.4.phb.ajb.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Able-seaman-scaling-winch.JPG/1280px-Able-seaman-scaling-winch.JPG",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Amerigo_vespucci_1976_nyc_aufgetakelt.jpg/1280px-Amerigo_vespucci_1976_nyc_aufgetakelt.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Arklow_Valiant_%28IMO_9772541%29.jpg/1280px-Arklow_Valiant_%28IMO_9772541%29.jpg",
+        "alt": "선박구조와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Atlas_pittoresque_pl_096.jpg/1280px-Atlas_pittoresque_pl_096.jpg",
+        "alt": "선박구조 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Borobudur_ship.JPG",
+        "alt": "선박구조 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Brosen_northern_side_lauching2.jpg/1280px-Brosen_northern_side_lauching2.jpg",
+        "alt": "선박구조 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "offshore-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Gulf_Coast_Platforms.jpg",
+      "alt": "해양구조공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Gulf_Coast_Platforms.jpg",
+        "alt": "해양구조공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Kentish_Flats_185488397_729bb056f4_o.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Oil_platform_P-51_%28Brazil%29.jpg/1280px-Oil_platform_P-51_%28Brazil%29.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/LUN-A.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Crane_testing_bags_on_an_offshore_support_vessel.jpg/1280px-Crane_testing_bags_on_an_offshore_support_vessel.jpg",
+        "alt": "해양구조공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Devils_tower_2004.JPG",
+        "alt": "해양구조공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Edda_2-7C_and_rescue_boats_after_capsizing_of_ALK_NOMF-02734-1-012.jpg/1280px-Edda_2-7C_and_rescue_boats_after_capsizing_of_ALK_NOMF-02734-1-012.jpg",
+        "alt": "해양구조공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "building-structures": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg",
+      "alt": "건축구조 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg",
+        "alt": "건축구조 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Airbus_A380_blue_sky.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Burjdubaiaug92007.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Computational_engineering_icon_2.png/1280px-Computational_engineering_icon_2.png",
+        "alt": "건축구조와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/01-01-2014_-_Messeturm_-_trade_fair_tower_-_Frankfurt-_Germany_-_01_%28cropped%29.jpg/1280px-01-01-2014_-_Messeturm_-_trade_fair_tower_-_Frankfurt-_Germany_-_01_%28cropped%29.jpg",
+        "alt": "건축구조 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "building-services": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Earth_Day_Flag.png/1280px-Earth_Day_Flag.png",
+      "alt": "건축환경설비 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Earth_Day_Flag.png/1280px-Earth_Day_Flag.png",
+        "alt": "건축환경설비 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/HVAC_system_diagram.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Stacken_0c149d_1755.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bacteria_%2826_2_27%29_Airborne_microbes.jpg/1280px-Bacteria_%2826_2_27%29_Airborne_microbes.jpg",
+        "alt": "건축환경설비와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/ELIMINATE_TRIGGERS_%2814305286383%29.jpg",
+        "alt": "건축환경설비 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "construction-engineering": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Construction_Workers.jpg/1280px-Construction_Workers.jpg",
+      "alt": "시공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Construction_Workers.jpg/1280px-Construction_Workers.jpg",
+        "alt": "시공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Construction_site_in_Cologne%2C_Germany_%282017%29.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/-37_Construction.jpg/1280px--37_Construction.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/401-403-410_and_Construction_crop.png/1280px-401-403-410_and_Construction_crop.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Algamildj.jpeg",
+        "alt": "시공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Brighton_development_2024_b.jpg/1280px-Brighton_development_2024_b.jpg",
+        "alt": "시공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Construction_Storage_Site_in_Cape_Town_CBD.jpg/1280px-Construction_Storage_Site_in_Cape_Town_CBD.jpg",
+        "alt": "시공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Construction_site_Russia.jpg/1280px-Construction_site_Russia.jpg",
+        "alt": "시공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "water-quality-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dalecarlia_Water_Treatment_Plant.jpg",
+      "alt": "수질공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dalecarlia_Water_Treatment_Plant.jpg",
+        "alt": "수질공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dalecarlia_Water_Treatment_Plant.jpg/1280px-Dalecarlia_Water_Treatment_Plant.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Illustration_of_a_typical_drinking_water_treatment_process.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Imeytysallas_Virttaankankaan_tekopohjavesilaitos.JPG/1280px-Imeytysallas_Virttaankankaan_tekopohjavesilaitos.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/La_Crosse_wastewater_treatment_facility-2.jpg/1280px-La_Crosse_wastewater_treatment_facility-2.jpg",
+        "alt": "수질공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Pr%C3%A1zdn%C3%A1_aera%C4%8Dn%C3%AD_m%C3%ADstnost%2C_%C3%9AV_K%C3%A1ran%C3%BD.jpg/1280px-Pr%C3%A1zdn%C3%A1_aera%C4%8Dn%C3%AD_m%C3%ADstnost%2C_%C3%9AV_K%C3%A1ran%C3%BD.jpg",
+        "alt": "수질공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/P%C3%ADskov%C3%A9_rychlofiltry_od%C5%BEelezovny_v_K%C3%A1ran%C3%A9m_v_klidu.jpg/1280px-P%C3%ADskov%C3%A9_rychlofiltry_od%C5%BEelezovny_v_K%C3%A1ran%C3%A9m_v_klidu.jpg",
+        "alt": "수질공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Safe_drink_tap_water_map.png/1280px-Safe_drink_tap_water_map.png",
+        "alt": "수질공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "air-pollution-control": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Alicante_Tram_5.jpg/1280px-Alicante_Tram_5.jpg",
+      "alt": "대기오염제어 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Alicante_Tram_5.jpg/1280px-Alicante_Tram_5.jpg",
+        "alt": "대기오염제어 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Power_plant_Burshtyn_TES%2C_Ukraine-6057a.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%22When_the_smoke_came%22%2C_air_pollution_in_Shanghai.jpg/1280px-%22When_the_smoke_came%22%2C_air_pollution_in_Shanghai.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Acid_rain_woods1.JPG",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "대기오염제어와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Agbogbloshie%2C_Ghana_2019.jpg/1280px-Agbogbloshie%2C_Ghana_2019.jpg",
+        "alt": "대기오염제어 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Inside_of_the_electrostatic_precipitator.jpg",
+        "alt": "대기오염제어 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Collection_electrode_of_electrostatic_precipitator_in_waste_incineration_plant_in_Gdansk.jpg/1280px-Collection_electrode_of_electrostatic_precipitator_in_waste_incineration_plant_in_Gdansk.jpg",
+        "alt": "대기오염제어 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "waste-management": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Agbogbloshie_Ghana.jpg/1280px-Agbogbloshie_Ghana.jpg",
+      "alt": "폐기물관리 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Agbogbloshie_Ghana.jpg/1280px-Agbogbloshie_Ghana.jpg",
+        "alt": "폐기물관리 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Soph%C3%A4mtning_2010.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Architectural_drawing_mmbw_spotswood_sewerage_pumping_station.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bedrijfsafval.jpg/1280px-Bedrijfsafval.jpg",
+        "alt": "폐기물관리와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Bin.JPG",
+        "alt": "폐기물관리 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/RecyclingSymbolGreen.png",
+        "alt": "폐기물관리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/ACT_recycling_truck.jpg",
+        "alt": "폐기물관리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "reactor-theory": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Elektrownia_Ignalina.jpg",
+      "alt": "원자로이론 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Elektrownia_Ignalina.jpg",
+        "alt": "원자로이론 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/CANDU_at_Qinshan.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/ChicagoPileTeam.png/1280px-ChicagoPileTeam.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Diablo_canyon_nuclear_power_plant.jpg/1280px-Diablo_canyon_nuclear_power_plant.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Partially-reflected-plutonium-sphere.jpeg",
+        "alt": "원자로이론와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Partially-reflected-plutonium-sphere.jpeg/1280px-Partially-reflected-plutonium-sphere.jpeg",
+        "alt": "원자로이론 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "radiation-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Cloud_chambers_played_an_important_role_of_particle_detectors.jpg",
+      "alt": "방사선공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Cloud_chambers_played_an_important_role_of_particle_detectors.jpg",
+        "alt": "방사선공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Cyclotron_with_glowing_beam.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/G_radiation-level_scale_01.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/World_War_One%2C_France%3B_a_radiographer_wearing_protective_Wellcome_V0030067.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Crookes_tube_xray_experiment.jpg",
+        "alt": "방사선공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Dose_quantities_and_units.png",
+        "alt": "방사선공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ehrenmal_der_Radiologie_%28Hamburg-St._Georg%29.1.ajb.jpg/1280px-Ehrenmal_der_Radiologie_%28Hamburg-St._Georg%29.1.ajb.jpg",
+        "alt": "방사선공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/International_policy_system_radiological_protection.png",
+        "alt": "방사선공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "nuclear-fuel-cycle": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nuclear_Fuel_Cycle.png",
+      "alt": "핵연료공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nuclear_Fuel_Cycle.png",
+        "alt": "핵연료공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Nuclear_Fuel_Cycle_%2844021369082%29_%28cropped%29.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/IFR_concept.png/1280px-IFR_concept.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ifr_concept.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Nuclear_fuel_pellets.jpeg",
+        "alt": "핵연료공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Spent_Fuel_Storage_%2825865854820%29.png/1280px-Spent_Fuel_Storage_%2825865854820%29.png",
+        "alt": "핵연료공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/RIAN_archive_132602_Fuel_assembly_final_inspection.jpg",
+        "alt": "핵연료공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "petroleum-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Contour_map_software_screen_snapshot_of_isopach_map_for_8500ft_deep_OIL_reservoir_with_a_Fault_line.jpg",
+      "alt": "석유공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Contour_map_software_screen_snapshot_of_isopach_map_for_8500ft_deep_OIL_reservoir_with_a_Fault_line.jpg",
+        "alt": "석유공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Computational_engineering_icon_2.png/1280px-Computational_engineering_icon_2.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/West_Texas_Pumpjack.JPG",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2005_Baldrige_Award_Winner%2C_DynMcDermott_Petroleum_Operations_%285940301415%29.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2021-10-27_Mina_Matan_Fetok_Maus-Suai.jpg/1280px-2021-10-27_Mina_Matan_Fetok_Maus-Suai.jpg",
+        "alt": "석유공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Abandoned_oil_well_FWS_13536.jpg/1280px-Abandoned_oil_well_FWS_13536.jpg",
+        "alt": "석유공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Anglo-Persian_Oil_Company_workers_%282%29.jpg",
+        "alt": "석유공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Casing_%26_Temporary_Home.JPG/1280px-Casing_%26_Temporary_Home.JPG",
+        "alt": "석유공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "mineral-resources": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bingham_Canyon_April_2005.jpg/1280px-Bingham_Canyon_April_2005.jpg",
+      "alt": "자원개발공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bingham_Canyon_April_2005.jpg/1280px-Bingham_Canyon_April_2005.jpg",
+        "alt": "자원개발공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sulphur_Mining_at_Kawah_Ijen_3.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Abandoned_Metal_Recycling_Plant.png/1280px-Abandoned_Metal_Recycling_Plant.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Artisanal_gold_Dodoma001.jpg/1280px-Artisanal_gold_Dodoma001.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Artisanal_mine_interior_near_Lows_Creek_Mpumalanga_01.jpg",
+        "alt": "자원개발공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bagger-garzweiler.jpg/1280px-Bagger-garzweiler.jpg",
+        "alt": "자원개발공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Caterpillar_Highwall_Mine_HW300.jpg/1280px-Caterpillar_Highwall_Mine_HW300.jpg",
+        "alt": "자원개발공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "renewable-energy-engineering": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Andasol_Guadix_4.jpg",
+      "alt": "신재생에너지공학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Andasol_Guadix_4.jpg",
+        "alt": "신재생에너지공학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2011-05-10_18-57-46_Switzerland_-_Wil_crop.jpg/1280px-2011-05-10_18-57-46_Switzerland_-_Wil_crop.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SoSie%2BSoSchiff_Ansicht.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/AWM-Munich-ETFE-Cushions-Photovoltaic.jpg/1280px-AWM-Munich-ETFE-Cushions-Photovoltaic.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "신재생에너지공학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Wind_power_plants_in_Xinjiang%2C_China.jpg",
+        "alt": "신재생에너지공학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/20240706_Energy_storage_-_renewable_energy_-_battery_-_100_ms.gif/1280px-20240706_Energy_storage_-_renewable_energy_-_battery_-_100_ms.gif",
+        "alt": "신재생에너지공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Abspannportal.jpg/1280px-Abspannportal.jpg",
+        "alt": "신재생에너지공학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "biomechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Giovanni_Borelli_-_lim_joints_%28De_Motu_Animalium%29.jpg",
+      "alt": "생체역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Giovanni_Borelli_-_lim_joints_%28De_Motu_Animalium%29.jpg",
+        "alt": "생체역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Issoria_lathonia.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Penguinu.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Protein_translation.gif",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Redbloodcells.jpg",
+        "alt": "생체역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Alternating_Tripod_Gait.webm/960px-Alternating_Tripod_Gait.webm.jpg",
+        "alt": "생체역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Elephant_walking.gif",
+        "alt": "생체역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Gait-of-healthy-Hamster.ogv/500px-Gait-of-healthy-Hamster.ogv.jpg",
+        "alt": "생체역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "medical-imaging": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/CT_Scan_General_Illustration.jpg",
+      "alt": "의료영상 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/CT_Scan_General_Illustration.jpg",
+        "alt": "의료영상 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/A_nuclear_medicine_machine_is_used_for_medical_imaging_in_a_hospital_in_North_Carolina_04.jpg/1280px-A_nuclear_medicine_machine_is_used_for_medical_imaging_in_a_hospital_in_North_Carolina_04.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/A_nuclear_medicine_machine_is_used_for_medical_imaging_in_a_hospital_in_North_Carolina_05.jpg/1280px-A_nuclear_medicine_machine_is_used_for_medical_imaging_in_a_hospital_in_North_Carolina_05.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Abdominal_Ultrasound_General_Illustration.jpg/1280px-Abdominal_Ultrasound_General_Illustration.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/CT_Brain_Scan.jpg/1280px-CT_Brain_Scan.jpg",
+        "alt": "의료영상와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Derivative_of_medical_imaging.jpg/1280px-Derivative_of_medical_imaging.jpg",
+        "alt": "의료영상 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/MRI_Scan_General_Illustration.jpg",
+        "alt": "의료영상 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/1206_FMRI.jpg",
+        "alt": "의료영상 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "biosignal-processing": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/12_lead_ECG_of_a_26_year_old_male.jpg",
+      "alt": "생체신호처리 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/12_lead_ECG_of_a_26_year_old_male.jpg",
+        "alt": "생체신호처리 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Animation_of_ECG_Limb_Leads.gif/1280px-Animation_of_ECG_Limb_Leads.gif",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BASA-532K-1-2-15-Ran_Bosilek.jpg/1280px-BASA-532K-1-2-15-Ran_Bosilek.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bare_chest_of_a_old_man_for_ECG_with_probes_%2836506%29.jpg/1280px-Bare_chest_of_a_old_man_for_ECG_with_probes_%2836506%29.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/ECG_limb_and_chest_electrodes_placement.png/1280px-ECG_limb_and_chest_electrodes_placement.png",
+        "alt": "생체신호처리와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/ECG_principle_slow.gif",
+        "alt": "생체신호처리 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Spike-waves.png",
+        "alt": "생체신호처리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/1st-eeg.png",
+        "alt": "생체신호처리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "semiconductor-devices": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Semiconductor_outlines.jpg",
+      "alt": "반도체소자 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Semiconductor_outlines.jpg",
+        "alt": "반도체소자 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png/1280px-How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/D2PAK.JPG",
+        "alt": "반도체소자와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/FINFET_MOSFET.png",
+        "alt": "반도체소자 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Diode-closeup.jpg",
+        "alt": "반도체소자 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2-50A_2_%282%29.JPG",
+        "alt": "반도체소자 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "semiconductor-process": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+      "alt": "반도체공정 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+        "alt": "반도체공정 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/4-fach-NAND-C10.JPG",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png/1280px-How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Intel_Fab_12%2C_Fab_22%2C_Fab_32.jpg/1280px-Intel_Fab_12%2C_Fab_22%2C_Fab_32.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Semiconductor_photomask.jpg/1280px-Semiconductor_photomask.jpg",
+        "alt": "반도체공정와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg",
+        "alt": "반도체공정 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg/1280px-5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg",
+        "alt": "반도체공정 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/DUV_vs_EUV_line_edge_variability.png",
+        "alt": "반도체공정 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "vlsi-design": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Intel_8080_open-closed.jpg",
+      "alt": "VLSI설계 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Intel_8080_open-closed.jpg",
+        "alt": "VLSI설계 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Diopsis.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Intel_8080_open-closed.jpg/1280px-Intel_8080_open-closed.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/FlowPhysicalDesign.png/1280px-FlowPhysicalDesign.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Integrated_circuit_design.png",
+        "alt": "VLSI설계와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Integrated_circuit_designer_Hughes_Aircraft_Company.jpg/1280px-Integrated_circuit_designer_Hughes_Aircraft_Company.jpg",
+        "alt": "VLSI설계 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
+        "alt": "VLSI설계 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Vlsiopamp2.gif",
+        "alt": "VLSI설계 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "machine-learning": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Decision_Tree.jpg",
+      "alt": "기계학습 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Decision_Tree.jpg",
+        "alt": "기계학습 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Complex-adaptive-system.jpg/1280px-Complex-adaptive-system.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Glenfinnan_Viaduct_-_2022_%28cropped%29.jpg/1280px-Glenfinnan_Viaduct_-_2022_%28cropped%29.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Supervised_and_unsupervised_learning.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Task-guidance.png",
+        "alt": "기계학습와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cart_tree_kyphosis.png",
+        "alt": "기계학습 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "deep-learning": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Deep_Learning.jpg",
+      "alt": "딥러닝 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Deep_Learning.jpg",
+        "alt": "딥러닝 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Deep_Learning_in_mussel_farming.webm/1280px-Deep_Learning_in_mussel_farming.webm.jpg",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jimmy_Wales_in_France%2C_with_the_style_of_Munch%27s_%22The_Scream%22_applied_using_neural_style_transfer.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/1D_Convolutional_Neural_Network_feed_forward_example.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Conv_layer.png",
+        "alt": "딥러닝와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Conv_layers.png",
+        "alt": "딥러닝 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Convolutional_neural_network%2C_boundary_conditions.png/1280px-Convolutional_neural_network%2C_boundary_conditions.png",
+        "alt": "딥러닝 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Convolutional_neural_network%2C_convolution_worked_example.png/1280px-Convolutional_neural_network%2C_convolution_worked_example.png",
+        "alt": "딥러닝 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "computer-vision": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/DARPA_Visual_Media_Reasoning_Concept_Video.ogv/330px-DARPA_Visual_Media_Reasoning_Concept_Video.ogv.jpg",
+      "alt": "컴퓨터비전 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/DARPA_Visual_Media_Reasoning_Concept_Video.ogv/330px-DARPA_Visual_Media_Reasoning_Concept_Video.ogv.jpg",
+        "alt": "컴퓨터비전 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Finger_sensor.webp",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Intersection_over_Union_-_object_detection_bounding_boxes.jpg",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/LiDAR_Scanner_and_Back_Camera_of_iPad_Pro_2020_-_3.jpg/1280px-LiDAR_Scanner_and_Back_Camera_of_iPad_Pro_2020_-_3.jpg",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mars_Science_Laboratory%2C_2011-Present.jpg",
+        "alt": "컴퓨터비전와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/SRT_Shape_Recognition_Technology.png",
+        "alt": "컴퓨터비전 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Silicon_Sensor.webp",
+        "alt": "컴퓨터비전 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Model_of_a_segmented_femur_-_journal.pone.0079004.g005.png",
+        "alt": "컴퓨터비전 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "natural-language-processing": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Entity_Linking_-_Example_of_pipeline.png/1280px-Entity_Linking_-_Example_of_pipeline.png",
+      "alt": "자연어처리 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Entity_Linking_-_Example_of_pipeline.png/1280px-Entity_Linking_-_Example_of_pipeline.png",
+        "alt": "자연어처리 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Eustagger_euskal_lematizatzailearen_adibidea.png",
+        "alt": "쉬운 설명·개념 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hebrew_stop_words_word_cloud.png",
+        "alt": "원리 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Energy-use-ai-queries.png/1280px-Energy-use-ai-queries.png",
+        "alt": "심화 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Estimated_training_cost_of_some_AI_models_-_2024_AI_index.jpg/1280px-Estimated_training_cost_of_some_AI_models_-_2024_AI_index.jpg",
+        "alt": "자연어처리와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/LLM_emergent_benchmarks.png/1280px-LLM_emergent_benchmarks.png",
+        "alt": "자연어처리 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Multiple_attention_heads.png",
+        "alt": "자연어처리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Socrates.png",
+        "alt": "자연어처리 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "data-structures": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Binary_Heap_with_Array_Implementation.JPG",
+      "alt": "자료구조의 모습",
+      "credit": "Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Binary_Heap_with_Array_Implementation.JPG",
+        "alt": "자료구조 관련 사진 1",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/ExtractingFromBinaryHeap.gif",
+        "alt": "자료구조 관련 사진 2",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/InsertingIntoBinaryHeap.gif",
+        "alt": "자료구조 관련 사진 3",
+        "credit": "Wikimedia Commons"
+      }
+    ]
+  },
+  "ergonomics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Desk_chair.jpg",
+      "alt": "인간공학의 모습",
+      "credit": "Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Desk_chair.jpg",
+        "alt": "인간공학 관련 사진 1",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Aeron_chair_Brooklyn_Museum.jpg",
+        "alt": "인간공학 관련 사진 2",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Darwin%27s_chair_Wellcome_M0003080.jpg/1280px-Charles_Darwin%27s_chair_Wellcome_M0003080.jpg",
+        "alt": "인간공학 관련 사진 3",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Charles_Eames_chair_EA_119_Hopsak.jpg",
+        "alt": "인간공학 관련 사진 4",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kodex_L%C3%B6ffelholz_-_Biblioteka_Jagiello%C5%84ska_Ms_Berol_Germ_Qu_132_-_fol_10r.jpg",
+        "alt": "인간공학 관련 사진 5",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Leap-Chair.png",
+        "alt": "인간공학 관련 사진 6",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leather_executive_chair.jpg",
+        "alt": "인간공학 관련 사진 7",
+        "credit": "Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ngv_design%2C_frank_lloyd_wright%2C_office_chair_larkin%2C_1904-06_02.JPG",
+        "alt": "인간공학 관련 사진 8",
+        "credit": "Wikimedia Commons"
       }
     ]
   }
