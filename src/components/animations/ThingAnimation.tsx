@@ -12,6 +12,24 @@ const TouchscreenAnim = dynamic(() => import("./TouchscreenAnim"), {
   ssr: false,
 });
 const WingAnim = dynamic(() => import("./WingAnim"), { ssr: false });
+const WashingMachineAnim = dynamic(() => import("./WashingMachineAnim"), {
+  ssr: false,
+});
+const AirConditionerAnim = dynamic(() => import("./AirConditionerAnim"), {
+  ssr: false,
+});
+const VacuumAnim = dynamic(() => import("./VacuumAnim"), { ssr: false });
+const LedAnim = dynamic(() => import("./LedAnim"), { ssr: false });
+const SpeakerAnim = dynamic(() => import("./SpeakerAnim"), { ssr: false });
+const WifiAnim = dynamic(() => import("./WifiAnim"), { ssr: false });
+const SolarAnim = dynamic(() => import("./SolarAnim"), { ssr: false });
+const WindTurbineAnim = dynamic(() => import("./WindTurbineAnim"), {
+  ssr: false,
+});
+const HelicopterAnim = dynamic(() => import("./HelicopterAnim"), {
+  ssr: false,
+});
+const CameraAnim = dynamic(() => import("./CameraAnim"), { ssr: false });
 
 const MAP: Record<string, React.ComponentType> = {
   microwave: MicrowaveAnim,
@@ -20,6 +38,16 @@ const MAP: Record<string, React.ComponentType> = {
   transistor: TransistorAnim,
   touchscreen: TouchscreenAnim,
   "airplane-wing": WingAnim,
+  "washing-machine": WashingMachineAnim,
+  "air-conditioner": AirConditionerAnim,
+  "vacuum-cleaner": VacuumAnim,
+  led: LedAnim,
+  speaker: SpeakerAnim,
+  "wifi-router": WifiAnim,
+  "solar-panel": SolarAnim,
+  "wind-turbine": WindTurbineAnim,
+  helicopter: HelicopterAnim,
+  "digital-camera": CameraAnim,
 };
 
 export default function ThingAnimation({ slug }: { slug: string }) {
