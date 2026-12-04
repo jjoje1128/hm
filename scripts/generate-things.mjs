@@ -1,6 +1,7 @@
 import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { scienceItems } from "./science-items.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
@@ -8,7 +9,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 /** @typedef {{ slug: string, name: string, category: string, summary: string, steps: [string, string, string], everydayLink: string, figure: string, captions: [string, string, string], quiz: [Q, Q, Q] }} Item */
 
 /** @type {Item[]} */
-const items = [
+const baseItems = [
   {
     slug: "microwave",
     name: "전자레인지",
@@ -1113,13 +1114,19 @@ const items = [
   },
 ];
 
+/** @type {Item[]} */
+const items = [...baseItems, ...scienceItems];
+
 const header = `export type Category =
   | "생활가전"
   | "전자·반도체"
   | "에너지"
   | "항공·우주"
   | "기계·물리"
-  | "생활·안전";
+  | "생활·안전"
+  | "생물"
+  | "화학"
+  | "지구과학";
 
 export type QuizQuestion = {
   question: string;
@@ -1147,6 +1154,9 @@ export const CATEGORIES: Category[] = [
   "항공·우주",
   "기계·물리",
   "생활·안전",
+  "생물",
+  "화학",
+  "지구과학",
 ];
 
 export const things: Thing[] = [

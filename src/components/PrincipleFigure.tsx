@@ -264,6 +264,147 @@ function Diagram({ thing }: { thing: Thing }) {
           <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
         </Frame>
       );
+    case "photosynthesis":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <circle cx="90" cy="80" r="26" className="fill-amber-300" />
+          <ellipse cx="320" cy="170" rx="90" ry="50" className="fill-emerald-400/80 stroke-emerald-700" strokeWidth="2" />
+          <text x="320" y="175" textAnchor="middle" className="fill-emerald-950 text-[12px] font-semibold">엽록체</text>
+          <path d="M120 90 L230 150" className="stroke-amber-500" strokeWidth="3" markerEnd="url(#arrow)" />
+          <text x="140" y="130" className="fill-slate-600 text-[11px] dark:fill-slate-300">빛</text>
+          <path d="M200 230 L260 190" className="stroke-sky-500" strokeWidth="2" markerEnd="url(#arrow)" />
+          <text x="175" y="250" className="fill-sky-700 text-[11px]">CO₂·물</text>
+          <path d="M380 150 L480 100" className="stroke-teal-600" strokeWidth="2" markerEnd="url(#arrow)" />
+          <text x="430" y="90" className="fill-teal-700 text-[11px]">당·산소</text>
+          <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
+        </Frame>
+      );
+    case "earthquake":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <rect x="40" y="200" width="560" height="40" className="fill-amber-200 dark:fill-amber-900" />
+          <path d="M40 200 L200 120 L360 200 L520 90 L600 200" fill="none" className="stroke-slate-600" strokeWidth="4" />
+          <line x1="300" y1="200" x2="340" y2="140" className="stroke-rose-500" strokeWidth="4" />
+          <circle cx="320" cy="170" r="10" className="fill-rose-600" />
+          <text x="335" y="165" className="fill-rose-700 text-[11px] font-semibold dark:fill-rose-300">진원</text>
+          {[1, 2, 3].map((i) => (
+            <circle key={i} cx="320" cy="170" r={20 + i * 28} fill="none" className="stroke-rose-400/50" strokeWidth="2" />
+          ))}
+          <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
+        </Frame>
+      );
+    case "volcano":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <path d="M120 260 L280 80 L440 260 Z" className="fill-stone-400 stroke-stone-600" strokeWidth="2" />
+          <ellipse cx="280" cy="250" rx="50" ry="20" className="fill-orange-500/80" />
+          <path d="M260 250 L270 120 L290 120 L300 250" className="fill-orange-400/70" />
+          <circle cx="280" cy="70" r="18" className="fill-orange-500" />
+          <path d="M260 50 Q280 20 300 50" fill="none" className="stroke-slate-500" strokeWidth="3" />
+          <Callouts captions={captions} positions={[{ x: 70, y: 310 }, { x: 250, y: 310 }, { x: 430, y: 310 }]} />
+        </Frame>
+      );
+    case "watercycle":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <ellipse cx="160" cy="230" rx="100" ry="40" className="fill-sky-400/70" />
+          <text x="160" y="235" textAnchor="middle" className="fill-sky-950 text-[11px]">바다</text>
+          <path d="M160 190 C180 120 260 90 320 100" fill="none" className="stroke-sky-500" strokeWidth="3" markerEnd="url(#arrow)" />
+          <ellipse cx="380" cy="90" rx="70" ry="28" className="fill-slate-300 dark:fill-slate-600" />
+          <text x="380" y="95" textAnchor="middle" className="fill-slate-700 text-[11px] dark:fill-slate-200">구름</text>
+          <path d="M400 120 L420 180" className="stroke-sky-600" strokeWidth="2" markerEnd="url(#arrow)" />
+          <path d="M420 200 C360 220 280 230 220 230" fill="none" className="stroke-teal-600" strokeWidth="3" markerEnd="url(#arrow)" />
+          <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
+        </Frame>
+      );
+    case "atom":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <circle cx="320" cy="160" r="22" className="fill-rose-500" />
+          <text x="320" y="165" textAnchor="middle" className="fill-white text-[10px] font-bold">핵</text>
+          <ellipse cx="320" cy="160" rx="120" ry="50" fill="none" className="stroke-sky-500" strokeWidth="2" />
+          <ellipse cx="320" cy="160" rx="80" ry="100" fill="none" className="stroke-teal-500" strokeWidth="2" transform="rotate(40 320 160)" />
+          <circle cx="440" cy="160" r="8" className="fill-sky-400" />
+          <circle cx="280" cy="70" r="8" className="fill-teal-400" />
+          <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
+        </Frame>
+      );
+    case "dna":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <g key={i}>
+              <circle cx={200 + i * 40} cy={100 + (i % 2) * 40} r="10" className="fill-teal-500" />
+              <circle cx={200 + i * 40} cy={220 - (i % 2) * 40} r="10" className="fill-amber-500" />
+              <line x1={200 + i * 40} y1={100 + (i % 2) * 40} x2={200 + i * 40} y2={220 - (i % 2) * 40} className="stroke-slate-400" strokeWidth="2" />
+            </g>
+          ))}
+          <path d="M190 100 C260 40 360 40 450 100" fill="none" className="stroke-teal-600" strokeWidth="3" />
+          <path d="M190 220 C260 280 360 280 450 220" fill="none" className="stroke-amber-600" strokeWidth="3" />
+          <Callouts captions={captions} positions={[{ x: 70, y: 310 }, { x: 250, y: 310 }, { x: 430, y: 310 }]} />
+        </Frame>
+      );
+    case "plates":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <rect x="60" y="140" width="200" height="70" rx="8" className="fill-amber-200 stroke-amber-700 dark:fill-amber-900" strokeWidth="2" />
+          <rect x="280" y="130" width="200" height="70" rx="8" className="fill-orange-200 stroke-orange-700 dark:fill-orange-900" strokeWidth="2" />
+          <path d="M250 175 H290" className="stroke-rose-500" strokeWidth="3" markerEnd="url(#arrow)" />
+          <path d="M160 240 C200 280 360 280 420 240" fill="none" className="stroke-stone-500" strokeWidth="3" strokeDasharray="6 4" />
+          <text x="320" y="270" textAnchor="middle" className="fill-stone-600 text-[11px] dark:fill-stone-300">맨틀 대류</text>
+          <Callouts captions={captions} positions={[{ x: 70, y: 310 }, { x: 250, y: 310 }, { x: 430, y: 310 }]} />
+        </Frame>
+      );
+    case "greenhouse":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <circle cx="100" cy="80" r="24" className="fill-amber-300" />
+          <rect x="180" y="200" width="320" height="40" className="fill-emerald-600/70" />
+          <path d="M130 100 L300 200" className="stroke-amber-500" strokeWidth="3" markerEnd="url(#arrow)" />
+          <path d="M340 200 L340 120" className="stroke-orange-500" strokeWidth="3" markerEnd="url(#arrow)" />
+          <path d="M360 130 C400 90 480 90 520 130" fill="none" className="stroke-rose-400" strokeWidth="3" />
+          <path d="M400 140 L380 190" className="stroke-rose-500" strokeWidth="2" markerEnd="url(#arrow)" />
+          <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
+        </Frame>
+      );
+    case "respiration":
+    case "membrane":
+    case "enzyme":
+    case "circulation":
+    case "neuron":
+    case "digestion":
+    case "foodchain":
+    case "osmosis":
+    case "bond":
+    case "acidbase":
+    case "redox":
+    case "water":
+    case "dissolve":
+    case "combustion":
+    case "catalyst":
+    case "electrolysis":
+    case "polymer":
+    case "tsunami":
+    case "seasons":
+    case "tide":
+    case "rockcycle":
+    case "atmosphere":
+    case "front":
+    case "geomagnetic":
+      return (
+        <Frame title={`${name} 원리 도해`}>
+          <rect x="100" y="70" width="440" height="170" rx="20" className="fill-white/80 stroke-teal-500 dark:fill-slate-800" strokeWidth="2" />
+          <circle cx="200" cy="155" r="40" className="fill-teal-100 stroke-teal-600 dark:fill-teal-950" strokeWidth="2" />
+          <text x="200" y="160" textAnchor="middle" className="fill-teal-800 text-[13px] font-bold dark:fill-teal-200">1</text>
+          <circle cx="320" cy="155" r="40" className="fill-sky-100 stroke-sky-600 dark:fill-sky-950" strokeWidth="2" />
+          <text x="320" y="160" textAnchor="middle" className="fill-sky-800 text-[13px] font-bold dark:fill-sky-200">2</text>
+          <circle cx="440" cy="155" r="40" className="fill-amber-100 stroke-amber-600 dark:fill-amber-950" strokeWidth="2" />
+          <text x="440" y="160" textAnchor="middle" className="fill-amber-800 text-[13px] font-bold dark:fill-amber-200">3</text>
+          <path d="M240 155 H280" className="stroke-slate-400" strokeWidth="2" markerEnd="url(#arrow)" />
+          <path d="M360 155 H400" className="stroke-slate-400" strokeWidth="2" markerEnd="url(#arrow)" />
+          <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
+        </Frame>
+      );
     default:
       return (
         <Frame title={`${name} 원리 도해`}>
