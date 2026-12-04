@@ -278,7 +278,7 @@ export function applyEnrichment<T extends Enrichable>(thing: T): T {
     patch?.captions
       ? merged.captions
       : merged.captions.map((c) =>
-          c.length >= 14 ? c : `${c} — 그림에서 찾아보세요`,
+          c.length >= 14 ? c : `${c} — 사진과 함께 살펴보세요`,
         )
   ) as T["captions"];
 

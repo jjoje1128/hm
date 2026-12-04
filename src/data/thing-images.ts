@@ -44,12 +44,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cooking_with_radio_waves_-_Short_Wave_Craft_Nov_1933_cover.jpg",
-        "alt": "전자레인지 원리 도해용 장면",
+        "alt": "전자레인지 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Fiskarsin_mikrouuni_1965_%282%29.jpg/1280px-Fiskarsin_mikrouuni_1965_%282%29.jpg",
-        "alt": "전자레인지 이해 확인 장면",
+        "alt": "전자레인지 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -93,12 +93,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Commercial_Refrigerator_Advertisement_1905.jpg/1280px-Commercial_Refrigerator_Advertisement_1905.jpg",
-        "alt": "냉장고 원리 도해용 장면",
+        "alt": "냉장고 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/DOMELRE_refrigerator_c._1914.png",
-        "alt": "냉장고 이해 확인 장면",
+        "alt": "냉장고 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -142,12 +142,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/DAIKIN_AIR_CONDITIONER_INDOOR_UNIT.jpg/1280px-DAIKIN_AIR_CONDITIONER_INDOOR_UNIT.jpg",
-        "alt": "에어컨 원리 도해용 장면",
+        "alt": "에어컨 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/DAIKIN_AIR_CONDITIONER_INDOOR_UNIT_%284%29.jpg/1280px-DAIKIN_AIR_CONDITIONER_INDOOR_UNIT_%284%29.jpg",
-        "alt": "에어컨 이해 확인 장면",
+        "alt": "에어컨 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -191,12 +191,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Fulling_mill_bockler.jpg",
-        "alt": "세탁기 원리 도해용 장면",
+        "alt": "세탁기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/GE_2_Speed_Commercial_Washers.JPG/1280px-GE_2_Speed_Commercial_Washers.JPG",
-        "alt": "세탁기 이해 확인 장면",
+        "alt": "세탁기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -240,12 +240,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Dusting_brush_rus.png",
-        "alt": "청소기 원리 도해용 장면",
+        "alt": "청소기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dyson_DC01._01.jpg/1280px-Dyson_DC01._01.jpg",
-        "alt": "청소기 이해 확인 장면",
+        "alt": "청소기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -289,12 +289,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Excelsior_hair_dryer_1962.jpg/1280px-Excelsior_hair_dryer_1962.jpg",
-        "alt": "헤어드라이어 원리 도해용 장면",
+        "alt": "헤어드라이어 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Girl_under_hair_dryer%2C_1958.jpg",
-        "alt": "헤어드라이어 이해 확인 장면",
+        "alt": "헤어드라이어 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -338,12 +338,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Korb_mit_Br%C3%B6tchen.JPG",
-        "alt": "토스터 원리 도해용 장면",
+        "alt": "토스터 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Aberdour_Castle_-_Dough_Trough.jpg/1280px-Aberdour_Castle_-_Dough_Trough.jpg",
-        "alt": "토스터 이해 확인 장면",
+        "alt": "토스터 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -387,12 +387,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Batteries.jpg",
-        "alt": "리튬이온 배터리 원리 도해용 장면",
+        "alt": "리튬이온 배터리 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2011-04-04_18-35-26_267.jpg/1280px-2011-04-04_18-35-26_267.jpg",
-        "alt": "리튬이온 배터리 이해 확인 장면",
+        "alt": "리튬이온 배터리 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -436,12 +436,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cleaning_solar_panel.jpg/1280px-Cleaning_solar_panel.jpg",
-        "alt": "태양광 패널 원리 도해용 장면",
+        "alt": "태양광 패널 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg/1280px-Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg",
-        "alt": "태양광 패널 이해 확인 장면",
+        "alt": "태양광 패널 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -485,12 +485,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/EERE_illust_large_turbine.gif",
-        "alt": "풍력 발전기 원리 도해용 장면",
+        "alt": "풍력 발전기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Fausto_Veranzio_wind_turbine.jpg",
-        "alt": "풍력 발전기 이해 확인 장면",
+        "alt": "풍력 발전기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -534,12 +534,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Drehstromtransformater_im_Schnitt_Hochspannung.jpg",
-        "alt": "변압기 원리 도해용 장면",
+        "alt": "변압기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/EI-transformer_core_interleaved_with_flux_paths.png/1280px-EI-transformer_core_interleaved_with_flux_paths.png",
-        "alt": "변압기 이해 확인 장면",
+        "alt": "변압기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -583,12 +583,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Jedlik_motor.jpg",
-        "alt": "전기 모터 원리 도해용 장면",
+        "alt": "전기 모터 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Miniature_Coreless_DC_Motor.jpg/1280px-Miniature_Coreless_DC_Motor.jpg",
-        "alt": "전기 모터 이해 확인 장면",
+        "alt": "전기 모터 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -627,12 +627,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Generator-20071117.jpg/1280px-Generator-20071117.jpg",
-        "alt": "발전기 원리 도해용 장면",
+        "alt": "발전기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Glen_Canyon_Dam_and_Bridge.JPG/1280px-Glen_Canyon_Dam_and_Bridge.JPG",
-        "alt": "발전기 이해 확인 장면",
+        "alt": "발전기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -676,12 +676,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Heinrich_Welker.jpg",
-        "alt": "반도체(트랜지스터) 원리 도해용 장면",
+        "alt": "반도체(트랜지스터) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Herbert_F._Matar%C3%A9_1950.png",
-        "alt": "반도체(트랜지스터) 이해 확인 장면",
+        "alt": "반도체(트랜지스터) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -725,12 +725,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Digitally_printed_LED_wallpaper_Dolomites.jpg/1280px-Digitally_printed_LED_wallpaper_Dolomites.jpg",
-        "alt": "LED 원리 도해용 장면",
+        "alt": "LED 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Genesis_G90_RS4_Bariloche_Brown_%2811%29.jpg/1280px-Genesis_G90_RS4_Bariloche_Brown_%2811%29.jpg",
-        "alt": "LED 이해 확인 장면",
+        "alt": "LED 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -774,12 +774,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Hear_Music_touchscreen.jpg/1280px-Hear_Music_touchscreen.jpg",
-        "alt": "스마트폰 터치스크린 원리 도해용 장면",
+        "alt": "스마트폰 터치스크린 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/IPad_with_extensive_fingerprints_and_smudges.jpg/1280px-IPad_with_extensive_fingerprints_and_smudges.jpg",
-        "alt": "스마트폰 터치스크린 이해 확인 장면",
+        "alt": "스마트폰 터치스크린 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -823,12 +823,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/4-Wege_Lautsprecher.jpg",
-        "alt": "스피커 원리 도해용 장면",
+        "alt": "스피커 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/45_record.png",
-        "alt": "스피커 이해 확인 장면",
+        "alt": "스피커 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -872,12 +872,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/3GN.jpg",
-        "alt": "와이파이 공유기 원리 도해용 장면",
+        "alt": "와이파이 공유기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/5_GHz_Wi-Fi_spectrum_screenshot.png",
-        "alt": "와이파이 공유기 이해 확인 장면",
+        "alt": "와이파이 공유기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -921,12 +921,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Disassembled_digital_camera.jpg",
-        "alt": "디지털 카메라 원리 도해용 장면",
+        "alt": "디지털 카메라 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hasselblad_503CW_V96C.jpg/1280px-Hasselblad_503CW_V96C.jpg",
-        "alt": "디지털 카메라 이해 확인 장면",
+        "alt": "디지털 카메라 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -970,12 +970,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Fiber_optic_illuminated.jpg/1280px-Fiber_optic_illuminated.jpg",
-        "alt": "광섬유 원리 도해용 장면",
+        "alt": "광섬유 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Figure1_Wiki_FS-01.png/1280px-Figure1_Wiki_FS-01.png",
-        "alt": "광섬유 이해 확인 장면",
+        "alt": "광섬유 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1019,12 +1019,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Broken_HDD_head_%28kaputt%29.jpg/1280px-Broken_HDD_head_%28kaputt%29.jpg",
-        "alt": "하드디스크 원리 도해용 장면",
+        "alt": "하드디스크 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Circuit_board_of_a_Samsung_hard_disk_MP0402H.jpg/1280px-Circuit_board_of_a_Samsung_hard_disk_MP0402H.jpg",
-        "alt": "하드디스크 이해 확인 장면",
+        "alt": "하드디스크 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1068,12 +1068,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Master-Slave-Steckdose.jpg/1280px-Master-Slave-Steckdose.jpg",
-        "alt": "멀티탭 원리 도해용 장면",
+        "alt": "멀티탭 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
-        "alt": "멀티탭 이해 확인 장면",
+        "alt": "멀티탭 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1117,12 +1117,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Arc-chute_1.21.1.jpg/1280px-Arc-chute_1.21.1.jpg",
-        "alt": "차단기(두꺼비집) 원리 도해용 장면",
+        "alt": "차단기(두꺼비집) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Breaker3phase2a_proc.jpg/1280px-Breaker3phase2a_proc.jpg",
-        "alt": "차단기(두꺼비집) 이해 확인 장면",
+        "alt": "차단기(두꺼비집) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1166,7 +1166,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Fuse_wire.jpg",
-        "alt": "퓨즈 원리 도해용 장면",
+        "alt": "퓨즈 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -1205,12 +1205,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Buffalo_M-X_Fire_extinguishers.jpg/1280px-Buffalo_M-X_Fire_extinguishers.jpg",
-        "alt": "소화기 원리 도해용 장면",
+        "alt": "소화기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Carbon_tetrachloride_1930s_fire_extinguisher.jpg",
-        "alt": "소화기 이해 확인 장면",
+        "alt": "소화기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1254,12 +1254,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Airplane_seat_belt_2.jpg/1280px-Airplane_seat_belt_2.jpg",
-        "alt": "안전벨트 원리 도해용 장면",
+        "alt": "안전벨트 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bucket_seat_with_Schroth_six-point_harness_in_a_2010_Porsche_997_GT3_RS_3.8.jpg/1280px-Bucket_seat_with_Schroth_six-point_harness_in_a_2010_Porsche_997_GT3_RS_3.8.jpg",
-        "alt": "안전벨트 이해 확인 장면",
+        "alt": "안전벨트 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1303,12 +1303,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Airbag_SEAT_Ibiza.jpg",
-        "alt": "에어백 원리 도해용 장면",
+        "alt": "에어백 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Airbag_Warning_Sticker.jpg/1280px-Airbag_Warning_Sticker.jpg",
-        "alt": "에어백 이해 확인 장면",
+        "alt": "에어백 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1352,12 +1352,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Seagull_wing.jpg",
-        "alt": "비행기 날개(양력) 원리 도해용 장면",
+        "alt": "비행기 날개(양력) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Skimmer_%28Dragonfly%29_mating_in_air.jpg/1280px-Skimmer_%28Dragonfly%29_mating_in_air.jpg",
-        "alt": "비행기 날개(양력) 이해 확인 장면",
+        "alt": "비행기 날개(양력) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1401,12 +1401,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Belgium_Police_520N_%28cropped%29.jpg",
-        "alt": "헬리콥터 원리 도해용 장면",
+        "alt": "헬리콥터 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bits_%26_Pieces_-_BP374_-_Test_flight_of_Pescara%27s_helicopter_-_1922_-_EYE_FLM7760_-_OB105716.ogv/500px-Bits_%26_Pieces_-_BP374_-_Test_flight_of_Pescara%27s_helicopter_-_1922_-_EYE_FLM7760_-_OB105716.ogv.jpg",
-        "alt": "헬리콥터 이해 확인 장면",
+        "alt": "헬리콥터 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1450,12 +1450,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Artistsconcept_separation.jpg",
-        "alt": "로켓 원리 도해용 장면",
+        "alt": "로켓 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Atlantis_taking_off_on_STS-27.jpg/1280px-Atlantis_taking_off_on_STS-27.jpg",
-        "alt": "로켓 이해 확인 장면",
+        "alt": "로켓 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1499,12 +1499,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Geostat.gif",
-        "alt": "인공위성 원리 도해용 장면",
+        "alt": "인공위성 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Iridium_satellite.jpg/1280px-Iridium_satellite.jpg",
-        "alt": "인공위성 이해 확인 장면",
+        "alt": "인공위성 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1548,12 +1548,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Complex-adaptive-system.jpg/1280px-Complex-adaptive-system.jpg",
-        "alt": "드론 원리 도해용 장면",
+        "alt": "드론 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Degrees_of_autonomy.jpg",
-        "alt": "드론 이해 확인 장면",
+        "alt": "드론 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1597,12 +1597,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2nd_Space_Operations_Squadron_emblem.png",
-        "alt": "GPS 원리 도해용 장면",
+        "alt": "GPS 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AFSC_Film%2C_NAVSTAR_GPS-Circa_1977.ogv/960px-AFSC_Film%2C_NAVSTAR_GPS-Circa_1977.ogv.jpg",
-        "alt": "GPS 이해 확인 장면",
+        "alt": "GPS 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1646,12 +1646,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bangladesh_Air_Force_%28BAF%29_paratroopers_jump_from_a_U.S._Air_Force_C-130_Hercules_aircraft_over_Bangladesh_during_exercise_Cope_South_14_Nov._10%2C_2013_131110-F-SI013-240.jpg/1280px-thumbnail.jpg",
-        "alt": "낙하산 원리 도해용 장면",
+        "alt": "낙하산 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ben_Turner_making_a_parachute_jump_1938.jpg/1280px-Ben_Turner_making_a_parachute_jump_1938.jpg",
-        "alt": "낙하산 이해 확인 장면",
+        "alt": "낙하산 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1695,12 +1695,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/De_la_pirotechnia_1540_Title_Page_AQ1_%281%29.jpg/1280px-De_la_pirotechnia_1540_Title_Page_AQ1_%281%29.jpg",
-        "alt": "화약 원리 도해용 장면",
+        "alt": "화약 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Hagley_Mill_Equipment.jpg",
-        "alt": "화약 이해 확인 장면",
+        "alt": "화약 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1744,12 +1744,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Automobile_starter.JPG",
-        "alt": "자동차 엔진 원리 도해용 장면",
+        "alt": "자동차 엔진 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bosch_magneto_%28Army_Service_Corps_Training%2C_Mechanical_Transport%2C_1911%29.jpg",
-        "alt": "자동차 엔진 이해 확인 장면",
+        "alt": "자동차 엔진 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1793,12 +1793,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Callipers_Twin_Pot.jpg",
-        "alt": "디스크 브레이크 원리 도해용 장면",
+        "alt": "디스크 브레이크 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Citroen_DS_19_%28c.late_1950s%29_%2816575063556%29.jpg/1280px-Citroen_DS_19_%28c.late_1950s%29_%2816575063556%29.jpg",
-        "alt": "디스크 브레이크 이해 확인 장면",
+        "alt": "디스크 브레이크 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1842,12 +1842,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/SRAM_Dual_Drive.jpg/1280px-SRAM_Dual_Drive.jpg",
-        "alt": "자전거 기어 원리 도해용 장면",
+        "alt": "자전거 기어 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Shimano_xt_rear_derailleur.jpg",
-        "alt": "자전거 기어 이해 확인 장면",
+        "alt": "자전거 기어 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1891,12 +1891,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/House_Jack_2.5_tons.jpg/1280px-House_Jack_2.5_tons.jpg",
-        "alt": "유압 잭 원리 도해용 장면",
+        "alt": "유압 잭 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jackscrew.jpg/1280px-Jackscrew.jpg",
-        "alt": "유압 잭 이해 확인 장면",
+        "alt": "유압 잭 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1940,12 +1940,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Diag3.jpg",
-        "alt": "엘리베이터 원리 도해용 장면",
+        "alt": "엘리베이터 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dual_elevator_door_buttons_-_cropped.jpg/1280px-Dual_elevator_door_buttons_-_cropped.jpg",
-        "alt": "엘리베이터 이해 확인 장면",
+        "alt": "엘리베이터 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -1989,12 +1989,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/AtlantisVIISubmarineClip3494.jpg/1280px-AtlantisVIISubmarineClip3494.jpg",
-        "alt": "잠수함 원리 도해용 장면",
+        "alt": "잠수함 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bathyscaphe_Trieste.jpg/1280px-Bathyscaphe_Trieste.jpg",
-        "alt": "잠수함 이해 확인 장면",
+        "alt": "잠수함 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2038,12 +2038,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/EricssonCounterRotatingScrews.png",
-        "alt": "선박 프로펠러 원리 도해용 장면",
+        "alt": "선박 프로펠러 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Great_Britain_propeller_and_rudder_wideshot.jpg/1280px-Great_Britain_propeller_and_rudder_wideshot.jpg",
-        "alt": "선박 프로펠러 이해 확인 장면",
+        "alt": "선박 프로펠러 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2087,12 +2087,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Diode_laser.jpg/1280px-Diode_laser.jpg",
-        "alt": "레이저 원리 도해용 장면",
+        "alt": "레이저 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/FELIX.jpg/1280px-FELIX.jpg",
-        "alt": "레이저 이해 확인 장면",
+        "alt": "레이저 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2136,12 +2136,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Flat_flexible_plastic_sheet_lens.JPG/1280px-Flat_flexible_plastic_sheet_lens.JPG",
-        "alt": "렌즈 원리 도해용 장면",
+        "alt": "렌즈 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Four_spherical_refractions.png/1280px-Four_spherical_refractions.png",
-        "alt": "렌즈 이해 확인 장면",
+        "alt": "렌즈 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2185,7 +2185,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Optical_dispersion_dynamics.gif",
-        "alt": "프리즘 원리 도해용 장면",
+        "alt": "프리즘 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -2224,12 +2224,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/CompassUseMapMarked.jpg/1280px-CompassUseMapMarked.jpg",
-        "alt": "나침반 원리 도해용 장면",
+        "alt": "나침반 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/CompassUseTargetMarked.jpg/1280px-CompassUseTargetMarked.jpg",
-        "alt": "나침반 이해 확인 장면",
+        "alt": "나침반 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2273,12 +2273,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Clinical_thermometer_38.7.JPG/1280px-Clinical_thermometer_38.7.JPG",
-        "alt": "온도계 원리 도해용 장면",
+        "alt": "온도계 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fludd_figure_of_philo_experiment.png/1280px-Fludd_figure_of_philo_experiment.png",
-        "alt": "온도계 이해 확인 장면",
+        "alt": "온도계 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2322,12 +2322,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Leafs1.jpg",
-        "alt": "용수철저울 원리 도해용 장면",
+        "alt": "용수철저울 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Machined_Spring.jpg",
-        "alt": "용수철저울 이해 확인 장면",
+        "alt": "용수철저울 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -2366,12 +2366,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Drum-printer.jpg/1280px-Drum-printer.jpg",
-        "alt": "프린터 원리 도해용 장면",
+        "alt": "프린터 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Epson_MX-80.jpg",
-        "alt": "프린터 이해 확인 장면",
+        "alt": "프린터 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2415,12 +2415,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Food_Expo_and_Poultry_Expo_2025_%2801%29.webm/1280px-Food_Expo_and_Poultry_Expo_2025_%2801%29.webm.jpg",
-        "alt": "QR코드 원리 도해용 장면",
+        "alt": "QR코드 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/How_QR_codes_are_created.jpg/1280px-How_QR_codes_are_created.jpg",
-        "alt": "QR코드 이해 확인 장면",
+        "alt": "QR코드 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2464,7 +2464,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/MIFARE_card.jpg",
-        "alt": "NFC 원리 도해용 장면",
+        "alt": "NFC 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -2503,12 +2503,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Early_NBS_crystal_oscillator_frequency_standards.jpg",
-        "alt": "수정시계 원리 도해용 장면",
+        "alt": "수정시계 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Frequency_divider_animation.gif/1280px-Frequency_divider_animation.gif",
-        "alt": "수정시계 이해 확인 장면",
+        "alt": "수정시계 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2552,12 +2552,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Car_radio_antenna_extended_portrait.jpeg/1280px-Car_radio_antenna_extended_portrait.jpeg",
-        "alt": "안테나 원리 도해용 장면",
+        "alt": "안테나 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Dipole_antenna_standing_waves_animation_6_-_5fps.gif",
-        "alt": "안테나 이해 확인 장면",
+        "alt": "안테나 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2601,12 +2601,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Magnet_bar.ogv/1280px-Magnet_bar.ogv.jpg",
-        "alt": "자석 원리 도해용 장면",
+        "alt": "자석 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Magnetic_separator_hg.jpg/1280px-Magnetic_separator_hg.jpg",
-        "alt": "자석 이해 확인 장면",
+        "alt": "자석 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2650,12 +2650,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Butane-3D-balls.png",
-        "alt": "압력솥 원리 도해용 장면",
+        "alt": "압력솥 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Isobutane-3D-balls.png",
-        "alt": "압력솥 이해 확인 장면",
+        "alt": "압력솥 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2699,12 +2699,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87_%D8%A8%D8%AE%D9%88%D8%B1_%D8%B3%D8%B1%D8%AF.jpg/1280px-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87_%D8%A8%D8%AE%D9%88%D8%B1_%D8%B3%D8%B1%D8%AF.jpg",
-        "alt": "가습기 원리 도해용 장면",
+        "alt": "가습기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Cloud_forest_mount_kinabalu.jpg",
-        "alt": "가습기 이해 확인 장면",
+        "alt": "가습기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2748,12 +2748,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/BTS_NodeB_antenna_Sopot_%28cropped%29.jpg/1280px-BTS_NodeB_antenna_Sopot_%28cropped%29.jpg",
-        "alt": "이동통신 기지국 원리 도해용 장면",
+        "alt": "이동통신 기지국 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Cell_on_wheels.jpg/1280px-Cell_on_wheels.jpg",
-        "alt": "이동통신 기지국 이해 확인 장면",
+        "alt": "이동통신 기지국 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2797,12 +2797,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/20110123_185042_Diatom.jpg/1280px-20110123_185042_Diatom.jpg",
-        "alt": "광합성 원리 도해용 장면",
+        "alt": "광합성 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/AMP_Capo_Gallo_030_Peyssonnelia_squamaria.JPG/1280px-AMP_Capo_Gallo_030_Peyssonnelia_squamaria.JPG",
-        "alt": "광합성 이해 확인 장면",
+        "alt": "광합성 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -2846,7 +2846,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Electron_Transport_Chain.svg/1280px-Electron_Transport_Chain.svg.png",
-        "alt": "세포 호흡 원리 도해용 장면",
+        "alt": "세포 호흡 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -2885,12 +2885,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Exocytosis-machinery.jpg",
-        "alt": "세포막 원리 도해용 장면",
+        "alt": "세포막 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lipid_bilayer_section.gif",
-        "alt": "세포막 이해 확인 장면",
+        "alt": "세포막 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -2958,12 +2958,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/CataylstExampleSulfuricAcidPlant.jpg",
-        "alt": "효소 원리 도해용 장면",
+        "alt": "효소 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ceolite_nax.JPG",
-        "alt": "효소 이해 확인 장면",
+        "alt": "효소 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3007,12 +3007,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Charta_ex_qva_figvram_parare_convenit%2C_illi_qvae_nervorvm_seriem_exprimit_appendendam%2C_1543..JPG",
-        "alt": "혈액순환 원리 도해용 장면",
+        "alt": "혈액순환 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Erytrocyte_deoxy_to_oxy_v0.7.gif",
-        "alt": "혈액순환 이해 확인 장면",
+        "alt": "혈액순환 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3056,12 +3056,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Golgi_Hippocampus.jpg",
-        "alt": "뉴런(신경세포) 원리 도해용 장면",
+        "alt": "뉴런(신경세포) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Guillain-barr%C3%A9_syndrome_-_Nerve_Damage.gif",
-        "alt": "뉴런(신경세포) 이해 확인 장면",
+        "alt": "뉴런(신경세포) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3105,12 +3105,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Digestive_hormones.jpg",
-        "alt": "소화 원리 도해용 장면",
+        "alt": "소화 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/GI_normal.jpg/1280px-GI_normal.jpg",
-        "alt": "소화 이해 확인 장면",
+        "alt": "소화 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3154,12 +3154,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
-        "alt": "먹이그물 원리 도해용 장면",
+        "alt": "먹이그물 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/EcologicalPyramids.jpg/1280px-EcologicalPyramids.jpg",
-        "alt": "먹이그물 이해 확인 장면",
+        "alt": "먹이그물 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3237,12 +3237,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Atomic-orbital-clouds_spd_m0.png",
-        "alt": "원자 구조 원리 도해용 장면",
+        "alt": "원자 구조 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Advanced_Test_Reactor.jpg/1280px-Advanced_Test_Reactor.jpg",
-        "alt": "원자 구조 이해 확인 장면",
+        "alt": "원자 구조 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3315,12 +3315,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Johannes_Br%C3%B8nsted.jpg",
-        "alt": "산과 염기 원리 도해용 장면",
+        "alt": "산과 염기 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Thomas_Martin_Lowry2.jpg",
-        "alt": "산과 염기 이해 확인 장면",
+        "alt": "산과 염기 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3364,12 +3364,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Collapsed_Kinzua_Bridge.jpg/1280px-Collapsed_Kinzua_Bridge.jpg",
-        "alt": "산화와 환원 원리 도해용 장면",
+        "alt": "산화와 환원 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flaking_paint_on_rusting_metal.jpg/1280px-Flaking_paint_on_rusting_metal.jpg",
-        "alt": "산화와 환원 이해 확인 장면",
+        "alt": "산화와 환원 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3413,12 +3413,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
-        "alt": "물 분자 원리 도해용 장면",
+        "alt": "물 분자 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/DNA_animation.gif",
-        "alt": "물 분자 이해 확인 장면",
+        "alt": "물 분자 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3462,7 +3462,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Water_droplet_blue_bg05.jpg/1280px-Water_droplet_blue_bg05.jpg",
-        "alt": "용해 원리 도해용 장면",
+        "alt": "용해 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -3501,12 +3501,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bunsen_burner_flame_types.jpg/1280px-Bunsen_burner_flame_types.jpg",
-        "alt": "연소 원리 도해용 장면",
+        "alt": "연소 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Candlespace.jpg",
-        "alt": "연소 이해 확인 장면",
+        "alt": "연소 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3550,12 +3550,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Low_Temperature_Oxidation_Catalyst.jpeg/1280px-Low_Temperature_Oxidation_Catalyst.jpeg",
-        "alt": "촉매 원리 도해용 장면",
+        "alt": "촉매 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/DodgeCatCon.jpg",
-        "alt": "촉매 이해 확인 장면",
+        "alt": "촉매 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3599,12 +3599,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hydrogen_production_via_Electrolysis.png/1280px-Hydrogen_production_via_Electrolysis.png",
-        "alt": "전기분해 원리 도해용 장면",
+        "alt": "전기분해 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/PourbaixWater.png",
-        "alt": "전기분해 이해 확인 장면",
+        "alt": "전기분해 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3648,12 +3648,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Ziploc_bag_made_from_LDPE.jpg/1280px-A_Ziploc_bag_made_from_LDPE.jpg",
-        "alt": "고분자(플라스틱) 원리 도해용 장면",
+        "alt": "고분자(플라스틱) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Alexander_Parkes_Blue_Plaque.jpg",
-        "alt": "고분자(플라스틱) 이해 확인 장면",
+        "alt": "고분자(플라스틱) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3697,12 +3697,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Piqiang_Fault%2C_China_detail.jpg",
-        "alt": "지진 원리 도해용 장면",
+        "alt": "지진 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CREIGHTON-fault-sudbury-basin-science-north.jpg/1280px-CREIGHTON-fault-sudbury-basin-science-north.jpg",
-        "alt": "지진 이해 확인 장면",
+        "alt": "지진 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3746,12 +3746,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/MgCaRatioChanges.jpg",
-        "alt": "판구조운동 원리 도해용 장면",
+        "alt": "판구조운동 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mid-ocean_ridge_cut_away_view.png/1280px-Mid-ocean_ridge_cut_away_view.png",
-        "alt": "판구조운동 이해 확인 장면",
+        "alt": "판구조운동 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3795,12 +3795,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Capulin_1980_tde00005.jpg/1280px-Capulin_1980_tde00005.jpg",
-        "alt": "화산 원리 도해용 장면",
+        "alt": "화산 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/East_Dome_Mount_St._Helens.jpg/1280px-East_Dome_Mount_St._Helens.jpg",
-        "alt": "화산 이해 확인 장면",
+        "alt": "화산 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3844,12 +3844,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Calculated_Travel_Time_Map_for_1964_Alaska_Tsunami.jpg",
-        "alt": "쓰나미 원리 도해용 장면",
+        "alt": "쓰나미 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dart_tsunamicover.jpg",
-        "alt": "쓰나미 이해 확인 장면",
+        "alt": "쓰나미 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3893,12 +3893,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/HydrologicalCycle1.png/1280px-HydrologicalCycle1.png",
-        "alt": "물의 순환 원리 도해용 장면",
+        "alt": "물의 순환 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Natural_%26_impervious_cover_diagrams_EPA.jpg",
-        "alt": "물의 순환 이해 확인 장면",
+        "alt": "물의 순환 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3942,12 +3942,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cumulus_clouds_in_fair_weather.jpeg",
-        "alt": "계절의 변화 원리 도해용 장면",
+        "alt": "계절의 변화 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Diamond_Head_Hike_-_Wet_%26_Dry_Seasons.jpg/1280px-Diamond_Head_Hike_-_Wet_%26_Dry_Seasons.jpg",
-        "alt": "계절의 변화 이해 확인 장면",
+        "alt": "계절의 변화 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -3991,12 +3991,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Auto-and_heterotrophs.png/1280px-Auto-and_heterotrophs.png",
-        "alt": "온실효과 원리 도해용 장면",
+        "alt": "온실효과 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CO2Mini_monitor_TFA_Dostmann.jpg/1280px-CO2Mini_monitor_TFA_Dostmann.jpg",
-        "alt": "온실효과 이해 확인 장면",
+        "alt": "온실효과 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4040,12 +4040,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Drinking_water.jpg",
-        "alt": "조석(밀물·썰물) 원리 도해용 장면",
+        "alt": "조석(밀물·썰물) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Geodynamo_Between_Reversals.gif",
-        "alt": "조석(밀물·썰물) 이해 확인 장면",
+        "alt": "조석(밀물·썰물) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4089,12 +4089,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/World_geologic_provinces.jpg",
-        "alt": "암석의 순환 원리 도해용 장면",
+        "alt": "암석의 순환 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%22This_means_something._This_is_important%22_%2819967592275%29.jpg/1280px-%22This_means_something._This_is_important%22_%2819967592275%29.jpg",
-        "alt": "암석의 순환 이해 확인 장면",
+        "alt": "암석의 순환 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4138,12 +4138,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
-        "alt": "대기 구조 원리 도해용 장면",
+        "alt": "대기 구조 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Gigantic_jet_NOIRLab.jpg/1280px-Gigantic_jet_NOIRLab.jpg",
-        "alt": "대기 구조 이해 확인 장면",
+        "alt": "대기 구조 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4187,12 +4187,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Konvektionsregen.jpg",
-        "alt": "전선과 날씨 원리 도해용 장면",
+        "alt": "전선과 날씨 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/AltocumulusUndulatusClouds.png",
-        "alt": "전선과 날씨 이해 확인 장면",
+        "alt": "전선과 날씨 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4236,12 +4236,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
-        "alt": "지구 자기장 원리 도해용 장면",
+        "alt": "지구 자기장 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Anatomy_of_Earth%27s_magnetosphere_ESA518009.jpg/1280px-Anatomy_of_Earth%27s_magnetosphere_ESA518009.jpg",
-        "alt": "지구 자기장 이해 확인 장면",
+        "alt": "지구 자기장 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4285,12 +4285,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Boiling_water_-_close_up_%28short_shutter_speed%29.ogv/1280px-Boiling_water_-_close_up_%28short_shutter_speed%29.ogv.jpg",
-        "alt": "상태 변화 원리 도해용 장면",
+        "alt": "상태 변화 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Boilingkettle.jpg/1280px-Boilingkettle.jpg",
-        "alt": "상태 변화 이해 확인 장면",
+        "alt": "상태 변화 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4368,12 +4368,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Newtons_cradle_5_ball_system_cropped.gif",
-        "alt": "관성 원리 도해용 장면",
+        "alt": "관성 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Newtons_cradle_animation_book_2.gif",
-        "alt": "관성 이해 확인 장면",
+        "alt": "관성 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4417,12 +4417,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Densimetro_o_galattometro_con_custodia_-_Musei_del_cibo_-_Parmigiano_-_314a.jpg",
-        "alt": "밀도 원리 도해용 장면",
+        "alt": "밀도 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Hydrometer6455.png",
-        "alt": "밀도 이해 확인 장면",
+        "alt": "밀도 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -4461,7 +4461,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Psidial.jpg/1280px-Psidial.jpg",
-        "alt": "압력 원리 도해용 장면",
+        "alt": "압력 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -4500,12 +4500,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Arizona_eye_model.png",
-        "alt": "눈의 시각 원리 도해용 장면",
+        "alt": "눈의 시각 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Blausen_0388_EyeAnatomy_01.png",
-        "alt": "눈의 시각 이해 확인 장면",
+        "alt": "눈의 시각 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4549,12 +4549,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/1943_Device_for_micro-cinematography-_under_the_direction_of_Kurt_Michel%2C_the_first_film_on_cell_division_is_produced_in_a_Zeiss_laboratory_with_the_aid_of_a_phase-contrast_microscope_%286892933110%29.jpg",
-        "alt": "체세포 분열 원리 도해용 장면",
+        "alt": "체세포 분열 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Divisome.jpg",
-        "alt": "체세포 분열 이해 확인 장면",
+        "alt": "체세포 분열 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4598,7 +4598,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tomato_stoma_observed_through_immersion_oil.gif",
-        "alt": "증산 원리 도해용 장면",
+        "alt": "증산 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -4637,12 +4637,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/C_albicans_en.jpg",
-        "alt": "발효 원리 도해용 장면",
+        "alt": "발효 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Candida_Gram_stain.jpg/1280px-Candida_Gram_stain.jpg",
-        "alt": "발효 이해 확인 장면",
+        "alt": "발효 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4686,12 +4686,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Preparation_of_measles_vaccines.jpg/1280px-Preparation_of_measles_vaccines.jpg",
-        "alt": "백신 원리 도해용 장면",
+        "alt": "백신 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Typhoid_inoculation2.jpg",
-        "alt": "백신 이해 확인 장면",
+        "alt": "백신 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4764,12 +4764,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/First_order_rainbows_from_water_droplets_and_a_sugar_solution_droplets.jpg/1280px-First_order_rainbows_from_water_droplets_and_a_sugar_solution_droplets.jpg",
-        "alt": "무지개 원리 도해용 장면",
+        "alt": "무지개 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Fogbow_spectre_and_glory_filtered.jpg/1280px-Fogbow_spectre_and_glory_filtered.jpg",
-        "alt": "무지개 이해 확인 장면",
+        "alt": "무지개 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4813,12 +4813,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aurora_Australis_south_of_Australia.ogv/500px-Aurora_Australis_south_of_Australia.ogv.jpg",
-        "alt": "오로라 원리 도해용 장면",
+        "alt": "오로라 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Aurora_Borealis_by_Frederic_Edwin_Church.jpg/1280px-Aurora_Borealis_by_Frederic_Edwin_Church.jpg",
-        "alt": "오로라 이해 확인 장면",
+        "alt": "오로라 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4891,12 +4891,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Amonite_Cropped.jpg",
-        "alt": "화석 원리 도해용 장면",
+        "alt": "화석 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Anomalodonta_gigantea_Waynesville_Franklin_Co_IN.JPG/1280px-Anomalodonta_gigantea_Waynesville_Franklin_Co_IN.JPG",
-        "alt": "화석 이해 확인 장면",
+        "alt": "화석 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4940,12 +4940,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/KharazaArch.jpg/1280px-KharazaArch.jpg",
-        "alt": "침식과 풍화 원리 도해용 장면",
+        "alt": "침식과 풍화 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/NegevWadi2009.JPG/1280px-NegevWadi2009.JPG",
-        "alt": "침식과 풍화 이해 확인 장면",
+        "alt": "침식과 풍화 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -4989,12 +4989,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Erbe.gif",
-        "alt": "열의 이동 원리 도해용 장면",
+        "alt": "열의 이동 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Fireplace_%2860857557%29_%28cropped%29.jpg",
-        "alt": "열의 이동 이해 확인 장면",
+        "alt": "열의 이동 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5038,12 +5038,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mirror.jpg",
-        "alt": "빛의 반사 원리 도해용 장면",
+        "alt": "빛의 반사 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/-94wiki.jpg/1280px--94wiki.jpg",
-        "alt": "빛의 반사 이해 확인 장면",
+        "alt": "빛의 반사 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5087,12 +5087,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Domenico-Fetti_Archimedes_1620.jpg/1280px-Domenico-Fetti_Archimedes_1620.jpg",
-        "alt": "부력 원리 도해용 장면",
+        "alt": "부력 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Pressure_distribution_on_an_immersed_cube.png/1280px-Pressure_distribution_on_an_immersed_cube.png",
-        "alt": "부력 이해 확인 장면",
+        "alt": "부력 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -5131,12 +5131,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Loudness_perception_v5.gif",
-        "alt": "소리(음파) 원리 도해용 장면",
+        "alt": "소리(음파) 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/MIT_4.401_Introduction_to_Building_Technology%2C_Spring_2006_-_Sound_source%2C_Wavelength%2C_and_Amplitude_-_3043793636.jpg",
-        "alt": "소리(음파) 이해 확인 장면",
+        "alt": "소리(음파) 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -5175,12 +5175,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Earth_Day_Flag.png/1280px-Earth_Day_Flag.png",
-        "alt": "생태계 원리 도해용 장면",
+        "alt": "생태계 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aerial_view_of_the_Amazon_Rainforest.jpg",
-        "alt": "생태계 이해 확인 장면",
+        "alt": "생태계 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5224,12 +5224,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Skala_boja_2.JPG/1280px-Skala_boja_2.JPG",
-        "alt": "pH 원리 도해용 장면",
+        "alt": "pH 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Universal_indicator_paper.jpg/1280px-Universal_indicator_paper.jpg",
-        "alt": "pH 이해 확인 장면",
+        "alt": "pH 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -5268,12 +5268,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Diffusion_v2_20101120.ogv/500px-Diffusion_v2_20101120.ogv.jpg",
-        "alt": "확산 원리 도해용 장면",
+        "alt": "확산 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Random_motion.webm/500px-Random_motion.webm.jpg",
-        "alt": "확산 이해 확인 장면",
+        "alt": "확산 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5317,12 +5317,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Carbon_stored_in_ecosystems.png/1280px-Carbon_stored_in_ecosystems.png",
-        "alt": "탄소 순환 원리 도해용 장면",
+        "alt": "탄소 순환 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Carbon_tetrahedral_oxygen.png",
-        "alt": "탄소 순환 이해 확인 장면",
+        "alt": "탄소 순환 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -5361,12 +5361,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Foil_on_induction_cooktop.jpg/1280px-Foil_on_induction_cooktop.jpg",
-        "alt": "인덕션 원리 도해용 장면",
+        "alt": "인덕션 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Early_induction_hob_cooker_%28Rankin_Kennedy%2C_Electrical_Installations%2C_Vol_II%2C_1909%29.jpg",
-        "alt": "인덕션 이해 확인 장면",
+        "alt": "인덕션 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5410,12 +5410,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Aceflyer.JPG/1280px-Aceflyer.JPG",
-        "alt": "지레와 수평 원리 도해용 장면",
+        "alt": "지레와 수평 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://en.wikipedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "alt": "지레와 수평 이해 확인 장면",
+        "alt": "지레와 수평 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5459,12 +5459,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg",
-        "alt": "달의 위상 원리 도해용 장면",
+        "alt": "달의 위상 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Full_moon%2C_March_13%2C_2025._Taken_with_a_Nikon_Z6II_camera_and_Sigma_150-600mm_f_5-6.3_DG_OS_HSM_lens.jpg",
-        "alt": "달의 위상 이해 확인 장면",
+        "alt": "달의 위상 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5508,12 +5508,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Celestial_map%2C_signs_of_the_Zodiac_and_lunar_mansions..JPG/1280px-Celestial_map%2C_signs_of_the_Zodiac_and_lunar_mansions..JPG",
-        "alt": "별자리 원리 도해용 장면",
+        "alt": "별자리 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Coricancha_museum_marker_graphically_explaining_the_Inca_astronomical_system.jpg/1280px-Coricancha_museum_marker_graphically_explaining_the_Inca_astronomical_system.jpg",
-        "alt": "별자리 이해 확인 장면",
+        "alt": "별자리 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5557,12 +5557,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fesoj_-_Papilio_machaon_%28by%29.jpg",
-        "alt": "곤충의 한살이 원리 도해용 장면",
+        "alt": "곤충의 한살이 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alice_05a-1116x1492.jpg",
-        "alt": "곤충의 한살이 이해 확인 장면",
+        "alt": "곤충의 한살이 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5606,12 +5606,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dicotyledon_plant-let_showing_roots.jpg/1280px-Dicotyledon_plant-let_showing_roots.jpg",
-        "alt": "식물의 한살이 원리 도해용 장면",
+        "alt": "식물의 한살이 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nandina_domestica-Clapiers-4050~2015_03_29.JPG/1280px-Nandina_domestica-Clapiers-4050~2015_03_29.JPG",
-        "alt": "식물의 한살이 이해 확인 장면",
+        "alt": "식물의 한살이 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5655,12 +5655,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dry_cell_%28PSF%29.png/1280px-Dry_cell_%28PSF%29.png",
-        "alt": "전기 회로 원리 도해용 장면",
+        "alt": "전기 회로 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Gluehlampe_01_KMJ.png",
-        "alt": "전기 회로 이해 확인 장면",
+        "alt": "전기 회로 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5704,12 +5704,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Elecmagnet.png",
-        "alt": "전자석 원리 도해용 장면",
+        "alt": "전자석 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Electromagnet-with-9V-battery.jpg/1280px-Electromagnet-with-9V-battery.jpg",
-        "alt": "전자석 이해 확인 장면",
+        "alt": "전자석 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5753,12 +5753,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Huygens_thermal_multilayer_insulation.jpg/1280px-Huygens_thermal_multilayer_insulation.jpg",
-        "alt": "단열 원리 도해용 장면",
+        "alt": "단열 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/MIT_4.401_Introduction_to_Building_Technology%2C_Spring_2006_-_Heat_Transfer_and_Insulation_-_3037536691.jpg",
-        "alt": "단열 이해 확인 장면",
+        "alt": "단열 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5802,12 +5802,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/F%C3%A9nyt%C3%B6r%C3%A9s.jpg/1280px-F%C3%A9nyt%C3%B6r%C3%A9s.jpg",
-        "alt": "빛의 굴절 원리 도해용 장면",
+        "alt": "빛의 굴절 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hetch_Hetchy_Releases_%285910591819%29.jpg/1280px-Hetch_Hetchy_Releases_%285910591819%29.jpg",
-        "alt": "빛의 굴절 이해 확인 장면",
+        "alt": "빛의 굴절 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5851,12 +5851,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bubble_Cap_Trays.PNG",
-        "alt": "혼합물의 분리 원리 도해용 장면",
+        "alt": "혼합물의 분리 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colonne_distillazione.jpg/1280px-Colonne_distillazione.jpg",
-        "alt": "혼합물의 분리 이해 확인 장면",
+        "alt": "혼합물의 분리 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5900,12 +5900,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Diffusion_animation.gif",
-        "alt": "기체의 성질 원리 도해용 장면",
+        "alt": "기체의 성질 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/MountRedoubtEruption.jpg",
-        "alt": "기체의 성질 이해 확인 장면",
+        "alt": "기체의 성질 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5949,12 +5949,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Channel-StellartonFm-CoalburnPit.JPG/1280px-Channel-StellartonFm-CoalburnPit.JPG",
-        "alt": "지층과 퇴적 원리 도해용 장면",
+        "alt": "지층과 퇴적 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Cretaceous_Gastropod_Fossils_Lebanon.jpg",
-        "alt": "지층과 퇴적 이해 확인 장면",
+        "alt": "지층과 퇴적 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -5998,12 +5998,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/1008_Skeletal_Muscle_Contraction.jpg",
-        "alt": "뼈와 근육 원리 도해용 장면",
+        "alt": "뼈와 근육 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/1016_Muscle_Metabolism.jpg",
-        "alt": "뼈와 근육 이해 확인 장면",
+        "alt": "뼈와 근육 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6047,12 +6047,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Labeledstemforposter_copy_new.jpg/1280px-Labeledstemforposter_copy_new.jpg",
-        "alt": "뿌리·줄기·잎 원리 도해용 장면",
+        "alt": "뿌리·줄기·잎 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Polygonum_amphibium_%284973671699%29.jpg/1280px-Polygonum_amphibium_%284973671699%29.jpg",
-        "alt": "뿌리·줄기·잎 이해 확인 장면",
+        "alt": "뿌리·줄기·잎 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6096,12 +6096,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Distant_object_orbits_%2B_Planet_Nine.png/1280px-Distant_object_orbits_%2B_Planet_Nine.png",
-        "alt": "태양계 원리 도해용 장면",
+        "alt": "태양계 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://en.wikipedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "alt": "태양계 이해 확인 장면",
+        "alt": "태양계 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6145,12 +6145,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/AllotropiCarbonisNaturali.png/1280px-AllotropiCarbonisNaturali.png",
-        "alt": "주기율표 원리 도해용 장면",
+        "alt": "주기율표 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Atomic_orbitals_spdf_m-eigenstates_and_superpositions.png/1280px-Atomic_orbitals_spdf_m-eigenstates_and_superpositions.png",
-        "alt": "주기율표 이해 확인 장면",
+        "alt": "주기율표 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6194,12 +6194,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Brownian_motion_large.gif",
-        "alt": "뉴턴의 운동 법칙 원리 도해용 장면",
+        "alt": "뉴턴의 운동 법칙 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Caspar_Netscher_-_Christiaan_Huygens%2C_the_astronomer%2C_1671_%28cropped%29.jpg",
-        "alt": "뉴턴의 운동 법칙 이해 확인 장면",
+        "alt": "뉴턴의 운동 법칙 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6243,12 +6243,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Physicsworks.ogv/250px-Physicsworks.ogv.jpg",
-        "alt": "일과 에너지 원리 도해용 장면",
+        "alt": "일과 에너지 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/R_%3D_geo_Re_2012-10-08_1809.png",
-        "alt": "일과 에너지 이해 확인 장면",
+        "alt": "일과 에너지 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -6287,12 +6287,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Intermediate_inheritance_P_-_F1_-_F2.png",
-        "alt": "유전의 기본 원리 도해용 장면",
+        "alt": "유전의 기본 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Issoria_lathonia.jpg",
-        "alt": "유전의 기본 이해 확인 장면",
+        "alt": "유전의 기본 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6336,12 +6336,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Chemical_synapse_schema_cropped.jpg",
-        "alt": "자극과 반응 원리 도해용 장면",
+        "alt": "자극과 반응 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Descartes-reflex.JPG",
-        "alt": "자극과 반응 이해 확인 장면",
+        "alt": "자극과 반응 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6385,12 +6385,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Common-salt.jpg/1280px-Common-salt.jpg",
-        "alt": "화학 반응의 규칙성 원리 도해용 장면",
+        "alt": "화학 반응의 규칙성 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%29.jpg",
-        "alt": "화학 반응의 규칙성 이해 확인 장면",
+        "alt": "화학 반응의 규칙성 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -6429,12 +6429,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marine_microplankton.jpg/1280px-Marine_microplankton.jpg",
-        "alt": "해수의 순환 원리 도해용 장면",
+        "alt": "해수의 순환 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Meddes-20060320-browse.jpg",
-        "alt": "해수의 순환 이해 확인 장면",
+        "alt": "해수의 순환 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6478,12 +6478,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg",
-        "alt": "별과 우주 원리 도해용 장면",
+        "alt": "별과 우주 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Eta_Carinae.jpg/1280px-Eta_Carinae.jpg",
-        "alt": "별과 우주 이해 확인 장면",
+        "alt": "별과 우주 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6527,12 +6527,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Clausius-1.jpg",
-        "alt": "열평형 원리 도해용 장면",
+        "alt": "열평형 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hot_metalwork.jpg/1280px-Hot_metalwork.jpg",
-        "alt": "열평형 이해 확인 장면",
+        "alt": "열평형 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6576,12 +6576,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Induction_experiment.png",
-        "alt": "전자기 유도 원리 도해용 장면",
+        "alt": "전자기 유도 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Modern_Steam_Turbine_Generator.jpg",
-        "alt": "전자기 유도 이해 확인 장면",
+        "alt": "전자기 유도 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6625,12 +6625,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Joule%27s_Apparatus_%28Harper%27s_Scan%29.png/1280px-Joule%27s_Apparatus_%28Harper%27s_Scan%29.png",
-        "alt": "역학적 에너지 보존 원리 도해용 장면",
+        "alt": "역학적 에너지 보존 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Orbital_motion.gif",
-        "alt": "역학적 에너지 보존 이해 확인 장면",
+        "alt": "역학적 에너지 보존 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6674,12 +6674,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Soda_water.jpg/1280px-Soda_water.jpg",
-        "alt": "화학 평형 원리 도해용 장면",
+        "alt": "화학 평형 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Closed_system.svg/1280px-Closed_system.svg.png",
-        "alt": "화학 평형 이해 확인 장면",
+        "alt": "화학 평형 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6757,12 +6757,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png",
-        "alt": "DNA 복제 원리 도해용 장면",
+        "alt": "DNA 복제 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Benzopyrene_DNA_adduct_1JDG.png",
-        "alt": "DNA 복제 이해 확인 장면",
+        "alt": "DNA 복제 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6806,12 +6806,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg",
-        "alt": "빅뱅과 우주 원리 도해용 장면",
+        "alt": "빅뱅과 우주 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://en.wikipedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "alt": "빅뱅과 우주 이해 확인 장면",
+        "alt": "빅뱅과 우주 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6855,12 +6855,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg",
-        "alt": "별의 진화 원리 도해용 장면",
+        "alt": "별의 진화 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg",
-        "alt": "별의 진화 이해 확인 장면",
+        "alt": "별의 진화 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6904,12 +6904,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/20200327_Climate_change_deniers_cherry_picking_time_periods.gif",
-        "alt": "기후변화 원리 도해용 장면",
+        "alt": "기후변화 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/191203_Furnaces_of_the_world_-_Popular_Mechanics_-_Global_warming.jpg",
-        "alt": "기후변화 이해 확인 장면",
+        "alt": "기후변화 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -6953,7 +6953,7 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Networks_with_different_trophic_coherence.png/1280px-Networks_with_different_trophic_coherence.png",
-        "alt": "열역학 원리 도해용 장면",
+        "alt": "열역학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -7041,12 +7041,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Daily_satellite_time_dilation.png",
-        "alt": "특수상대성 원리 도해용 장면",
+        "alt": "특수상대성 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Marine_sandglass_MMM.jpg/1280px-Marine_sandglass_MMM.jpg",
-        "alt": "특수상대성 이해 확인 장면",
+        "alt": "특수상대성 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7090,12 +7090,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Acetal-2D-skeletal.png",
-        "alt": "유기화학 원리 도해용 장면",
+        "alt": "유기화학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Methane-3D-balls.png",
-        "alt": "유기화학 이해 확인 장면",
+        "alt": "유기화학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7139,12 +7139,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Issoria_lathonia.jpg",
-        "alt": "분자생물학 원리 도해용 장면",
+        "alt": "분자생물학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
-        "alt": "분자생물학 이해 확인 장면",
+        "alt": "분자생물학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7188,12 +7188,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Blowing_over_and_under_a_piece_of_paper.jpg/1280px-Blowing_over_and_under_a_piece_of_paper.jpg",
-        "alt": "유체역학 원리 도해용 장면",
+        "alt": "유체역학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cloud_over_A340_wing.JPG/1280px-Cloud_over_A340_wing.JPG",
-        "alt": "유체역학 이해 확인 장면",
+        "alt": "유체역학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7237,12 +7237,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/PN_band.gif",
-        "alt": "반도체 물리 원리 도해용 장면",
+        "alt": "반도체 물리 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Pn-junction-equilibrium-graphs.png",
-        "alt": "반도체 물리 이해 확인 장면",
+        "alt": "반도체 물리 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -7281,12 +7281,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Golden_Gate_Bridge_as_seen_from_Battery_Spencer.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Battery_Spencer.jpg",
-        "alt": "힘의 평형 원리 도해용 장면",
+        "alt": "힘의 평형 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Books_stacked.jpg/1280px-Books_stacked.jpg",
-        "alt": "힘의 평형 이해 확인 장면",
+        "alt": "힘의 평형 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7330,12 +7330,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bose_Einstein_condensate.png",
-        "alt": "물리학 원리 도해용 장면",
+        "alt": "물리학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/CMS_Higgs-event.jpg",
-        "alt": "물리학 이해 확인 장면",
+        "alt": "물리학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7379,12 +7379,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Magnetic_core.jpg",
-        "alt": "전자기학 원리 도해용 장면",
+        "alt": "전자기학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Magnetosphere_rendition.jpg",
-        "alt": "전자기학 이해 확인 장면",
+        "alt": "전자기학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7428,12 +7428,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
-        "alt": "고전역학 원리 도해용 장면",
+        "alt": "고전역학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Animated-mass-spring.gif",
-        "alt": "고전역학 이해 확인 장면",
+        "alt": "고전역학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7477,12 +7477,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hydrogen_Density_Plots.png/1280px-Hydrogen_Density_Plots.png",
-        "alt": "양자역학 원리 도해용 장면",
+        "alt": "양자역학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Erwin_Schr%C3%B6dinger_%281933%29.jpg",
-        "alt": "양자역학 이해 확인 장면",
+        "alt": "양자역학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7526,12 +7526,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/DU640_spectrophotometer.jpg/1280px-DU640_spectrophotometer.jpg",
-        "alt": "화학 원리 도해용 장면",
+        "alt": "화학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/At_Manchester_2023_2023_006.jpg",
-        "alt": "화학 이해 확인 장면",
+        "alt": "화학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7575,12 +7575,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bufo_boreas.jpg",
-        "alt": "생물학 원리 도해용 장면",
+        "alt": "생물학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
-        "alt": "생물학 이해 확인 장면",
+        "alt": "생물학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7624,12 +7624,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Layers_of_sedimentary_rock_in_Makhtesh_Ramon_%2850754%29.jpg/1280px-Layers_of_sedimentary_rock_in_Makhtesh_Ramon_%2850754%29.jpg",
-        "alt": "지구과학 원리 도해용 장면",
+        "alt": "지구과학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Magnetosphere_rendition.jpg",
-        "alt": "지구과학 이해 확인 장면",
+        "alt": "지구과학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7673,12 +7673,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Al-_Farg%C4%81n%C4%AB%2C_A%E1%B8%A5mad_ibn_Mu%E1%B8%A5ammad_%E2%80%93_Compilatio_astronomica%2C_1493_%E2%80%93_BEIC_13262685.jpg",
-        "alt": "천문학 원리 도해용 장면",
+        "alt": "천문학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Andromeda_Nebula_-_Isaac_Roberts%2C_29_December_1888_%28cropped%29.jpg",
-        "alt": "천문학 이해 확인 장면",
+        "alt": "천문학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {

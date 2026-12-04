@@ -42,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <footer className="border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-          손안의 박물관 · 사진과 도해로 배우는 과학 원리
+          손안의 박물관 · 사진으로 배우는 과학 원리
         </footer>
       </body>
     </html>
