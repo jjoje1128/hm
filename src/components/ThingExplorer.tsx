@@ -1,0 +1,103 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { CATEGORIES, type Category, type Thing } from "@/data/things";
+
+export default function ThingExplorer({ things }: { things: Thing[] }) {
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState<Category | "전체">("전체");
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return things.filter((t) => {
+      const matchCat = category === "전체" || t.category === category;
+      const matchQuery =
+        !q ||
+        t.name.toLowerCase().includes(q) ||
+        t.summary.toLowerCase().includes(q);
+      return matchCat && matchQuery;
+    });
+  }, [things, query, category]);
+
+  return (
+    <div className="space-y-6">
+      <div className="relative">
+        <label htmlFor="thing-search" className="sr-only">
+          사물 검색
+        </label>
+        <input
+          id="thing-search"
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="궁금한 사물 이름을 검색해 보세요"
+          className="w-full rounded-2xl border border-slate-200 bg-white/90 py-3 pl-4 pr-4 text-sm shadow-sm outline-none ring-teal-500/30 transition placeholder:text-slate-400 focus:ring-2 dark:border-slate-700 dark:bg-slate-900/80 dark:placeholder:text-slate-500"
+        />
+      </div>
+
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          onClick={() => setCategory("전체")}
+          className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${
+            category === "전체"
+              ? "bg-slate-800 text-white dark:bg-white dark:text-slate-900"
+              : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+          }`}
+        >
+          전체
+        </button>
+        {CATEGORIES.map((c) => (
+          <button
+            key={c}
+            type="button"
+            onClick={() => setCategory(c)}
+            className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${
+              category === c
+                ? "bg-teal-600 text-white"
+                : "bg-teal-50 text-teal-800 hover:bg-teal-100 dark:bg-teal-950 dark:text-teal-200 dark:hover:bg-teal-900"
+            }`}
+          >
+            {c}
+          </button>
+        ))}
+      </div>
+
+      {filtered.length === 0 ? (
+        <p className="rounded-2xl border border-dashed border-slate-300 bg-white/50 px-4 py-10 text-center text-sm text-slate-500 dark:border-slate-700 dark:bg-slate-900/40 dark:text-slate-400">
+          검색 결과가 없어요. 다른 이름이나 카테고리를 시도해 보세요.
+        </p>
+      ) : (
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {filtered.map((t) => (
+            <li key={t.slug}>
+              <Link
+                href={`/things/${t.slug}`}
+                className="group flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white/80 p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-900/70 dark:hover:border-teal-600"
+              >
+                <div className="mb-3 flex items-start justify-between gap-2">
+                  <span className="text-3xl" aria-hidden>
+                    {t.emoji}
+                  </span>
+                  <span className="rounded-full bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-800 dark:bg-sky-950 dark:text-sky-200">
+                    {t.category}
+                  </span>
+                </div>
+                <h2 className="font-display text-lg font-bold text-slate-900 group-hover:text-teal-700 dark:text-white dark:group-hover:text-teal-300">
+                  {t.name}
+                </h2>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  {t.summary}
+                </p>
+                <span className="mt-4 text-sm font-semibold text-teal-600 dark:text-teal-400">
+                  원리 살펴보기 →
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
