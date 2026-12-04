@@ -22,6 +22,13 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
 
   return (
     <div className="space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <p className="text-sm text-slate-500 dark:text-slate-400">
+          사물 {filtered.length}개
+          {category !== "전체" ? ` · ${category}` : ""}
+        </p>
+      </div>
+
       <div className="relative">
         <label htmlFor="thing-search" className="sr-only">
           사물 검색
@@ -56,7 +63,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
             className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${
               category === c
                 ? "bg-teal-600 text-white"
-                : "bg-teal-50 text-teal-800 hover:bg-teal-100 dark:bg-teal-950 dark:text-teal-200 dark:hover:bg-teal-900"
+                : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
             }`}
           >
             {c}
@@ -76,14 +83,9 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                 href={`/things/${t.slug}`}
                 className="group flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white/80 p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-900/70 dark:hover:border-teal-600"
               >
-                <div className="mb-3 flex items-start justify-between gap-2">
-                  <span className="text-3xl" aria-hidden>
-                    {t.emoji}
-                  </span>
-                  <span className="rounded-full bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-800 dark:bg-sky-950 dark:text-sky-200">
-                    {t.category}
-                  </span>
-                </div>
+                <span className="mb-3 w-fit rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-medium text-sky-800 dark:bg-sky-950 dark:text-sky-200">
+                  {t.category}
+                </span>
                 <h2 className="font-display text-lg font-bold text-slate-900 group-hover:text-teal-700 dark:text-white dark:group-hover:text-teal-300">
                   {t.name}
                 </h2>

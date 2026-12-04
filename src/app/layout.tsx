@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s · 원리탐험",
   },
   description:
-    "수식 없이 그림과 애니메이션으로 배우는 사물의 작동원리. AI 선생님에게 묻고 퀴즈로 확인해 보세요.",
+    "수식 없이 도해와 쉬운 설명으로 배우는 사물의 작동원리. 퀴즈로 이해를 확인해 보세요.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <footer className="border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-          원리탐험 · 그림과 애니메이션으로 배우는 작동원리
+          원리탐험 · 도해로 배우는 작동원리
         </footer>
       </body>
     </html>

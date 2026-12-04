@@ -9,26 +9,14 @@ export default function Header() {
           href="/"
           className="group flex items-center gap-2 font-display text-lg font-bold tracking-tight text-slate-900 dark:text-white"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400 to-sky-500 text-sm text-white shadow-sm transition group-hover:scale-105">
-            🔭
+          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400 to-sky-500 text-sm font-bold text-white shadow-sm transition group-hover:scale-105">
+            원
           </span>
           원리탐험
         </Link>
-        <nav className="flex items-center gap-2 sm:gap-3">
-          <Link
-            href="/me"
-            className="rounded-xl px-3 py-1.5 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
-          >
-            내 페이지
-          </Link>
-          <Link
-            href="/login"
-            className="rounded-xl bg-teal-600 px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-teal-500"
-          >
-            로그인
-          </Link>
+        <div className="flex items-center gap-2">
           <ThemeToggle />
-        </nav>
+        </div>
       </div>
     </header>
   );

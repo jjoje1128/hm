@@ -12,7 +12,7 @@ export default function HomePage() {
           원리탐험
         </h1>
         <p className="max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
-          일상 속 사물이 어떻게 움직이는지, 수식 없이 그림과 애니메이션으로
+          일상 속 사물이 어떻게 움직이는지, 수식 없이 도해와 쉬운 설명으로
           알아보세요. 초등학생부터 고등학생까지 함께 탐험할 수 있어요.
         </p>
       </section>
