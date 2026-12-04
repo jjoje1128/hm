@@ -159,12 +159,19 @@ const TITLES = {
   "stellar-evolution": ["Stellar evolution", "Red giant", "Supernova"],
   "climate-change": ["Climate change", "Greenhouse effect"],
   thermodynamics: ["Thermodynamics", "Heat engine", "Entropy"],
-  "quantum-atom": ["Atomic orbital", "Quantum mechanics", "Electron configuration"],
   "special-relativity": ["Special relativity", "Time dilation"],
   "organic-chemistry": ["Organic chemistry", "Functional group", "Hydrocarbon"],
   "molecular-biology": ["Molecular biology", "Central dogma of molecular biology"],
   "fluid-dynamics": ["Fluid dynamics", "Bernoulli's principle"],
   "semiconductor-physics": ["Semiconductor", "P–n junction", "Band gap"],
+  physics: ["Physics", "Isaac Newton", "Laboratory"],
+  electromagnetism: ["Electromagnetism", "Maxwell's equations", "Electromagnetic radiation"],
+  "classical-mechanics": ["Classical mechanics", "Newton's laws of motion"],
+  "quantum-mechanics": ["Quantum mechanics", "Schrödinger equation", "Wave function"],
+  "chemistry-field": ["Chemistry", "Chemical laboratory", "Periodic table"],
+  "biology-field": ["Biology", "Cell biology", "Ecology"],
+  "earth-science-field": ["Earth science", "Geology", "Meteorology"],
+  astronomy: ["Astronomy", "Telescope", "Observatory"],
 };
 
 function sleep(ms) {

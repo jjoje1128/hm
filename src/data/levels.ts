@@ -30,7 +30,7 @@ export const LEVELS: LevelMeta[] = [
     id: "university",
     label: "대학교",
     short: "대학",
-    description: "전공 입문 수준의 모델과 정량적 사고를 소개해요.",
+    description: "물리학·전자기학·열역학처럼 학문(전공) 단위로 큰 지도를 보여 줘요.",
   },
 ];
 

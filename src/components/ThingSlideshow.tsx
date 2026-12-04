@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import PrincipleFigure from "@/components/PrincipleFigure";
 import Quiz from "@/components/Quiz";
 import type { ThingGallery, ThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
@@ -19,11 +18,6 @@ type Slide =
       title: string;
       body: string;
       badge?: string;
-      photoIndex: number;
-      photoHint: string;
-    }
-  | {
-      kind: "figure";
       photoIndex: number;
       photoHint: string;
     }
@@ -108,20 +102,15 @@ export default function ThingSlideshow({
         photoHint: "일상에서 만나는 장면",
       },
       {
-        kind: "figure",
-        photoIndex: 5,
-        photoHint: "원리를 한눈에 보는 도해용 장면",
-      },
-      {
         kind: "quiz",
-        photoIndex: 6,
+        photoIndex: 5,
         photoHint: "이해 확인을 돕는 장면",
       },
     ];
     if (related.length > 0) {
       list.push({
         kind: "related",
-        photoIndex: 7,
+        photoIndex: 6,
         photoHint: "이어지는 탐험 주제",
       });
     }
@@ -165,11 +154,9 @@ export default function ThingSlideshow({
   const slideLabel =
     slide.kind === "caption"
       ? slide.label
-      : slide.kind === "figure"
-        ? "원리 도해"
-        : slide.kind === "quiz"
-          ? "퀴즈"
-          : "추천 주제";
+      : slide.kind === "quiz"
+        ? "퀴즈"
+        : "추천 주제";
 
   return (
     <div className="space-y-4">
@@ -237,18 +224,6 @@ export default function ThingSlideshow({
               <p className="mt-3 text-[15px] leading-7 text-slate-700 dark:text-slate-200 sm:text-base">
                 {slide.body}
               </p>
-            </div>
-          )}
-
-          {slide.kind === "figure" && (
-            <div>
-              <h2 className="mb-1 font-display text-xl font-bold text-slate-900 dark:text-white">
-                원리 도해
-              </h2>
-              <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">
-                번호는 앞 슬라이드의 1·2·3단계와 같아요.
-              </p>
-              <PrincipleFigure thing={thing} />
             </div>
           )}
 

@@ -13,9 +13,9 @@ export default function HomePage() {
           손안의 박물관
         </h1>
         <p className="max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
-          초등학교부터 대학교까지 {things.length}개 주제를, 사진·도해·쉬운
-          설명으로 살펴보세요. 왼쪽에서 난이도를 고르면 해당 과정의 전시가
-          펼쳐집니다.
+          초·중·고 주제와 대학 학문 소개까지 {things.length}개를 사진과 쉬운
+          설명으로 살펴보세요. 왼쪽에서 난이도나 전국 박물관 위치를 고를 수
+          있습니다.
         </p>
       </section>
 

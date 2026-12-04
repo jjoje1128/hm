@@ -158,18 +158,22 @@ export const LEVEL_BY_SLUG = {
   "climate-change": "high",
   "wave-particle": "high",
   "acid-base-equilibrium": "high",
+  "special-relativity": "high",
+  "semiconductor-physics": "high",
 
-  // 대학
+  // 대학 — 학문(전공) 단위 소개만
+  physics: "university",
+  electromagnetism: "university",
   thermodynamics: "university",
-  "quantum-atom": "university",
-  "special-relativity": "university",
+  "classical-mechanics": "university",
+  "quantum-mechanics": "university",
+  "chemistry-field": "university",
   "organic-chemistry": "university",
+  "biology-field": "university",
   "molecular-biology": "university",
+  "earth-science-field": "university",
+  astronomy: "university",
   "fluid-dynamics": "university",
-  "semiconductor-physics": "university",
-  "maxwell-equations": "university",
-  "statistical-mechanics": "university",
-  spectroscopy: "university",
 };
 
 export function levelFor(slug, fallback = "middle") {

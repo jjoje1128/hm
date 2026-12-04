@@ -6933,17 +6933,17 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Eight_founding_schools.png",
-        "alt": "에너지 보존",
+        "alt": "계와 에너지 수지",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kurzzeitfotografie_sektkorken_06-19-s02_2017-09-03_01_hinnerk-ruemenapf_exif.jpg/1280px-Kurzzeitfotografie_sektkorken_06-19-s02_2017-09-03_01_hinnerk-ruemenapf_exif.jpg",
-        "alt": "엔트로피·방향",
+        "alt": "엔트로피·한계",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Heat_engine.png",
-        "alt": "효율의 한계",
+        "alt": "엔진·냉동 응용",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7059,48 +7059,48 @@ export const thingGalleries: Record<string, ThingGallery> = {
   "organic-chemistry": {
     "cover": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/5-alpha-dihydroprogesterone.png",
-      "alt": "유기화학 기초 소개 장면",
+      "alt": "유기화학 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/5-alpha-dihydroprogesterone.png",
-        "alt": "유기화학 기초 소개 장면",
+        "alt": "유기화학 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/5alpha-Dihydroprogesterone_3D_ball.png/1280px-5alpha-Dihydroprogesterone_3D_ball.png",
-        "alt": "탄소 골격",
+        "alt": "탄소 골격·작용기",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/5alpha-Dihydroprogesterone_3D_spacefill.png/1280px-5alpha-Dihydroprogesterone_3D_spacefill.png",
-        "alt": "작용기",
+        "alt": "메커니즘·합성",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Cafe%C3%AFne.png",
-        "alt": "생활 속 유기물",
+        "alt": "의약·재료",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Corey_oseltamivir_synthesis.png",
-        "alt": "유기화학 기초와 이어지는 일상",
+        "alt": "유기화학와 이어지는 일상",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Acetal-2D-skeletal.png",
-        "alt": "유기화학 기초 원리 도해용 장면",
+        "alt": "유기화학 원리 도해용 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Methane-3D-balls.png",
-        "alt": "유기화학 기초 이해 확인 장면",
+        "alt": "유기화학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
-        "alt": "유기화학 기초 관련 추천 탐험",
+        "alt": "유기화학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -7119,12 +7119,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Coomassie_blue_stained_gel.png",
-        "alt": "중심 원리",
+        "alt": "정보 흐름",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DNA_Structure%2BKey%2BLabelled.png/1280px-DNA_Structure%2BKey%2BLabelled.png",
-        "alt": "유전자 조절",
+        "alt": "조절·실험",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7168,17 +7168,17 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/HD-Rayleigh-Taylor.gif/1280px-HD-Rayleigh-Taylor.gif",
-        "alt": "연속성",
+        "alt": "연속체 방정식",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Laminar-turbulent_transition.jpg/1280px-Laminar-turbulent_transition.jpg",
-        "alt": "압력·속력",
+        "alt": "난류·점성",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/T%C3%BAnel_de_viento%2C_v%C3%B3rtice_de_Von_Karman.gif",
-        "alt": "점성·난류",
+        "alt": "항공·기상 응용",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
@@ -7292,6 +7292,398 @@ export const thingGalleries: Record<string, ThingGallery> = {
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tightrope_walker.jpg/1280px-Tightrope_walker.jpg",
         "alt": "힘의 평형 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "physics": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/1280px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
+      "alt": "물리학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/1280px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
+        "alt": "물리학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Einstein1921_by_F_Schmutzer_2.jpg",
+        "alt": "영역과 방법",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Acceleration_components.JPG",
+        "alt": "측정·모형",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Archimedes-screw_one-screw-threads_with-ball_3D-view_animated_small.gif",
+        "alt": "기술·다른 학문 연결",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg",
+        "alt": "물리학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bose_Einstein_condensate.png",
+        "alt": "물리학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/CMS_Higgs-event.jpg",
+        "alt": "물리학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg",
+        "alt": "물리학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "electromagnetism": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plasma_globe_60th.jpg/1280px-Plasma_globe_60th.jpg",
+      "alt": "전자기학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plasma_globe_60th.jpg/1280px-Plasma_globe_60th.jpg",
+        "alt": "전자기학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/A_Treatise_on_Electricity_and_Magnetism_Volume_2_003.jpg",
+        "alt": "전하·전류·장",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cat_demonstrating_static_cling_with_styrofoam_peanuts.jpg",
+        "alt": "전기·자기 통합",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/James_Clerk_Maxwell_Statue_Equations.jpg",
+        "alt": "통신·전력 응용",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Electromagneticwave3D.gif",
+        "alt": "전자기학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Magnetic_core.jpg",
+        "alt": "전자기학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Magnetosphere_rendition.jpg",
+        "alt": "전자기학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nuvola_apps_ksim.png",
+        "alt": "전자기학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "classical-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Joseph_Louis_Lagrange2.jpg",
+      "alt": "고전역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Joseph_Louis_Lagrange2.jpg",
+        "alt": "고전역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Lorentz_force_by_QorI_L_en.png",
+        "alt": "운동방정식",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Orbital_motion.gif",
+        "alt": "보존량",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_of_Sir_Isaac_Newton%2C_1689.jpg/1280px-Portrait_of_Sir_Isaac_Newton%2C_1689.jpg",
+        "alt": "공학·천체로 확장",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bouncing_ball_strobe_edit.jpg/1280px-Bouncing_ball_strobe_edit.jpg",
+        "alt": "고전역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+        "alt": "고전역학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Animated-mass-spring.gif",
+        "alt": "고전역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Binary_system_orbit_q%3D3_e%3D0.gif",
+        "alt": "고전역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "quantum-mechanics": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hydrogen_Density_Plots.png",
+      "alt": "양자역학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hydrogen_Density_Plots.png",
+        "alt": "양자역학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+        "alt": "고전 한계",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Atomic-orbital-clouds_spd_m0.png/1280px-Atomic-orbital-clouds_spd_m0.png",
+        "alt": "파동함수·준위",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Guassian_Dispersion.gif",
+        "alt": "현대 기술 기반",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/He1523a.jpg",
+        "alt": "양자역학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hydrogen_Density_Plots.png/1280px-Hydrogen_Density_Plots.png",
+        "alt": "양자역학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Erwin_Schr%C3%B6dinger_%281933%29.jpg",
+        "alt": "양자역학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Grave_Schroedinger_%28detail%29.png",
+        "alt": "양자역학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "chemistry-field": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/4-nitroaniline.png",
+      "alt": "화학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/4-nitroaniline.png",
+        "alt": "화학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Caffeine_Jmol_Ball_and_Stick_Model.png",
+        "alt": "원자·분자·반응",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Carbon_dioxide_structure.png",
+        "alt": "하위 분야",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Chemicals_in_flasks.jpg/1280px-Chemicals_in_flasks.jpg",
+        "alt": "산업·환경 연결",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/C%C3%ADn.png/1280px-C%C3%ADn.png",
+        "alt": "화학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/DU640_spectrophotometer.jpg/1280px-DU640_spectrophotometer.jpg",
+        "alt": "화학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/At_Manchester_2023_2023_006.jpg",
+        "alt": "화학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/1869-periodic-table.jpg",
+        "alt": "화학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "biology-field": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Arnoglosson.jpg/1280px-Arnoglosson.jpg",
+      "alt": "생물학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Arnoglosson.jpg/1280px-Arnoglosson.jpg",
+        "alt": "생물학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Charles_Darwin_aged_51.jpg",
+        "alt": "생명의 여러 수준",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Issoria_lathonia.jpg",
+        "alt": "탐구 방법",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/1280px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+        "alt": "의학·환경 연결",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nobel_Laureates_1042_%2830647248184%29.jpg/1280px-Nobel_Laureates_1042_%2830647248184%29.jpg",
+        "alt": "생물학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bufo_boreas.jpg",
+        "alt": "생물학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "생물학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG",
+        "alt": "생물학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "earth-science-field": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/DirkvdM_rocks.jpg",
+      "alt": "지구과학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/DirkvdM_rocks.jpg",
+        "alt": "지구과학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
+        "alt": "지구 시스템",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Earth_Day_Flag.png/1280px-Earth_Day_Flag.png",
+        "alt": "관측·모형",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
+        "alt": "재해·기후·자원",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Geodynamo_Between_Reversals.gif",
+        "alt": "지구과학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Layers_of_sedimentary_rock_in_Makhtesh_Ramon_%2850754%29.jpg/1280px-Layers_of_sedimentary_rock_in_Makhtesh_Ramon_%2850754%29.jpg",
+        "alt": "지구과학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Magnetosphere_rendition.jpg",
+        "alt": "지구과학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Grand_canyon_march_2013.jpg",
+        "alt": "지구과학 관련 추천 탐험",
+        "credit": "Wikipedia / Wikimedia Commons"
+      }
+    ]
+  },
+  "astronomy": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Titan_in_front_of_the_ring_and_Saturn.jpg",
+      "alt": "천문학 소개 장면",
+      "credit": "Wikipedia / Wikimedia Commons"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Titan_in_front_of_the_ring_and_Saturn.jpg",
+        "alt": "천문학 소개 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1280px-Crab_Nebula.jpg",
+        "alt": "관측과 측정",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg",
+        "alt": "별·은하·우주",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/1600_Himmelsscheibe_von_Nebra_sky_disk_anagoria.jpg/1280px-1600_Himmelsscheibe_von_Nebra_sky_disk_anagoria.jpg",
+        "alt": "탐사·기기",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/ASTRONAUT_WHITE%2C_EDWARD_H._II_-_GEMINI-IV_-_EXTRAVEHICULAR_ACTIVITY_%28EVA%29.jpg/1280px-ASTRONAUT_WHITE%2C_EDWARD_H._II_-_GEMINI-IV_-_EXTRAVEHICULAR_ACTIVITY_%28EVA%29.jpg",
+        "alt": "천문학와 이어지는 일상",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Al-_Farg%C4%81n%C4%AB%2C_A%E1%B8%A5mad_ibn_Mu%E1%B8%A5ammad_%E2%80%93_Compilatio_astronomica%2C_1493_%E2%80%93_BEIC_13262685.jpg",
+        "alt": "천문학 원리 도해용 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Andromeda_Nebula_-_Isaac_Roberts%2C_29_December_1888_%28cropped%29.jpg",
+        "alt": "천문학 이해 확인 장면",
+        "credit": "Wikipedia / Wikimedia Commons"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Antares_Neutrinoteleskop.jpg",
+        "alt": "천문학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
