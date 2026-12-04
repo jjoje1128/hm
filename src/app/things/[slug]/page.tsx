@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import PrincipleFigure from "@/components/PrincipleFigure";
 import Quiz from "@/components/Quiz";
 import StepAccordion from "@/components/StepAccordion";
+import ThingPhoto from "@/components/ThingPhoto";
+import { getThingImage } from "@/data/thing-images";
 import { getAllSlugs, getThingBySlug } from "@/data/things";
 
 export function generateStaticParams() {
@@ -31,6 +33,7 @@ export default async function ThingDetailPage({
   const { slug } = await params;
   const thing = getThingBySlug(slug);
   if (!thing) notFound();
+  const image = getThingImage(thing.slug);
 
   return (
     <article className="space-y-10">
@@ -55,6 +58,18 @@ export default async function ThingDetailPage({
           </p>
         </div>
       </div>
+
+      {image && (
+        <section className="space-y-3" aria-labelledby="photo-heading">
+          <h2
+            id="photo-heading"
+            className="text-xl font-bold text-slate-800 dark:text-slate-100"
+          >
+            실제 모습
+          </h2>
+          <ThingPhoto image={image} priority />
+        </section>
+      )}
 
       <section className="space-y-3" aria-labelledby="figure-heading">
         <h2
