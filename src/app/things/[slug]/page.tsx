@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import ThingSlideshow from "@/components/ThingSlideshow";
-import { getThingImage } from "@/data/thing-images";
+import { getThingGallery } from "@/data/thing-images";
 import { getAllSlugs, getThingBySlug } from "@/data/things";
 
 export function generateStaticParams() {
@@ -29,7 +29,7 @@ export default async function ThingDetailPage({
   const { slug } = await params;
   const thing = getThingBySlug(slug);
   if (!thing) notFound();
-  const image = getThingImage(thing.slug);
+  const gallery = getThingGallery(thing.slug);
 
-  return <ThingSlideshow thing={thing} image={image} />;
+  return <ThingSlideshow thing={thing} gallery={gallery} />;
 }

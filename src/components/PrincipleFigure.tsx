@@ -190,18 +190,19 @@ function Diagram({ thing }: { thing: Thing }) {
           <Callouts captions={captions} positions={[{ x: 70, y: 310 }, { x: 250, y: 310 }, { x: 430, y: 310 }]} />
         </Frame>
       );
-    case "firearm":
+    case "gunpowder":
       return (
-        <Frame title={`${name} — 압력과 운동 (교육용 도해)`}>
-          <rect x="80" y="130" width="420" height="36" rx="6" className="fill-slate-400 dark:fill-slate-600" />
-          <rect x="80" y="130" width="70" height="36" rx="6" className="fill-orange-400" />
-          <text x="115" y="153" textAnchor="middle" className="fill-orange-950 text-[10px]">약실</text>
-          <circle cx="200" cy="148" r="10" className="fill-slate-700" />
-          <text x="200" y="120" textAnchor="middle" className="fill-slate-600 text-[11px] dark:fill-slate-300">탄자</text>
-          <path d="M220 148 H480" className="stroke-teal-600" strokeWidth="3" markerEnd="url(#arrow)" strokeDasharray="6 4" />
-          <text x="350" y="130" className="fill-teal-700 text-[11px] dark:fill-teal-300">고압 가스 →</text>
-          <text x="320" y="210" textAnchor="middle" className="fill-slate-500 text-[11px] dark:fill-slate-400">
-            밀폐 공간의 압력 상승이 물체를 가속하는 물리 예시
+        <Frame title={`${name} 원리 도해`}>
+          <circle cx="160" cy="150" r="48" className="fill-slate-700" />
+          <text x="160" y="155" textAnchor="middle" className="fill-white text-[11px]">연료</text>
+          <circle cx="320" cy="150" r="48" className="fill-amber-400" />
+          <text x="320" y="155" textAnchor="middle" className="fill-amber-950 text-[11px]">산화제</text>
+          <circle cx="480" cy="150" r="48" className="fill-orange-500/80" />
+          <text x="480" y="155" textAnchor="middle" className="fill-white text-[11px]">빠른 연소</text>
+          <path d="M210 150 H270" className="stroke-slate-400" strokeWidth="3" markerEnd="url(#arrow)" />
+          <path d="M370 150 H430" className="stroke-slate-400" strokeWidth="3" markerEnd="url(#arrow)" />
+          <text x="320" y="230" textAnchor="middle" className="fill-slate-500 text-[11px] dark:fill-slate-400">
+            섞여 있으면 공기 산소에만 의존하지 않고 빠르게 반응
           </text>
           <Callouts captions={captions} positions={[{ x: 70, y: 300 }, { x: 250, y: 300 }, { x: 430, y: 300 }]} />
         </Frame>

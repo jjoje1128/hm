@@ -1,0 +1,338 @@
+/**
+ * 주제별 슬라이드용 이미지 여러 장을 Wikimedia에서 수집합니다.
+ */
+import { writeFileSync, readFileSync, existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const outPath = join(__dirname, "../src/data/thing-images.ts");
+const namesPath = join(__dirname, "../src/data/things.ts");
+
+/** slug → Wikipedia titles to pull images from */
+const TITLES = {
+  microwave: ["Microwave oven", "Magnetron"],
+  refrigerator: ["Refrigerator", "Heat pump"],
+  "air-conditioner": ["Air conditioning", "Evaporative cooler"],
+  "washing-machine": ["Washing machine", "Laundry"],
+  "vacuum-cleaner": ["Vacuum cleaner"],
+  "hair-dryer": ["Hair dryer"],
+  "induction-cooktop": ["Induction cooking", "Eddy current"],
+  toaster: ["Toaster", "Bread"],
+  "lithium-ion-battery": ["Lithium-ion battery", "Electric battery"],
+  "solar-panel": ["Solar panel", "Photovoltaics"],
+  "wind-turbine": ["Wind turbine", "Wind farm"],
+  transformer: ["Transformer", "Electrical grid"],
+  "electric-motor": ["Electric motor", "Stator"],
+  generator: ["Electric generator", "Alternator"],
+  transistor: ["Transistor", "Semiconductor device"],
+  led: ["Light-emitting diode", "LED lamp"],
+  touchscreen: ["Touchscreen", "Capacitive sensing"],
+  speaker: ["Loudspeaker", "Voice coil"],
+  "wifi-router": ["Wireless router", "Wi-Fi"],
+  "digital-camera": ["Digital camera", "Image sensor"],
+  "optical-fiber": ["Optical fiber", "Fiber-optic communication"],
+  "hard-disk": ["Hard disk drive", "Magnetic storage"],
+  "power-strip": ["Power strip", "Mains electricity"],
+  "circuit-breaker": ["Circuit breaker", "Electrical safety"],
+  fuse: ["Fuse (electrical)"],
+  "fire-extinguisher": ["Fire extinguisher", "Fire safety"],
+  seatbelt: ["Seat belt", "Vehicle safety"],
+  airbag: ["Airbag"],
+  "airplane-wing": ["Wing", "Lift (force)"],
+  helicopter: ["Helicopter", "Rotorcraft"],
+  rocket: ["Rocket", "Space Launch System"],
+  satellite: ["Satellite", "Communications satellite"],
+  drone: ["Unmanned aerial vehicle", "Quadcopter"],
+  gps: ["Global Positioning System", "Satellite navigation"],
+  parachute: ["Parachute"],
+  gunpowder: ["Fireworks", "Black powder", "Gunpowder"],
+  "car-engine": ["Internal combustion engine", "Piston"],
+  "disc-brake": ["Disc brake", "Brake"],
+  "bicycle-gear": ["Bicycle gearing", "Derailleur gears"],
+  "hydraulic-jack": ["Jack (device)", "Hydraulics"],
+  elevator: ["Elevator"],
+  submarine: ["Submarine", "Buoyancy"],
+  "ship-propeller": ["Propeller", "Ship"],
+  laser: ["Laser", "Laser diode"],
+  lens: ["Lens", "Optics"],
+  prism: ["Prism (optics)", "Dispersion (optics)"],
+  compass: ["Compass", "Magnetic field"],
+  thermometer: ["Thermometer", "Temperature"],
+  "spring-scale": ["Force gauge", "Spring (device)"],
+  printer: ["Printer (computing)", "Inkjet printing"],
+  "qr-code": ["QR code", "Barcode"],
+  nfc: ["Near-field communication"],
+  "clock-quartz": ["Quartz clock", "Crystal oscillator"],
+  "radio-antenna": ["Antenna (radio)", "Radio wave"],
+  magnet: ["Magnet", "Ferromagnetism"],
+  "pressure-cooker": ["Pressure cooking", "Boiling point"],
+  humidifier: ["Humidifier", "Humidity"],
+  "microwave-tower": ["Cell site", "Mobile phone"],
+  photosynthesis: ["Photosynthesis", "Chloroplast", "Leaf"],
+  "cellular-respiration": ["Cellular respiration", "Mitochondrion"],
+  "cell-membrane": ["Cell membrane", "Lipid bilayer"],
+  dna: ["DNA", "Double helix"],
+  enzyme: ["Enzyme", "Catalysis"],
+  "blood-circulation": ["Circulatory system", "Heart"],
+  neuron: ["Neuron", "Synapse"],
+  digestion: ["Human digestive system", "Digestion"],
+  "food-chain": ["Food chain", "Food web"],
+  osmosis: ["Osmosis", "Semipermeable membrane"],
+  "atom-structure": ["Atom", "Electron"],
+  "chemical-bond": ["Chemical bond", "Covalent bond"],
+  "acid-base": ["Acid–base reaction", "pH"],
+  oxidation: ["Redox", "Rust"],
+  "water-molecule": ["Water", "Hydrogen bond"],
+  dissolve: ["Solution (chemistry)", "Solvation"],
+  combustion: ["Combustion", "Flame"],
+  catalyst: ["Catalysis", "Catalytic converter"],
+  electrolysis: ["Electrolysis", "Electrolysis of water"],
+  polymer: ["Polymer", "Plastic"],
+  earthquake: ["Earthquake", "Seismograph", "Fault (geology)"],
+  "plate-tectonics": ["Plate tectonics", "Mid-ocean ridge"],
+  volcano: ["Volcano", "Lava", "Magma"],
+  tsunami: ["Tsunami", "2011 Tōhoku earthquake and tsunami"],
+  "water-cycle": ["Water cycle", "Evaporation", "Cloud"],
+  seasons: ["Season", "Earth's orbit"],
+  "greenhouse-effect": ["Greenhouse effect", "Carbon dioxide"],
+  "moon-tide": ["Tide", "Moon"],
+  "rock-cycle": ["Rock cycle", "Igneous rock"],
+  atmosphere: ["Atmosphere of Earth", "Stratosphere"],
+  "weather-front": ["Weather front", "Cold front"],
+  "earth-magnetic-field": ["Earth's magnetic field", "Magnetosphere"],
+  "state-change": ["Phase transition", "Melting", "Boiling"],
+  friction: ["Friction", "Tribology"],
+  inertia: ["Inertia", "Newton's cradle"],
+  density: ["Density", "Hydrometer"],
+  pressure: ["Pressure", "Pascal (unit)"],
+  "eye-vision": ["Human eye", "Retina"],
+  mitosis: ["Mitosis", "Cell division"],
+  transpiration: ["Transpiration", "Stoma"],
+  fermentation: ["Fermentation", "Yeast"],
+  vaccine: ["Vaccine", "Immunization"],
+  neutralization: ["Neutralization (chemistry)", "Antacid"],
+  rainbow: ["Rainbow", "Dispersion (optics)"],
+  aurora: ["Aurora", "Aurora (astronomy)"],
+  typhoon: ["Typhoon", "Tropical cyclone"],
+  fossil: ["Fossil", "Dinosaur"],
+  erosion: ["Erosion", "Weathering"],
+  "heat-transfer": ["Heat transfer", "Convection", "Thermal radiation"],
+  reflection: ["Reflection (physics)", "Mirror"],
+  buoyancy: ["Buoyancy", "Archimedes' principle"],
+  "sound-wave": ["Sound", "Sound wave"],
+  ecosystem: ["Ecosystem", "Forest"],
+  "pH-scale": ["PH", "Universal indicator"],
+  diffusion: ["Diffusion", "Brownian motion"],
+  "carbon-cycle": ["Carbon cycle", "Carbon dioxide in Earth's atmosphere"],
+};
+
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+async function wiki(params) {
+  const url = `https://en.wikipedia.org/w/api.php?${new URLSearchParams({
+    ...params,
+    format: "json",
+    origin: "*",
+  })}`;
+  for (let i = 0; i < 5; i++) {
+    const res = await fetch(url, {
+      headers: {
+        "User-Agent": "WonriTamheom/1.0 (education slideshow galleries)",
+        Accept: "application/json",
+      },
+    });
+    if (res.status === 429) {
+      await sleep(2000 * (i + 1));
+      continue;
+    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+  throw new Error("rate limited");
+}
+
+function isPhoto(mime, url) {
+  if (!url) return false;
+  const u = url.toLowerCase();
+  if (u.includes(".svg")) return false;
+  if (mime?.startsWith("image/")) {
+    return ["image/jpeg", "image/png", "image/webp", "image/gif"].includes(mime);
+  }
+  return /\.(jpe?g|png|webp)(\?|$)/i.test(u);
+}
+
+async function imagesForTitle(title, limit = 8) {
+  const data = await wiki({
+    action: "query",
+    generator: "images",
+    titles: title,
+    gimlimit: String(limit),
+    prop: "imageinfo",
+    iiprop: "url|mime|size",
+    iiurlwidth: "1280",
+  });
+  const pages = Object.values(data?.query?.pages || {});
+  const out = [];
+  for (const p of pages) {
+    const info = p.imageinfo?.[0];
+    if (!info) continue;
+    const src = (info.thumburl || info.url || "").split("?")[0];
+    if (!isPhoto(info.mime, src)) continue;
+    if ((info.size || 0) > 0 && info.size < 8000) continue; // skip tiny icons
+    out.push(src);
+  }
+  return out;
+}
+
+async function coverForTitle(title) {
+  const data = await wiki({
+    action: "query",
+    titles: title,
+    prop: "pageimages",
+    piprop: "original|thumbnail",
+    pithumbsize: "1280",
+    redirects: "1",
+  });
+  const page = Object.values(data?.query?.pages || {})[0];
+  const src = (page?.original?.source || page?.thumbnail?.source || "").split(
+    "?",
+  )[0];
+  return src && isPhoto(undefined, src) ? src : null;
+}
+
+function uniq(arr) {
+  return [...new Set(arr.filter(Boolean))];
+}
+
+// Korean names from things.ts via quick regex
+function loadNames() {
+  const text = readFileSync(namesPath, "utf8");
+  const names = {};
+  const re = /slug:\s*"([^"]+)"[\s\S]*?name:\s*"([^"]+)"/g;
+  let m;
+  while ((m = re.exec(text))) names[m[1]] = m[2];
+  return names;
+}
+
+const names = loadNames();
+/** @type {Record<string, {cover: any, slides: any[]}>} */
+const galleries = {};
+
+// resume
+if (existsSync(outPath)) {
+  try {
+    const prev = readFileSync(outPath, "utf8");
+    if (prev.includes("thingGalleries")) {
+      const m = prev.match(
+        /export const thingGalleries[^=]*=\s*(\{[\s\S]*\});\s*\n\s*export function getThingGallery/,
+      );
+      if (m) Object.assign(galleries, JSON.parse(m[1]));
+    }
+  } catch {
+    /* ignore */
+  }
+}
+
+const slugs = Object.keys(TITLES);
+let done = 0;
+
+for (const slug of slugs) {
+  if (galleries[slug]?.slides?.length >= 4) {
+    done++;
+    continue;
+  }
+  const titles = TITLES[slug];
+  const collected = [];
+  try {
+    for (const title of titles) {
+      const cover = await coverForTitle(title);
+      if (cover) collected.push(cover);
+      await sleep(200);
+      const imgs = await imagesForTitle(title, 10);
+      collected.push(...imgs);
+      await sleep(350);
+    }
+  } catch (e) {
+    console.log("err", slug, e.message);
+  }
+
+  const list = uniq(collected).slice(0, 8);
+  if (list.length === 0) {
+    console.log("empty", slug);
+    continue;
+  }
+
+  const name = names[slug] || slug;
+  const mk = (src, i) => ({
+    src,
+    alt: `${name} 사진 ${i + 1}`,
+    credit: "Wikipedia / Wikimedia Commons",
+  });
+
+  galleries[slug] = {
+    cover: mk(list[0], 0),
+    slides: list.map((src, i) => mk(src, i)),
+  };
+  done++;
+  console.log(`${done}/${slugs.length} ${slug} x${list.length}`);
+}
+
+// Ensure every thing slug has at least something: fall back from old thingImages if needed
+const old = readFileSync(outPath, "utf8");
+if (old.includes("export const thingImages") && !old.includes("thingGalleries")) {
+  try {
+    const m = old.match(
+      /export const thingImages[^=]*=\s*(\{[\s\S]*\});\s*\n\s*export function getThingImage/,
+    );
+    if (m) {
+      const legacy = JSON.parse(m[1]);
+      for (const [slug, img] of Object.entries(legacy)) {
+        if (!galleries[slug]) {
+          galleries[slug] = { cover: img, slides: [img] };
+        }
+      }
+    }
+  } catch {
+    /* ignore */
+  }
+}
+
+const out = `export type ThingImage = {
+  src: string;
+  alt: string;
+  credit: string;
+};
+
+export type ThingGallery = {
+  cover: ThingImage;
+  slides: ThingImage[];
+};
+
+export const thingGalleries: Record<string, ThingGallery> = ${JSON.stringify(
+  galleries,
+  null,
+  2,
+)};
+
+export function getThingGallery(slug: string): ThingGallery | undefined {
+  return thingGalleries[slug];
+}
+
+export function getThingImage(slug: string): ThingImage | undefined {
+  return thingGalleries[slug]?.cover;
+}
+`;
+
+writeFileSync(outPath, out);
+console.log(
+  "Wrote galleries",
+  Object.keys(galleries).length,
+  "avg slides",
+  (
+    Object.values(galleries).reduce((a, g) => a + g.slides.length, 0) /
+    Math.max(1, Object.keys(galleries).length)
+  ).toFixed(1),
+);

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import PrincipleFigure from "@/components/PrincipleFigure";
 import Quiz from "@/components/Quiz";
-import type { ThingImage } from "@/data/thing-images";
+import type { ThingGallery, ThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
 import { getRelated } from "@/data/relations";
 import { getThingImage } from "@/data/thing-images";
@@ -18,19 +18,36 @@ type Slide =
       title: string;
       body: string;
       badge?: string;
+      photoIndex: number;
     }
-  | { kind: "figure" }
-  | { kind: "quiz" }
-  | { kind: "related" };
+  | { kind: "figure"; photoIndex: number }
+  | { kind: "quiz"; photoIndex: number }
+  | { kind: "related"; photoIndex: number };
 
 const STEP_LABELS = ["쉬운 설명", "원리 이해하기", "더 깊이 보기"] as const;
 
+function pickPhoto(
+  gallery: ThingGallery | undefined,
+  fallback: ThingImage | undefined,
+  photoIndex: number,
+): ThingImage | undefined {
+  const list = gallery?.slides?.length
+    ? gallery.slides
+    : fallback
+      ? [fallback]
+      : gallery?.cover
+        ? [gallery.cover]
+        : [];
+  if (list.length === 0) return undefined;
+  return list[photoIndex % list.length];
+}
+
 export default function ThingSlideshow({
   thing,
-  image,
+  gallery,
 }: {
   thing: Thing;
-  image?: ThingImage;
+  gallery?: ThingGallery;
 }) {
   const related = useMemo(() => {
     return getRelated(thing.slug, 4)
@@ -55,6 +72,7 @@ export default function ThingSlideshow({
         title: thing.name,
         body: thing.summary,
         badge: thing.category,
+        photoIndex: 0,
       },
       ...thing.steps.map((body, i) => ({
         kind: "caption" as const,
@@ -62,23 +80,27 @@ export default function ThingSlideshow({
         title: STEP_LABELS[i],
         body,
         badge: thing.captions[i],
+        photoIndex: i + 1,
       })),
       {
         kind: "caption",
         label: "일상",
         title: "일상 속 연결고리",
         body: thing.everydayLink,
+        photoIndex: 4,
       },
-      { kind: "figure" },
-      { kind: "quiz" },
+      { kind: "figure", photoIndex: 5 },
+      { kind: "quiz", photoIndex: 6 },
     ];
-    if (related.length > 0) list.push({ kind: "related" });
+    if (related.length > 0) list.push({ kind: "related", photoIndex: 7 });
     return list;
   }, [thing, related.length]);
 
   const [index, setIndex] = useState(0);
   const total = slides.length;
   const slide = slides[index];
+  const cover = gallery?.cover;
+  const photo = pickPhoto(gallery, cover, slide.photoIndex);
 
   const go = useCallback(
     (next: number) => {
@@ -106,7 +128,6 @@ export default function ThingSlideshow({
   }, [go, index, total]);
 
   const [touchX, setTouchX] = useState<number | null>(null);
-  const photo = image;
   const isSvg = photo?.src.toLowerCase().endsWith(".svg") ?? false;
   const isContentHeavy =
     slide.kind === "figure" || slide.kind === "quiz" || slide.kind === "related";
@@ -122,6 +143,9 @@ export default function ThingSlideshow({
         </Link>
         <p className="text-sm text-slate-500 dark:text-slate-400">
           슬라이드 {index + 1} / {total}
+          {gallery?.slides && gallery.slides.length > 1
+            ? ` · 사진 ${gallery.slides.length}장`
+            : ""}
         </p>
       </div>
 
@@ -135,16 +159,16 @@ export default function ThingSlideshow({
           setTouchX(null);
         }}
       >
-        {/* Photo stage */}
         <div
           className={`relative w-full ${isContentHeavy ? "min-h-[70vh]" : "aspect-[4/5] sm:aspect-[16/10] sm:min-h-[420px]"}`}
         >
           {photo ? (
             <Image
+              key={photo.src}
               src={photo.src}
               alt={photo.alt}
               fill
-              priority
+              priority={index === 0}
               unoptimized={isSvg}
               className={`object-cover transition duration-500 ${isContentHeavy ? "opacity-35 blur-[1px]" : "opacity-100"}`}
               sizes="(max-width: 768px) 100vw, 960px"
@@ -154,7 +178,6 @@ export default function ThingSlideshow({
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/20" />
 
-          {/* Top chip */}
           <div className="absolute left-4 right-4 top-4 z-10 flex items-start justify-between gap-3">
             <span className="rounded-full bg-black/45 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
               {slide.kind === "caption"
@@ -172,7 +195,6 @@ export default function ThingSlideshow({
             )}
           </div>
 
-          {/* Caption / content */}
           {slide.kind === "caption" && (
             <div className="absolute inset-x-0 bottom-0 z-10 p-4 sm:p-6">
               <div className="rounded-2xl bg-black/55 p-4 text-white shadow-xl backdrop-blur-md sm:p-5">
@@ -264,7 +286,6 @@ export default function ThingSlideshow({
           )}
         </div>
 
-        {/* Controls */}
         <div className="flex items-center justify-between gap-3 border-t border-white/10 bg-slate-950/95 px-3 py-3 sm:px-4">
           <button
             type="button"
@@ -303,7 +324,8 @@ export default function ThingSlideshow({
       </div>
 
       <p className="text-center text-xs text-slate-500 dark:text-slate-400">
-        좌우 화살표 키 · 스와이프로도 넘길 수 있어요
+        좌우 화살표 키 · 스와이프로도 넘길 수 있어요. 슬라이드마다 다른 사진을
+        보여 줍니다.
       </p>
     </div>
   );

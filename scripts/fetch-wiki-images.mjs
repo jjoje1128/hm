@@ -42,7 +42,7 @@ const WIKI_TITLES = {
   drone: "Unmanned aerial vehicle",
   gps: "Global Positioning System",
   parachute: "Parachute",
-  firearm: "Firearm",
+  gunpowder: "Gunpowder",
   "car-engine": "Internal combustion engine",
   "disc-brake": "Disc brake",
   "bicycle-gear": "Bicycle gearing",
