@@ -6789,18 +6789,13 @@ export const thingGalleries: Record<string, ThingGallery> = {
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg/1280px-Anthonie_van_Leeuwenhoek_%281632-1723%29._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bufo_boreas.jpg",
         "alt": "심화 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bufo_boreas.jpg",
-        "alt": "생명과학와 이어지는 일상",
-        "credit": "Wikipedia / Wikimedia Commons"
-      },
-      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Aegopodium_podagraria1_ies.jpg",
-        "alt": "생명과학 이해 확인 장면",
+        "alt": "생명과학와 이어지는 일상",
         "credit": "Wikipedia / Wikimedia Commons"
       }
     ]
@@ -6885,18 +6880,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "mathematics": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Giant_Pufferfish_skin_pattern_detail.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Woman_teaching_geometry.jpg",
       "alt": "수학 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Giant_Pufferfish_skin_pattern_detail.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Woman_teaching_geometry.jpg",
         "alt": "수학 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Woman_teaching_geometry.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Giant_Pufferfish_skin_pattern_detail.jpg",
         "alt": "쉬운 설명·개념 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
@@ -7159,43 +7154,43 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "chemical-engineering": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Continental_Carbon_Company_%2810429000336%29.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/George_E_Davis_2.jpg",
       "alt": "화학공학 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Continental_Carbon_Company_%2810429000336%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/George_E_Davis_2.jpg",
         "alt": "화학공학 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Colonne_distillazione.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Continental_Carbon_Company_%2810429000336%29.jpg",
         "alt": "쉬운 설명·개념 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Chemengg.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Colonne_distillazione.jpg",
         "alt": "원리 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colonne_distillazione.jpg/1280px-Colonne_distillazione.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Chemengg.jpg",
         "alt": "심화 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Computational_engineering_icon_2.png/1280px-Computational_engineering_icon_2.png",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colonne_distillazione.jpg/1280px-Colonne_distillazione.jpg",
         "alt": "화학공학와 이어지는 일상",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fuel_cell_NASA_p48600ac.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Computational_engineering_icon_2.png/1280px-Computational_engineering_icon_2.png",
         "alt": "화학공학 이해 확인 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/George_E_Davis_2.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fuel_cell_NASA_p48600ac.jpg",
         "alt": "화학공학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }
@@ -7296,28 +7291,28 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "computer-science": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/1u04-argonaute.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ada_lovelace.jpg",
       "alt": "컴퓨터공학 소개 장면",
       "credit": "Wikipedia / Wikimedia Commons"
     },
     "slides": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/1u04-argonaute.png",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ada_lovelace.jpg",
         "alt": "컴퓨터공학 소개 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/5-cell.gif",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/1u04-argonaute.png",
         "alt": "쉬운 설명·개념 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ackley.gif",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/5-cell.gif",
         "alt": "원리 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ada_lovelace.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ackley.gif",
         "alt": "심화 장면",
         "credit": "Wikipedia / Wikimedia Commons"
       },
@@ -7592,11 +7587,6 @@ export const thingGalleries: Record<string, ThingGallery> = {
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bucky1.gif",
-        "alt": "원자력공학 관련 추천 탐험",
-        "credit": "Wikipedia / Wikimedia Commons"
-      },
-      {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Hahn_and_Meitner_in_1912.jpg/1280px-Hahn_and_Meitner_in_1912.jpg",
         "alt": "원자력공학 관련 추천 탐험",
         "credit": "Wikipedia / Wikimedia Commons"
       }

@@ -10,14 +10,20 @@ const imagesPath = join(__dirname, "../src/data/thing-images.ts");
 const thingsPath = join(__dirname, "../src/data/things.ts");
 
 const PERSON_RE =
-  /(portrait|bust|statue|self[-_]?portrait|astronaut|eva_|einstein|newton|maxwell|galileo|darwin|mendel|faraday|amp[eè]re|coulomb|planck|bohr|schrodinger|schrödinger|heisenberg|feynman|hawking|tesla|edison|aristotle|archimedes|kepler|copernicus|galilei|curie|pasteur|watson|crick|mccandless|by_[a-z]|_by_|altemps|oil_on_canvas|painting_of|photograph_of)/i;
+  /(portrait|bust|statue|self[-_]?portrait|astronaut|leeuwenhoek|lovelace|meitner|einstein|newton|maxwell|galileo|darwin|mendel|faraday|amp[eè]re|coulomb|planck|bohr|schrodinger|schrödinger|heisenberg|feynman|hawking|tesla|edison|aristotle|archimedes|kepler|copernicus|galilei|curie|pasteur|watson|crick|mccandless|hahn_and|george_e_davis|woman_teaching|by_[a-z]|_by_|altemps|oil_on_canvas|painting_of_a_man|painting_of_a_woman|photograph_of)/i;
 
 function looksLikePerson(src = "", alt = "") {
   const s = `${src} ${alt}`;
   if (PERSON_RE.test(s)) return true;
-  // File names like First_Last… often people
-  if (/\/[A-Z][a-z]+_[A-Z][A-Za-z]+/.test(src)) return true;
   if (/\/Portrait_of_/i.test(src)) return true;
+  // "Firstname_Lastname" with optional middle, but not product codes like Burnt_popcorn
+  if (
+    /\/[A-Z][a-z]{2,}_(?:van_)?[A-Z][a-z]{2,}(?:_[A-Z][a-z]+)?(?:_\d+)?\.(jpe?g|png)/.test(
+      src,
+    )
+  ) {
+    return true;
+  }
   return false;
 }
 
