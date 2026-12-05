@@ -3,6 +3,9 @@ import ThingSlideshow from "@/components/ThingSlideshow";
 import { getThingGallery } from "@/data/thing-images";
 import { getAllSlugs, getThingBySlug } from "@/data/things";
 
+// 266개 주제는 빌드 때 모두 미리 만들어 두므로, 주제별로 막히는(blocking) 라우트여도 충분히 빠릅니다.
+export const instant = false;
+
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }

@@ -31,3 +31,7 @@ create policy "own views update" on public.topic_views for update to authenticat
 create policy "own questions select" on public.ai_questions for select to authenticated using ((select auth.uid()) = user_id);
 create policy "own questions insert" on public.ai_questions for insert to authenticated with check ((select auth.uid()) = user_id);
 create policy "own questions delete" on public.ai_questions for delete to authenticated using ((select auth.uid()) = user_id);
+
+-- 로그인한 사용자 역할에 테이블 권한을 줍니다(어떤 행을 볼지는 위 RLS 정책이 정해요).
+grant select, insert, update on public.topic_views to authenticated;
+grant select, insert, delete on public.ai_questions to authenticated;

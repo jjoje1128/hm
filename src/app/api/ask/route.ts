@@ -26,23 +26,33 @@ export async function POST(request: Request) {
     `주제: ${thing.name} — ${thing.summary}`,
     `참고 설명: ${thing.steps.join(" ")}`,
     `학생 질문: ${q}`,
-    `${level.label} 학생이 이해할 수 있는 말로, 일상 비유 하나를 넣어 3~5문장 한국어로 답해. 모르는 건 지어내지 말고 모른다고 해. 과학과 관계없는 질문이면 주제로 돌아오도록 부드럽게 안내해.`,
+    `${level.label} 학생이 이해할 수 있는 말로, 일상 비유 하나를 넣어 3~5문장 한국어로 답해. 마크다운 기호(**, # 등) 없이 평문으로 써. 모르는 건 지어내지 말고 모른다고 해. 과학과 관계없는 질문이면 주제로 돌아오도록 부드럽게 안내해.`,
   ].join("\n");
 
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
-    {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
-    },
-  );
-  if (!res.ok) {
-    console.error("Gemini error", res.status, await res.text());
+  // 무료 등급은 분당 요청 수 제한이 있어 429·5xx면 잠깐 쉬고 한 번 더 시도합니다.
+  let res: Response | undefined;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`,
+      {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+      },
+    );
+    if (res.ok || (res.status !== 429 && res.status < 500)) break;
+    await new Promise((r) => setTimeout(r, 2000));
+  }
+  if (!res?.ok) {
+    console.error("Gemini error", res?.status, await res?.text());
     return Response.json({ error: "AI 선생님이 잠시 답하기 어려워요. 다시 시도해 주세요." }, { status: 502 });
   }
   const data = await res.json();
+
   const answer: string =
-    data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
-  return Response.json({ answer: answer.trim() || "답을 만들지 못했어요. 질문을 조금 바꿔 볼까요?" });
+    data?.candidates?.[0]?.content?.parts
+      ?.filter((p: { thought?: boolean }) => !p.thought)
+      .map((p: { text?: string }) => p.text ?? "")
+      .join("") ?? "";
+  return Response.json({ answer: answer.replace(/\*\*/g, "").trim() || "답을 만들지 못했어요. 질문을 조금 바꿔 볼까요?" });
 }
