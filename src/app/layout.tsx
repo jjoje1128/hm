@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Fredoka, Noto_Sans_KR } from "next/font/google";
+import BackgroundArt from "@/components/BackgroundArt";
 import Header from "@/components/Header";
+import MobileNav from "@/components/MobileNav";
+import ViewSwitch from "@/components/ViewSwitch";
 import "./globals.css";
 
 const display = Fredoka({
@@ -24,6 +27,10 @@ export const metadata: Metadata = {
     "초·중·고·대학 수준으로 나누어, 사진과 도해로 과학 원리를 탐험하는 손안의 박물관.",
 };
 
+// PC/모바일 버전 선택: 저장한 선택이 있으면 그것, 없으면 화면 폭 768px 미만을 모바일로 봅니다.
+// 좁은 화면에서 PC 버전을 고르면 viewport를 1200px로 넓혀 PC 배치를 그대로 보여줍니다.
+const VIEW_SCRIPT = `(function(){try{var v=localStorage.getItem('wonri-view');if(v!=='mobile'&&v!=='desktop')v=matchMedia('(max-width: 767px)').matches?'mobile':'desktop';document.documentElement.dataset.view=v;if(v==='desktop'&&screen.width<1024){var m=document.querySelector('meta[name=viewport]');if(m)m.content='width=1200'}}catch(e){}})()`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -31,19 +38,24 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${display.variable} ${body.variable} h-full antialiased`}
     >
-      <body className="museum-bg min-h-full flex flex-col">
+      <body className="min-h-full">
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('wonri-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}})()`,
+            __html: `(function(){try{var t=localStorage.getItem('wonri-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}})();${VIEW_SCRIPT}`,
           }}
         />
-        <Header />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
-          {children}
-        </main>
-        <footer className="border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-          손안의 박물관 · 사진으로 배우는 과학 원리
-        </footer>
+        <BackgroundArt />
+        <div className="app-shell flex min-h-screen flex-col">
+          <Header />
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
+            {children}
+          </main>
+          <footer className="space-y-3 border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+            <ViewSwitch />
+            <p>손안의 박물관 · 사진으로 배우는 과학 원리</p>
+          </footer>
+        </div>
+        <MobileNav />
       </body>
     </html>
   );

@@ -2,6 +2,29 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* 화면 폭 변형(sm/lg/xl)은 PC 버전에서만 켭니다. 모바일 버전이면 넓은 화면에서도 모바일 배치를 씁니다. */
+@custom-variant sm {
+  @media (width >= 40rem) {
+    &:where(html:not([data-view="mobile"]) *) {
+      @slot;
+    }
+  }
+}
+@custom-variant lg {
+  @media (width >= 64rem) {
+    &:where(html:not([data-view="mobile"]) *) {
+      @slot;
+    }
+  }
+}
+@custom-variant xl {
+  @media (width >= 80rem) {
+    &:where(html:not([data-view="mobile"]) *) {
+      @slot;
+    }
+  }
+}
+
 :root {
   --background: #f3f8fc;
   --foreground: #0f172a;
@@ -10,6 +33,7 @@
   --accent-soft: #ccfbf1;
   --glow-a: #bae6fd;
   --glow-b: #99f6e4;
+  --art: rgba(13, 148, 136, 0.14);
 }
 
 .dark {
@@ -20,6 +44,7 @@
   --accent-soft: #134e4a;
   --glow-a: #0c4a6e;
   --glow-b: #115e59;
+  --art: rgba(45, 212, 191, 0.12);
 }
 
 @theme inline {
@@ -39,12 +64,30 @@ body {
   font-family: var(--font-display), var(--font-body), sans-serif;
 }
 
-.museum-bg {
+/* 고정 배경 일러스트 (BackgroundArt) */
+.bg-art {
+  color: var(--art);
   background:
     radial-gradient(ellipse 80% 50% at 10% -10%, var(--glow-a), transparent 55%),
     radial-gradient(ellipse 70% 45% at 90% 0%, var(--glow-b), transparent 50%),
     radial-gradient(ellipse 60% 40% at 50% 100%, color-mix(in oklab, var(--glow-a) 40%, transparent), transparent 55%),
     var(--background);
+}
+
+/* 모바일 버전: PC 화면에서도 휴대폰 폭으로 보여줍니다. */
+html[data-view="mobile"] .app-shell {
+  max-width: 480px;
+  margin-inline: auto;
+  width: 100%;
+  background: color-mix(in oklab, var(--background) 55%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--foreground) 8%, transparent);
+  padding-bottom: 4rem; /* 하단 탭 바 높이 */
+}
+.mobile-only {
+  display: none;
+}
+html[data-view="mobile"] .mobile-only {
+  display: flex;
 }
 
 @keyframes mw-shake {
