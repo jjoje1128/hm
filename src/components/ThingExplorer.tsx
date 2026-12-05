@@ -4,19 +4,21 @@ import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import MuseumDirectory from "@/components/MuseumDirectory";
+import TechTree from "@/components/TechTree";
 import { LEVELS, type Level } from "@/data/levels";
 import { museums } from "@/data/museums";
+import { TECH_TREES } from "@/data/tech-trees";
 import { getThingImage } from "@/data/thing-images";
 import { CATEGORIES, type Thing } from "@/data/things";
 
-type SidebarTab = Level | "museums";
+type SidebarTab = Level | "museums" | "tree";
 
 export default function ThingExplorer({ things }: { things: Thing[] }) {
   const [tab, setTab] = useState<SidebarTab>("elementary");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("전체");
 
-  const level = tab === "museums" ? null : tab;
+  const level = tab === "museums" || tab === "tree" ? null : tab;
 
   const categoryOptions = useMemo(() => {
     if (!level) return [] as string[];
@@ -101,6 +103,32 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
           <button
             type="button"
             onClick={() => {
+              setTab("tree");
+              setQuery("");
+            }}
+            className={`min-w-[7.5rem] rounded-2xl border px-3 py-3 text-left transition lg:min-w-0 m:min-w-0 m:px-1 m:py-2.5 m:text-center ${
+              tab === "tree"
+                ? "border-violet-500 bg-violet-50 shadow-sm dark:border-violet-400 dark:bg-violet-950/40"
+                : "border-slate-200 bg-white/80 hover:border-violet-300 dark:border-slate-700 dark:bg-slate-900/70"
+            }`}
+          >
+            <span
+              className={`block font-display text-base font-bold m:text-xs ${
+                tab === "tree"
+                  ? "text-violet-900 dark:text-violet-200"
+                  : "text-slate-800 dark:text-slate-100"
+              }`}
+            >
+              <span className="m:hidden">테크트리</span>
+              <span className="hidden m:inline">트리</span>
+            </span>
+            <span className="mt-1 block text-xs text-slate-500 m:hidden dark:text-slate-400">
+              학습 경로 {TECH_TREES.length}개
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
               setTab("museums");
               setQuery("");
             }}
@@ -130,6 +158,8 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
       <div className="min-w-0 flex-1 space-y-5">
         {tab === "museums" ? (
           <MuseumDirectory />
+        ) : tab === "tree" ? (
+          <TechTree things={things} />
         ) : (
           <>
             <div className="rounded-2xl border border-slate-200/80 bg-white/70 p-4 dark:border-slate-700 dark:bg-slate-900/50">

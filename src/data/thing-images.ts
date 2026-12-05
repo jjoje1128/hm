@@ -3882,18 +3882,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "electrolysis": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/VFPt_Solenoid_correct2.svg/960px-VFPt_Solenoid_correct2.svg.png",
-      "alt": "전기분해 관련 사진 1",
-      "credit": "Geek3 · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Electrolysis_of_Water.png",
+      "alt": "전기분해 관련 사진 5",
+      "credit": "JSquish · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Electrolysis_of_Water.png"
     },
     "slides": [
-      {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/VFPt_Solenoid_correct2.svg/960px-VFPt_Solenoid_correct2.svg.png",
-        "alt": "전기분해 관련 사진 1",
-        "credit": "Geek3 · CC BY-SA 3.0 · Wikimedia Commons",
-        "page": "https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg"
-      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Chloralkali_membrane.svg/960px-Chloralkali_membrane.svg.png",
         "alt": "전기분해 관련 사진 2",
@@ -4794,18 +4788,12 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "pressure": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Carnot_heat_engine_2.svg/960px-Carnot_heat_engine_2.svg.png",
-      "alt": "압력 관련 사진 1",
-      "credit": "Eric Gaba (Sting - fr:Sting) · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Barometer_mercury_column_hg.jpg/960px-Barometer_mercury_column_hg.jpg",
+      "alt": "압력 관련 사진 3",
+      "credit": "Hannes Grobe 19:02, 3 September 2006 (UTC) · CC BY-SA 2.5 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Barometer_mercury_column_hg.jpg"
     },
     "slides": [
-      {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Carnot_heat_engine_2.svg/960px-Carnot_heat_engine_2.svg.png",
-        "alt": "압력 관련 사진 1",
-        "credit": "Eric Gaba (Sting - fr:Sting) · Public domain · Wikimedia Commons",
-        "page": "https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg"
-      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pressure_force_area.svg/960px-Pressure_force_area.svg.png",
         "alt": "압력 관련 사진 2",
@@ -6076,10 +6064,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "electric-circuit": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/VFPt_Solenoid_correct2.svg/960px-VFPt_Solenoid_correct2.svg.png",
-      "alt": "전기 회로 관련 사진 1",
-      "credit": "Geek3 · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Batteries.jpg",
+      "alt": "전기 회로 관련 사진 3",
+      "credit": "en:User:Brianiac · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Batteries.jpg"
     },
     "slides": [
       {
@@ -8996,10 +8984,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "atmospheric-science": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
-      "alt": "대기과학 관련 사진 1",
-      "credit": "CharlesC · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Earth_cutaway.png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ISS-48_Towering_cumulonimbus_and_other_clouds_over_the_Earth_%282%29.jpg/960px-ISS-48_Towering_cumulonimbus_and_other_clouds_over_the_Earth_%282%29.jpg",
+      "alt": "대기과학 관련 사진 2",
+      "credit": "NASA · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS-48_Towering_cumulonimbus_and_other_clouds_over_the_Earth_(2).jpg"
     },
     "slides": [
       {
@@ -9048,10 +9036,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "geophysics": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Earth_cutaway.png",
-      "alt": "지구물리학 관련 사진 1",
-      "credit": "CharlesC · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Earth_cutaway.png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Overview_Seismic_Waves.jpg/960px-Overview_Seismic_Waves.jpg",
+      "alt": "지구물리학 관련 사진 3",
+      "credit": "LukeTriton, Steven Earle, Mario Bačić, Lovorka Librić, Danij · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Overview_Seismic_Waves.jpg"
     },
     "slides": [
       {
@@ -9256,10 +9244,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "cosmology": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/CMB_Timeline300_no_WMAP.jpg/960px-CMB_Timeline300_no_WMAP.jpg",
-      "alt": "우주론 관련 사진 1",
-      "credit": "NASA/WMAP Science Team · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/History_of_the_Universe.svg/960px-History_of_the_Universe.svg.png",
+      "alt": "우주론 관련 사진 3",
+      "credit": "Original: Drbogdan Vector: Yinweichen · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:History_of_the_Universe.svg"
     },
     "slides": [
       {
@@ -9672,10 +9660,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "engineering-thermodynamics": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Carnot_heat_engine_2.svg/960px-Carnot_heat_engine_2.svg.png",
-      "alt": "공업열역학 관련 사진 1",
-      "credit": "Eric Gaba (Sting - fr:Sting) · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Heat_engine.png",
+      "alt": "공업열역학 관련 사진 6",
+      "credit": "Gonfer · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Heat_engine.png"
     },
     "slides": [
       {
@@ -9932,10 +9920,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "ee-electromagnetics": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/VFPt_Solenoid_correct2.svg/960px-VFPt_Solenoid_correct2.svg.png",
-      "alt": "전자기학 관련 사진 1",
-      "credit": "Geek3 · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lorentz_force_particle.svg/960px-Lorentz_force_particle.svg.png",
+      "alt": "전자기학 관련 사진 4",
+      "credit": "Maschen · CC0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Lorentz_force_particle.svg"
     },
     "slides": [
       {
@@ -9984,10 +9972,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "circuit-theory": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/VFPt_Solenoid_correct2.svg/960px-VFPt_Solenoid_correct2.svg.png",
-      "alt": "회로이론 관련 사진 1",
-      "credit": "Geek3 · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:VFPt_Solenoid_correct2.svg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ohm%27s_Law_with_Voltage_source_TeX.svg/960px-Ohm%27s_Law_with_Voltage_source_TeX.svg.png",
+      "alt": "회로이론 관련 사진 2",
+      "credit": "GorillaWarfare · CC0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Ohm%27s_Law_with_Voltage_source_TeX.svg"
     },
     "slides": [
       {
@@ -10348,10 +10336,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "transport-phenomena": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Convection-snapshot.png",
-      "alt": "전달현상 관련 사진 1",
-      "credit": "The original uploader was Harroschmeling at German Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Convection-snapshot.png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hot_metalwork.jpg/960px-Hot_metalwork.jpg",
+      "alt": "전달현상 관련 사진 3",
+      "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Tamron 28-7 · GFDL 1.2 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Hot_metalwork.jpg"
     },
     "slides": [
       {
@@ -10920,10 +10908,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "polymer-materials": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Polyacetylene-3D-balls.png/960px-Polyacetylene-3D-balls.png",
-      "alt": "고분자재료 관련 사진 1",
-      "credit": "Ben Mills and Jynto · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Polyacetylene-3D-balls.png"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Single_Polymer_Chains_AFM.jpg",
+      "alt": "고분자재료 관련 사진 2",
+      "credit": "Yurko · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Single_Polymer_Chains_AFM.jpg"
     },
     "slides": [
       {
@@ -12554,10 +12542,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "reactor-theory": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Shippingport_Reactor.jpg",
-      "alt": "원자로이론 관련 사진 1",
-      "credit": "Unknown · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Shippingport_Reactor.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nuclear_fission.svg/960px-Nuclear_fission.svg.png",
+      "alt": "원자로이론 관련 사진 6",
+      "credit": "Created by Fastfission in Illustrator. The SVG code is valid · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Nuclear_fission.svg"
     },
     "slides": [
       {
@@ -13126,10 +13114,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "semiconductor-engineering": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/4-fach-NAND-C10.JPG/960px-4-fach-NAND-C10.JPG",
-      "alt": "반도체공학 관련 사진 1",
-      "credit": "Dgarte · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:4-fach-NAND-C10.JPG"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Intel_Fab_12%2C_Fab_22%2C_Fab_32.jpg/960px-Intel_Fab_12%2C_Fab_22%2C_Fab_32.jpg",
+      "alt": "반도체공학 관련 사진 3",
+      "credit": "neepster · CC BY-SA 2.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Intel_Fab_12,_Fab_22,_Fab_32.jpg"
     },
     "slides": [
       {
@@ -13230,10 +13218,10 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "semiconductor-process": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/4-fach-NAND-C10.JPG/960px-4-fach-NAND-C10.JPG",
-      "alt": "반도체공정 관련 사진 1",
-      "credit": "Dgarte · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:4-fach-NAND-C10.JPG"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Photolithography_etching_process.svg/960px-Photolithography_etching_process.svg.png",
+      "alt": "반도체공정 관련 사진 4",
+      "credit": "Cmglee · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Photolithography_etching_process.svg"
     },
     "slides": [
       {
