@@ -59,12 +59,12 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
   const active = level ? LEVELS.find((l) => l.id === level)! : null;
 
   return (
-    <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
-      <aside className="lg:sticky lg:top-20 lg:w-52 lg:shrink-0">
-        <p className="mb-2 text-xs font-semibold tracking-wide text-slate-500 dark:text-slate-400">
+    <div className="flex flex-col gap-6 lg:flex-row lg:items-start m:flex-row-reverse m:items-start m:gap-2">
+      <aside className="lg:sticky lg:top-20 lg:w-52 lg:shrink-0 m:sticky m:top-16 m:z-10 m:w-14 m:shrink-0">
+        <p className="mb-2 text-xs font-semibold tracking-wide text-slate-500 m:hidden dark:text-slate-400">
           탐험 메뉴
         </p>
-        <div className="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0">
+        <div className="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0 m:flex-col m:gap-1.5 m:overflow-visible m:pb-0">
           {LEVELS.map((l) => {
             const selected = tab === l.id;
             return (
@@ -76,22 +76,23 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                   setCategory("전체");
                   setQuery("");
                 }}
-                className={`min-w-[7.5rem] rounded-2xl border px-3 py-3 text-left transition lg:min-w-0 ${
+                className={`min-w-[7.5rem] rounded-2xl border px-3 py-3 text-left transition lg:min-w-0 m:min-w-0 m:px-1 m:py-2.5 m:text-center ${
                   selected
                     ? "border-teal-500 bg-teal-50 shadow-sm dark:border-teal-400 dark:bg-teal-950/50"
                     : "border-slate-200 bg-white/80 hover:border-teal-300 dark:border-slate-700 dark:bg-slate-900/70"
                 }`}
               >
                 <span
-                  className={`block font-display text-base font-bold ${
+                  className={`block font-display text-base font-bold m:text-xs ${
                     selected
                       ? "text-teal-800 dark:text-teal-200"
                       : "text-slate-800 dark:text-slate-100"
                   }`}
                 >
-                  {l.label}
+                  <span className="m:hidden">{l.label}</span>
+                  <span className="hidden m:inline">{l.short}</span>
                 </span>
-                <span className="mt-1 block text-xs text-slate-500 dark:text-slate-400">
+                <span className="mt-1 block text-xs m:hidden text-slate-500 dark:text-slate-400">
                   {counts[l.id]}개 주제
                 </span>
               </button>
@@ -103,22 +104,23 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
               setTab("museums");
               setQuery("");
             }}
-            className={`min-w-[7.5rem] rounded-2xl border px-3 py-3 text-left transition lg:min-w-0 ${
+            className={`min-w-[7.5rem] rounded-2xl border px-3 py-3 text-left transition lg:min-w-0 m:min-w-0 m:px-1 m:py-2.5 m:text-center ${
               tab === "museums"
                 ? "border-amber-500 bg-amber-50 shadow-sm dark:border-amber-400 dark:bg-amber-950/40"
                 : "border-slate-200 bg-white/80 hover:border-amber-300 dark:border-slate-700 dark:bg-slate-900/70"
             }`}
           >
             <span
-              className={`block font-display text-base font-bold ${
+              className={`block font-display text-base font-bold m:text-xs ${
                 tab === "museums"
                   ? "text-amber-900 dark:text-amber-200"
                   : "text-slate-800 dark:text-slate-100"
               }`}
             >
-              전국 박물관
+              <span className="m:hidden">전국 박물관</span>
+              <span className="hidden m:inline">박물관</span>
             </span>
-            <span className="mt-1 block text-xs text-slate-500 dark:text-slate-400">
+            <span className="mt-1 block text-xs m:hidden text-slate-500 dark:text-slate-400">
               {museums.length}곳 위치
             </span>
           </button>
@@ -134,7 +136,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
               <h2 className="font-display text-lg font-bold text-slate-900 dark:text-white">
                 {active!.label}
               </h2>
-              <p className="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+              <p className="mt-1 text-sm leading-relaxed text-slate-600 m:text-xs dark:text-slate-300">
                 {active!.description}
               </p>
             </div>
@@ -160,11 +162,11 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
               />
             </div>
 
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-2 m:gap-1.5">
               <button
                 type="button"
                 onClick={() => setCategory("전체")}
-                className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${
+                className={`rounded-full px-3 py-1.5 text-sm font-medium transition m:px-2.5 m:py-1 m:text-xs ${
                   category === "전체"
                     ? "bg-slate-800 text-white dark:bg-white dark:text-slate-900"
                     : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
@@ -177,7 +179,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                   key={c}
                   type="button"
                   onClick={() => setCategory(c)}
-                  className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${
+                  className={`rounded-full px-3 py-1.5 text-sm font-medium transition m:px-2.5 m:py-1 m:text-xs ${
                     category === c
                       ? "bg-teal-600 text-white"
                       : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
@@ -193,7 +195,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                 검색 결과가 없어요. 다른 난이도·이름·학과를 시도해 보세요.
               </p>
             ) : (
-              <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3 m:grid-cols-3 m:gap-2">
                 {filtered.map((t) => {
                   const image = getThingImage(t.slug);
                   const isSvg = image?.src.toLowerCase().endsWith(".svg");
@@ -201,9 +203,9 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                     <li key={t.slug}>
                       <Link
                         href={`/things/${t.slug}`}
-                        className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-900/70 dark:hover:border-teal-600"
+                        className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 shadow-sm transition m:rounded-xl hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-900/70 dark:hover:border-teal-600"
                       >
-                        <div className="relative aspect-[16/10] w-full bg-slate-100 dark:bg-slate-800">
+                        <div className="relative aspect-[16/10] w-full m:aspect-square bg-slate-100 dark:bg-slate-800">
                           {image ? (
                             <Image
                               src={image.src}
@@ -211,7 +213,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                               fill
                               unoptimized={isSvg}
                               className="object-cover transition duration-300 group-hover:scale-[1.02]"
-                              sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                              sizes="(max-width: 640px) 50vw, (max-width: 1280px) 50vw, 33vw"
                             />
                           ) : (
                             <div className="flex h-full items-center justify-center text-sm text-slate-400">
@@ -219,8 +221,8 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                             </div>
                           )}
                         </div>
-                        <div className="flex flex-1 flex-col p-5">
-                          <div className="mb-2 flex flex-wrap gap-1.5">
+                        <div className="flex flex-1 flex-col p-5 m:p-1.5">
+                          <div className="mb-2 flex flex-wrap gap-1.5 m:hidden">
                             <span className="rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-medium text-sky-800 dark:bg-sky-950 dark:text-sky-200">
                               {t.category}
                             </span>
@@ -228,13 +230,13 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                               {LEVELS.find((l) => l.id === t.level)?.short}
                             </span>
                           </div>
-                          <h3 className="font-display text-lg font-bold text-slate-900 group-hover:text-teal-700 dark:text-white dark:group-hover:text-teal-300">
+                          <h3 className="font-display text-lg font-bold m:text-center m:text-[11px] m:leading-tight text-slate-900 group-hover:text-teal-700 dark:text-white dark:group-hover:text-teal-300">
                             {t.name}
                           </h3>
-                          <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                          <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600 m:hidden dark:text-slate-300">
                             {t.summary}
                           </p>
-                          <span className="mt-4 text-sm font-semibold text-teal-600 dark:text-teal-400">
+                          <span className="mt-4 text-sm font-semibold text-teal-600 m:hidden dark:text-teal-400">
                             원리 살펴보기 →
                           </span>
                         </div>

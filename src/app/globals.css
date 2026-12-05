@@ -2,6 +2,9 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* m: 모바일 버전에서만 적용 */
+@custom-variant m (&:where(html[data-view="mobile"] *));
+
 /* 화면 폭 변형(sm/lg/xl)은 PC 버전에서만 켭니다. 모바일 버전이면 넓은 화면에서도 모바일 배치를 씁니다. */
 @custom-variant sm {
   @media (width >= 40rem) {
