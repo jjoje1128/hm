@@ -214,9 +214,15 @@ export default function ThingSlideshow({
               </span>
             )}
             {photo && (
-              <span className="ml-auto max-w-full truncate text-[11px] text-slate-400">
-                {photo.credit} · {slide.photoHint}
-              </span>
+              <a
+                href={photo.page}
+                target="_blank"
+                rel="noreferrer"
+                className="ml-auto max-w-full truncate text-[11px] text-slate-400 hover:underline"
+                title="사진 출처와 라이선스 보기"
+              >
+                사진: {photo.credit}
+              </a>
             )}
           </div>
 

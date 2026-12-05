@@ -2,6 +2,8 @@ export type ThingImage = {
   src: string;
   alt: string;
   credit: string;
+  /** Commons 파일 설명 페이지(라이선스 원문) */
+  page?: string;
 };
 
 export type ThingGallery = {

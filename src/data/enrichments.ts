@@ -1,3 +1,8 @@
+import { deviceEnrichments } from "./enrichments-devices";
+import { physicsEnrichments } from "./enrichments-physics";
+import { elementaryEnrichments } from "./enrichments-elementary";
+import { middleEnrichments } from "./enrichments-middle";
+
 type Enrichable = {
   slug: string;
   summary: string;
@@ -6,7 +11,7 @@ type Enrichable = {
   everydayLink: string;
 };
 
-type Enrichment = Partial<
+export type Enrichment = Partial<
   Pick<Enrichable, "summary" | "steps" | "captions" | "everydayLink">
 >;
 
@@ -277,7 +282,11 @@ export const enrichments: Record<string, Enrichment> = {
 };
 
 export function applyEnrichment<T extends Enrichable>(thing: T): T {
-  const patch = enrichments[thing.slug];
+  const patch = enrichments[thing.slug] ??
+    deviceEnrichments[thing.slug] ??
+    physicsEnrichments[thing.slug] ??
+    elementaryEnrichments[thing.slug] ??
+    middleEnrichments[thing.slug];
   if (!patch) return thing;
   return {
     ...thing,
