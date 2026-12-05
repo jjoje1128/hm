@@ -12,7 +12,7 @@ export const LEVELS: LevelMeta[] = [
     id: "elementary",
     label: "초등학교",
     short: "초등",
-    description: "관찰·생활 속 현상 중심으로 원리의 첫 감을 잡아요.",
+    description: "집과 생활에서 매일 쓰는 물건으로 원리의 첫 감을 잡아요.",
   },
   {
     id: "middle",

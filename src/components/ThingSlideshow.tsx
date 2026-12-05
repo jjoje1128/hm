@@ -35,6 +35,8 @@ type Slide =
     };
 
 const STEP_LABELS = ["쉬운 설명", "원리 이해하기", "더 깊이 보기"] as const;
+// 대학 항목은 사물 원리가 아니라 학문 소개라서 다른 제목을 씁니다.
+const FIELD_LABELS = ["무엇을 배우나요", "핵심 개념과 방법", "어디로 이어지나요"] as const;
 
 function pickPhoto(
   gallery: ThingGallery | undefined,
@@ -76,10 +78,11 @@ export default function ThingSlideshow({
   }, [thing.slug]);
 
   const slides: Slide[] = useMemo(() => {
+    const field = thing.level === "university";
     const list: Slide[] = [
       {
         kind: "caption",
-        label: "소개",
+        label: field ? "학문 소개" : "소개",
         title: thing.name,
         body: thing.summary,
         badge: `${thing.category} · ${level.label}`,
@@ -88,8 +91,8 @@ export default function ThingSlideshow({
       },
       ...thing.steps.map((body, i) => ({
         kind: "caption" as const,
-        label: `${i + 1}단계`,
-        title: STEP_LABELS[i],
+        label: field ? `${i + 1}/3` : `${i + 1}단계`,
+        title: (field ? FIELD_LABELS : STEP_LABELS)[i],
         body,
         badge: thing.captions[i],
         photoIndex: i + 1,
@@ -97,8 +100,8 @@ export default function ThingSlideshow({
       })),
       {
         kind: "caption",
-        label: "일상",
-        title: "일상 속 연결고리",
+        label: field ? "현장" : "일상",
+        title: field ? "실생활·산업 속 모습" : "일상 속 연결고리",
         body: thing.everydayLink,
         photoIndex: 4,
         photoHint: "일상에서 만나는 장면",

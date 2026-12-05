@@ -1,4 +1,5 @@
 import { deviceEnrichments } from "./enrichments-devices";
+import { homeEnrichments } from "./enrichments-home";
 import { physicsEnrichments } from "./enrichments-physics";
 import { elementaryEnrichments } from "./enrichments-elementary";
 import { middleEnrichments } from "./enrichments-middle";
@@ -282,7 +283,8 @@ export const enrichments: Record<string, Enrichment> = {
 };
 
 export function applyEnrichment<T extends Enrichable>(thing: T): T {
-  const patch = enrichments[thing.slug] ??
+  const patch = homeEnrichments[thing.slug] ??
+    enrichments[thing.slug] ??
     deviceEnrichments[thing.slug] ??
     physicsEnrichments[thing.slug] ??
     elementaryEnrichments[thing.slug] ??
