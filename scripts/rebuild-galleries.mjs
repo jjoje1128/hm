@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const UA = "WonriTamheom/1.0 (education slideshow; contest project)";
+const UA = "WonriTamheomBot/1.0 (https://github.com/jjoje1128/hm; education project)";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const titlesSrc = readFileSync(join(root, "scripts/fetch-galleries.mjs"), "utf8");

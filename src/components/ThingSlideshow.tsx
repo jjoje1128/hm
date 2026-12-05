@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import AskTeacher from "@/components/AskTeacher";
 import Quiz from "@/components/Quiz";
+import { supabase } from "@/lib/supabase";
 import type { ThingGallery, ThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
 import { getLevelMeta } from "@/data/levels";
@@ -120,6 +121,18 @@ export default function ThingSlideshow({
     }
     return list;
   }, [thing, related.length, level.label]);
+
+  // 로그인했으면 읽은 주제로 기록 (RLS로 본인 것만 저장)
+  useEffect(() => {
+    if (!supabase) return;
+    supabase.auth.getUser().then(({ data }) => {
+      if (!data.user) return;
+      supabase
+        ?.from("topic_views")
+        .upsert({ slug: thing.slug, level: thing.level, viewed_at: new Date().toISOString() })
+        .then(({ error }) => error && console.warn("topic_views", error.message));
+    });
+  }, [thing.slug, thing.level]);
 
   const [index, setIndex] = useState(0);
   const total = slides.length;

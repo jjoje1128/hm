@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { supabase } from "@/lib/supabase";
 
 export default function AskTeacher({ slug, name }: { slug: string; name: string }) {
   const [question, setQuestion] = useState("");
@@ -20,6 +21,12 @@ export default function AskTeacher({ slug, name }: { slug: string; name: string 
       });
       const data = await res.json();
       setAnswer(data.answer ?? data.error ?? "알 수 없는 오류가 났어요.");
+      if (data.answer && supabase) {
+        const { data: u } = await supabase.auth.getUser();
+        if (u.user) {
+          await supabase.from("ai_questions").insert({ slug, question: question.trim(), answer: data.answer });
+        }
+      }
     } catch {
       setAnswer("네트워크 오류가 났어요. 다시 시도해 주세요.");
     } finally {

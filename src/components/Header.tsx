@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AuthButton from "./AuthButton";
 import ThemeToggle from "./ThemeToggle";
 
 export default function Header() {
@@ -14,7 +15,8 @@ export default function Header() {
           </span>
           손안의 박물관
         </Link>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1 sm:gap-2">
+          <AuthButton />
           <ThemeToggle />
         </div>
       </div>
