@@ -19,7 +19,7 @@ export const TECH_TREES: TechTree[] = [
       [["electromagnetic-induction", "electromagnet"], ["semiconductor-physics", "atom-structure"]],
       [["generator", "electromagnetic-induction"], ["transistor", "semiconductor-physics"], ["led", "semiconductor-physics"]],
       [["transformer", "generator"], ["semiconductor-process", "transistor"], ["digital-logic", "transistor"]],
-      [["power-engineering", "transformer"], ["vlsi-design", "semiconductor-process", "digital-logic"], ["touchscreen", "semiconductor-process", "led"]],
+      [["power-engineering", "transformer"], ["maglev", "transformer"], ["vlsi-design", "semiconductor-process", "digital-logic"], ["touchscreen", "semiconductor-process", "led"]],
     ],
   },
   {
@@ -44,8 +44,8 @@ export const TECH_TREES: TechTree[] = [
       [["heat-transfer"], ["combustion"]],
       [["state-change", "heat-transfer"], ["work-energy", "combustion"]],
       [["refrigerator", "state-change"], ["car-engine", "combustion", "work-energy"], ["energy-conservation", "work-energy"]],
-      [["thermodynamics", "car-engine", "refrigerator"], ["wind-turbine", "energy-conservation"], ["solar-panel", "energy-conservation"]],
-      [["engineering-thermodynamics", "thermodynamics"], ["renewable-energy-engineering", "wind-turbine", "solar-panel"]],
+      [["thermodynamics", "car-engine", "refrigerator"], ["wind-turbine", "energy-conservation"], ["solar-panel", "energy-conservation"], ["nuclear-power", "energy-conservation"]],
+      [["engineering-thermodynamics", "thermodynamics"], ["renewable-energy-engineering", "wind-turbine", "solar-panel"], ["nuclear-fusion", "nuclear-power"]],
     ],
   },
   {
@@ -56,7 +56,7 @@ export const TECH_TREES: TechTree[] = [
     tiers: [
       [["reflection"], ["light-refraction"], ["sound-wave"]],
       [["lens", "light-refraction"], ["prism", "light-refraction"], ["radio-antenna", "sound-wave"]],
-      [["digital-camera", "lens"], ["laser", "reflection", "prism"], ["wifi-router", "radio-antenna"], ["microwave-tower", "radio-antenna"]],
+      [["digital-camera", "lens"], ["photoelectric-effect", "prism"], ["laser", "reflection", "prism"], ["noise-cancelling", "sound-wave"], ["wifi-router", "radio-antenna"], ["microwave-tower", "radio-antenna"]],
       [["optical-fiber", "laser"], ["communication-engineering", "wifi-router", "microwave-tower"]],
       [["computer-networks", "optical-fiber", "communication-engineering"]],
     ],
@@ -71,7 +71,7 @@ export const TECH_TREES: TechTree[] = [
       [["periodic-table", "atom-structure"], ["chemical-bond", "atom-structure"], ["neutralization", "acid-base"]],
       [["oxidation", "chemical-bond", "periodic-table"], ["catalyst", "chemical-bond"], ["chemical-equilibrium", "neutralization"]],
       [["electrolysis", "oxidation"], ["redox-battery", "oxidation"], ["polymer", "catalyst"]],
-      [["lithium-ion-battery", "redox-battery"], ["polymer-materials", "polymer"], ["chemical-engineering", "catalyst", "chemical-equilibrium"]],
+      [["lithium-ion-battery", "redox-battery"], ["fuel-cell", "redox-battery", "electrolysis"], ["polymer-materials", "polymer"], ["chemical-engineering", "catalyst", "chemical-equilibrium"]],
     ],
   },
   {
@@ -85,7 +85,7 @@ export const TECH_TREES: TechTree[] = [
       [["genetics-mendel", "mitosis"], ["enzyme", "cellular-respiration"]],
       [["dna", "genetics-mendel"], ["biochemistry", "enzyme"]],
       [["dna-replication", "dna"], ["molecular-biology", "dna", "biochemistry"]],
-      [["genetics", "dna-replication"], ["vaccine", "molecular-biology"]],
+      [["genetics", "dna-replication"], ["crispr", "dna-replication", "molecular-biology"], ["vaccine", "molecular-biology"]],
     ],
   },
   {

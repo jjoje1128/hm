@@ -14,7 +14,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const titlesSrc = readFileSync(join(root, "scripts/fetch-galleries.mjs"), "utf8");
 const TITLES = eval("(" + titlesSrc.match(/const TITLES = (\{[\s\S]*?\n\});/)[1] + ")");
-const thingsSrc = readFileSync(join(root, "src/data/things.ts"), "utf8");
+const thingsSrc =
+  readFileSync(join(root, "src/data/things.ts"), "utf8") +
+  readFileSync(join(root, "src/data/things-high-extra.ts"), "utf8");
 const names = Object.fromEntries(
   [...thingsSrc.matchAll(/slug: "([^"]+)",\s*name: "([^"]+)"/g)].map((m) => [m[1], m[2]]),
 );
@@ -75,7 +77,9 @@ async function commonsInfo(files) {
 
 import { existsSync } from "node:fs";
 const cachePath = join(root, ".gallery-cache.json");
-const galleries = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
+// 이미 손본 갤러리(thing-images.ts)는 그대로 두고, 사진이 없는 주제만 새로 찾습니다.
+const { thingGalleries: current } = await import(join(root, "src/data/thing-images.ts"));
+const galleries = { ...current, ...(existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {}), ...current };
 const slugs = Object.keys(names);
 let n = 0;
 for (const slug of slugs) {

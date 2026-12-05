@@ -11,6 +11,14 @@ const namesPath = join(__dirname, "../src/data/things.ts");
 
 /** slug → Wikipedia titles to pull images from */
 const TITLES = {
+  "photoelectric-effect": ["Photoelectric effect", "Image sensor"],
+  mri: ["Magnetic resonance imaging", "MRI scanner"],
+  maglev: ["Maglev", "Shanghai maglev train"],
+  "nuclear-power": ["Nuclear power plant", "Nuclear fission"],
+  "nuclear-fusion": ["Fusion power", "Tokamak", "KSTAR"],
+  "fuel-cell": ["Fuel cell", "Hyundai Nexo"],
+  "noise-cancelling": ["Active noise control", "Headphones"],
+  crispr: ["CRISPR gene editing", "Cas9"],
   microwave: ["Microwave oven", "Magnetron"],
   refrigerator: ["Refrigerator", "Heat pump"],
   "air-conditioner": ["Air conditioning", "Evaporative cooler"],

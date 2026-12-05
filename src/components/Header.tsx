@@ -10,8 +10,8 @@ export default function Header() {
           href="/"
           className="group flex items-center gap-2 font-display text-lg font-bold tracking-tight text-slate-900 dark:text-white"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400 to-sky-500 text-sm font-bold text-white shadow-sm transition group-hover:scale-105">
-            손
+          <span aria-hidden className="text-2xl leading-none transition group-hover:scale-110">
+            🏛️
           </span>
           손안의 박물관
         </Link>

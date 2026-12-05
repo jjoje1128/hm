@@ -13579,6 +13579,404 @@ export const thingGalleries: Record<string, ThingGallery> = {
         "page": "https://commons.wikimedia.org/wiki/File:Trends_in_AI_training_FLOP_over_time_(2010-2025).svg"
       }
     ]
+  },
+  "photoelectric-effect": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Photoelectric_effect_in_a_solid_-_diagram.svg/960px-Photoelectric_effect_in_a_solid_-_diagram.svg.png",
+      "alt": "광전 효과 관련 사진 1",
+      "credit": "Ponor · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Photoelectric_effect_in_a_solid_-_diagram.svg"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Photoelectric_effect_in_a_solid_-_diagram.svg/960px-Photoelectric_effect_in_a_solid_-_diagram.svg.png",
+        "alt": "광전 효과 관련 사진 1",
+        "credit": "Ponor · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Photoelectric_effect_in_a_solid_-_diagram.svg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Photoelectric_effect_-_stopping_voltage_diagram_for_zinc_-_English.svg/960px-Photoelectric_effect_-_stopping_voltage_diagram_for_zinc_-_English.svg.png",
+        "alt": "광전 효과 관련 사진 2",
+        "credit": "Ponor · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Photoelectric_effect_-_stopping_voltage_diagram_for_zinc_-_English.svg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Gold_leaf_electroscope_1869.png",
+        "alt": "광전 효과 관련 사진 3",
+        "credit": "James Edward Henry Gordon · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Gold_leaf_electroscope_1869.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Photomultiplier_schema_en.png/960px-Photomultiplier_schema_en.png",
+        "alt": "광전 효과 관련 사진 4",
+        "credit": "de:Benutzer:Jkrieger, translation by Dietzel65 · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Photomultiplier_schema_en.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/ARPES_setup_-_ultraviolet_source_-_sample_holder_-_electron_analyzer.svg/960px-ARPES_setup_-_ultraviolet_source_-_sample_holder_-_electron_analyzer.svg.png",
+        "alt": "광전 효과 관련 사진 5",
+        "credit": "Ponor · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:ARPES_setup_-_ultraviolet_source_-_sample_holder_-_electron_analyzer.svg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Dominant_Photon-Matter_Interaction.svg/960px-Dominant_Photon-Matter_Interaction.svg.png",
+        "alt": "광전 효과 관련 사진 6",
+        "credit": "Michael Weinold · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Dominant_Photon-Matter_Interaction.svg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/A_micrograph_of_the_corner_of_the_photosensor_array_of_a_%E2%80%98webcam%E2%80%99.jpeg",
+        "alt": "광전 효과 관련 사진 7",
+        "credit": "Natural Philo · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:A_micrograph_of_the_corner_of_the_photosensor_array_of_a_%E2%80%98webcam%E2%80%99.jpeg"
+      }
+    ]
+  },
+  "mri": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Siemens_Magnetom_Aera_MRI_scanner.jpg/960px-Siemens_Magnetom_Aera_MRI_scanner.jpg",
+      "alt": "MRI(자기공명영상) 관련 사진 6",
+      "credit": "Ptrump16 · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Siemens_Magnetom_Aera_MRI_scanner.jpg"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Mri_scanner_schematic_labelled.svg/960px-Mri_scanner_schematic_labelled.svg.png",
+        "alt": "MRI(자기공명영상) 관련 사진 1",
+        "credit": "Unknown · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Mri_scanner_schematic_labelled.svg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Glebefields_Health_Centre_-_2020-03-22_-_Andy_Mabbett_-_03.jpg/960px-Glebefields_Health_Centre_-_2020-03-22_-_Andy_Mabbett_-_03.jpg",
+        "alt": "MRI(자기공명영상) 관련 사진 2",
+        "credit": "Andy Mabbett · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Glebefields_Health_Centre_-_2020-03-22_-_Andy_Mabbett_-_03.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/TR_TE.jpg",
+        "alt": "MRI(자기공명영상) 관련 사진 3",
+        "credit": "Rádiológ · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:TR_TE.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/T1t2PD.jpg",
+        "alt": "MRI(자기공명영상) 관련 사진 4",
+        "credit": "KieranMaher at English Wikibooks · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:T1t2PD.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Spin_Orientations_During_Relaxation.jpg/960px-Spin_Orientations_During_Relaxation.jpg",
+        "alt": "MRI(자기공명영상) 관련 사진 5",
+        "credit": "Sea438 · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Spin_Orientations_During_Relaxation.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Siemens_Magnetom_Aera_MRI_scanner.jpg/960px-Siemens_Magnetom_Aera_MRI_scanner.jpg",
+        "alt": "MRI(자기공명영상) 관련 사진 6",
+        "credit": "Ptrump16 · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Siemens_Magnetom_Aera_MRI_scanner.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/White_Matter_Connections_Obtained_with_MRI_Tractography.png",
+        "alt": "MRI(자기공명영상) 관련 사진 7",
+        "credit": "Xavier Gigandet et. al. · CC BY 2.5 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:White_Matter_Connections_Obtained_with_MRI_Tractography.png"
+      }
+    ]
+  },
+  "maglev": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/L0-950.jpg/960px-L0-950.jpg",
+      "alt": "자기부상열차 관련 사진 1",
+      "credit": "Saruno Hirobano · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:L0-950.jpg"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/L0-950.jpg/960px-L0-950.jpg",
+        "alt": "자기부상열차 관련 사진 1",
+        "credit": "Saruno Hirobano · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:L0-950.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Linimo-2.jpg",
+        "alt": "자기부상열차 관련 사진 2",
+        "credit": "Gnsin · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Linimo-2.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Birmingham_International_Maglev.jpg/960px-Birmingham_International_Maglev.jpg",
+        "alt": "자기부상열차 관련 사진 3",
+        "credit": "MaltaGC · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Birmingham_International_Maglev.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Transrapid_08.jpg",
+        "alt": "자기부상열차 관련 사진 4",
+        "credit": "Stahlkocher · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Transrapid_08.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/HSST-03_in_okazaki_minami_park.jpg/960px-HSST-03_in_okazaki_minami_park.jpg",
+        "alt": "자기부상열차 관련 사진 5",
+        "credit": "LonelyPlanet · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:HSST-03_in_okazaki_minami_park.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/ECOBEE.jpg/960px-ECOBEE.jpg",
+        "alt": "자기부상열차 관련 사진 6",
+        "credit": "Minseong Kim · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:ECOBEE.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Maglev_on_Tongji_Apr._2014.jpg",
+        "alt": "자기부상열차 관련 사진 7",
+        "credit": "Wayne meyer · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Maglev_on_Tongji_Apr._2014.jpg"
+      }
+    ]
+  },
+  "nuclear-power": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg/960px-Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg",
+      "alt": "원자력 발전(핵분열) 관련 사진 1",
+      "credit": "Pilat.Oueb · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg/960px-Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 1",
+        "credit": "Pilat.Oueb · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Obninsk_04710062_%288383320538%29.jpg/960px-Obninsk_04710062_%288383320538%29.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 2",
+        "credit": "IAEA Imagebank · CC BY-SA 2.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Obninsk_04710062_(8383320538).jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Calder_Hall_nuclear_power_station%2C_after_opening.jpg/960px-Calder_Hall_nuclear_power_station%2C_after_opening.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 3",
+        "credit": "UK government agencies · OGL 3 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Calder_Hall_nuclear_power_station,_after_opening.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Shippingport_Reactor.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 4",
+        "credit": "Unknown · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Shippingport_Reactor.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kashiwazaki-Kariwa_Nuclear_Power_Plant_14-Aug-2019_%28cropped%29.jpg/960px-Kashiwazaki-Kariwa_Nuclear_Power_Plant_14-Aug-2019_%28cropped%29.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 5",
+        "credit": "皓月旗 · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Kashiwazaki-Kariwa_Nuclear_Power_Plant_14-Aug-2019_(cropped).jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Taishan_Nuclear_Power_Plant.jpg/960px-Taishan_Nuclear_Power_Plant.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 6",
+        "credit": "EDF Energy · Attribution · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Taishan_Nuclear_Power_Plant.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Vogtle_NPP.jpg/960px-Vogtle_NPP.jpg",
+        "alt": "원자력 발전(핵분열) 관련 사진 7",
+        "credit": "NRC · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Vogtle_NPP.jpg"
+      }
+    ]
+  },
+  "nuclear-fusion": {
+    "cover": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/EAST_Tokamak_plasma_image3.jpg",
+      "alt": "핵융합(태양의 에너지) 관련 사진 1",
+      "credit": "Xiang Gao, Yao Yang, Tao Zhang, Haiqing Liu, Guoqiang Li, Ti · CC BY 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_image3.jpg"
+    },
+    "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/EAST_Tokamak_plasma_image3.jpg",
+        "alt": "핵융합(태양의 에너지) 관련 사진 1",
+        "credit": "Xiang Gao, Yao Yang, Tao Zhang, Haiqing Liu, Guoqiang Li, Ti · CC BY 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_image3.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sun_in_X-Ray.png",
+        "alt": "핵융합(태양의 에너지) 관련 사진 2",
+        "credit": "NASA Goddard Laboratory for Atmospheres and Yohkoh Legacy da · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_in_X-Ray.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Binding_energy_curve_-_common_isotopes.svg/960px-Binding_energy_curve_-_common_isotopes.svg.png",
+        "alt": "핵융합(태양의 에너지) 관련 사진 3",
+        "credit": "Fastfission · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Binding_energy_curve_-_common_isotopes.svg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fusion_rxnrate.svg/960px-Fusion_rxnrate.svg.png",
+        "alt": "핵융합(태양의 에너지) 관련 사진 4",
+        "credit": "Dstrozzi · CC BY 2.5 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fusion_rxnrate.svg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Fusion_Triples_2021.png",
+        "alt": "핵융합(태양의 에너지) 관련 사진 5",
+        "credit": "Wurzel, Samuel E., and Scott C. Hsu. \"Progress toward fusion · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fusion_Triples_2021.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chart_of_Fusion_Approaches.png/960px-Chart_of_Fusion_Approaches.png",
+        "alt": "핵융합(태양의 에너지) 관련 사진 6",
+        "credit": "WikiHelper2221 · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Chart_of_Fusion_Approaches.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/NIF_output_over_11_years_without_legend.png/960px-NIF_output_over_11_years_without_legend.png",
+        "alt": "핵융합(태양의 에너지) 관련 사진 7",
+        "credit": "Created by the Indirect Drive ICF Collaboration, published b · CC BY 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NIF_output_over_11_years_without_legend.png"
+      }
+    ]
+  },
+  "fuel-cell": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fuel_cell_NASA_p48600ac.jpg/960px-Fuel_cell_NASA_p48600ac.jpg",
+      "alt": "수소 연료전지 관련 사진 1",
+      "credit": "Unknown · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Fuel_cell_NASA_p48600ac.jpg"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fuel_cell_NASA_p48600ac.jpg/960px-Fuel_cell_NASA_p48600ac.jpg",
+        "alt": "수소 연료전지 관련 사진 1",
+        "credit": "Unknown · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fuel_cell_NASA_p48600ac.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Solid_oxide_fuel_cell_protonic.svg/960px-Solid_oxide_fuel_cell_protonic.svg.png",
+        "alt": "수소 연료전지 관련 사진 2",
+        "credit": "R.Dervisoglu · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Solid_oxide_fuel_cell_protonic.svg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/1839_William_Grove_Fuel_Cell.jpg",
+        "alt": "수소 연료전지 관련 사진 3",
+        "credit": "EERE · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:1839_William_Grove_Fuel_Cell.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/AllByYear-2023-10-24.png/960px-AllByYear-2023-10-24.png",
+        "alt": "수소 연료전지 관련 사진 4",
+        "credit": "Walter Tau · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:AllByYear-2023-10-24.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/PEM_fuelcell.svg/960px-PEM_fuelcell.svg.png",
+        "alt": "수소 연료전지 관련 사진 5",
+        "credit": "Jafet at English Wikipedia · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:PEM_fuelcell.svg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Condensation.jpg",
+        "alt": "수소 연료전지 관련 사진 6",
+        "credit": "Olt54 · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Condensation.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/SEM_micrograph_of_an_MEA_cross_section.jpg/960px-SEM_micrograph_of_an_MEA_cross_section.jpg",
+        "alt": "수소 연료전지 관련 사진 7",
+        "credit": "Xi Yin · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:SEM_micrograph_of_an_MEA_cross_section.jpg"
+      }
+    ]
+  },
+  "noise-cancelling": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Headphones-Sennheiser-HD555.jpg/960px-Headphones-Sennheiser-HD555.jpg",
+      "alt": "노이즈 캔슬링 이어폰 관련 사진 6",
+      "credit": "Adamantios · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Headphones-Sennheiser-HD555.jpg"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Headphones-Sennheiser-HD555.jpg/960px-Headphones-Sennheiser-HD555.jpg",
+        "alt": "노이즈 캔슬링 이어폰 관련 사진 6",
+        "credit": "Adamantios · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Headphones-Sennheiser-HD555.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Electronen-politie_bestrijdt_lawaai_in_Wenen%2C_Bestanddeelnr_926-2980_%28cropped%29.jpg/960px-Electronen-politie_bestrijdt_lawaai_in_Wenen%2C_Bestanddeelnr_926-2980_%28cropped%29.jpg",
+        "alt": "노이즈 캔슬링 이어폰 관련 사진 1",
+        "credit": "Anefo · CC0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Electronen-politie_bestrijdt_lawaai_in_Wenen,_Bestanddeelnr_926-2980_(cropped).jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg/960px-S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg",
+        "alt": "노이즈 캔슬링 이어폰 관련 사진 2",
+        "credit": "http://muzyczny.pl · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Headset_adaptor.jpg/960px-Headset_adaptor.jpg",
+        "alt": "노이즈 캔슬링 이어폰 관련 사진 7",
+        "credit": "Andrewa · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Headset_adaptor.jpg"
+      }
+    ]
+  },
+  "crispr": {
+    "cover": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png/960px-Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png",
+      "alt": "유전자 가위(크리스퍼) 관련 사진 1",
+      "credit": "Deposition authors: Nishimasu, H., Ishitani, R., Nureki, O.; · CC0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png"
+    },
+    "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png/960px-Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 1",
+        "credit": "Deposition authors: Nishimasu, H., Ishitani, R., Nureki, O.; · CC0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/GRNA-Cas9.svg/960px-GRNA-Cas9.svg.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 2",
+        "credit": "marius walter · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:GRNA-Cas9.svg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/XBio_illustration_%E2%80%93_crRNA.png/960px-XBio_illustration_%E2%80%93_crRNA.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 3",
+        "credit": "explorebiology · CC BY 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_crRNA.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/DNA_Repair.png/960px-DNA_Repair.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 4",
+        "credit": "Mariuswalter · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:DNA_Repair.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/CRISPR_overview_-_en.svg/960px-CRISPR_overview_-_en.svg.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 5",
+        "credit": "Kaidor · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:CRISPR_overview_-_en.svg"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/CRISPR_transfection.png/960px-CRISPR_transfection.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 6",
+        "credit": "Nielsrca · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:CRISPR_transfection.png"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/PAMs_of_different_CRISPR_nucleases.svg/960px-PAMs_of_different_CRISPR_nucleases.svg.png",
+        "alt": "유전자 가위(크리스퍼) 관련 사진 7",
+        "credit": "J.J.Froehlich · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:PAMs_of_different_CRISPR_nucleases.svg"
+      }
+    ]
   }
 };
 

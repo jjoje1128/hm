@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import MuseumDirectory from "@/components/MuseumDirectory";
 import TechTree from "@/components/TechTree";
+import { useReadSlugs } from "@/lib/useReadSlugs";
 import { LEVELS, type Level } from "@/data/levels";
 import { museums } from "@/data/museums";
 import { TECH_TREES } from "@/data/tech-trees";
@@ -17,6 +18,7 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
   const [tab, setTab] = useState<SidebarTab>("elementary");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("전체");
+  const { read } = useReadSlugs();
 
   const level = tab === "museums" || tab === "tree" ? null : tab;
 
@@ -229,11 +231,19 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                 {filtered.map((t) => {
                   const image = getThingImage(t.slug);
                   const isSvg = image?.src.toLowerCase().endsWith(".svg");
+                  const done = read.has(t.slug);
                   return (
-                    <li key={t.slug}>
+                    <li key={t.slug} className="relative">
+                      {done && (
+                        <span className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center">
+                          <span className="rounded-full bg-teal-600 px-3 py-1 text-sm font-bold text-white shadow-md m:px-2 m:text-[10px]">
+                            학습완료
+                          </span>
+                        </span>
+                      )}
                       <Link
                         href={`/things/${t.slug}`}
-                        className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 shadow-sm transition m:rounded-xl hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-900/70 dark:hover:border-teal-600"
+                        className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 shadow-sm transition m:rounded-xl hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-700 dark:bg-slate-900/70 dark:hover:border-teal-600 ${done ? "opacity-40" : ""}`}
                       >
                         <div className="relative aspect-[16/10] w-full m:aspect-square bg-slate-100 dark:bg-slate-800">
                           {image ? (

@@ -1,4 +1,5 @@
 import { applyEnrichment } from "./enrichments";
+import { highExtraThings } from "./things-high-extra";
 import type { Level } from "./levels";
 
 /** 초·중·고 주제 카테고리. 대학은 학과명 문자열을 그대로 씁니다. */
@@ -241,7 +242,7 @@ export const things: Thing[] = [
     slug: "induction-cooktop",
     name: "인덕션",
     category: "생활가전",
-    level: "middle",
+    level: "high",
     summary: "자기장 변화가 냄비 금속에 전류를 일으켜 냄비 자체가 뜨거워집니다.",
     steps: ["인덕션 판 아래 코일에 빠르게 변하는 전류가 흐르면 자기장이 요동칩니다.","그 자기장이 냄비 바닥에 소용돌이 전류(와전류)를 만들고, 저항으로 열이 납니다.","유리판은 잘 안 뜨겁고 냄비가 먼저 뜨거워집니다. 자성 금속 냄비가 필요합니다."],
     everydayLink: "변압기 원리와 비슷하게, 자기장으로 ‘만지지 않고’ 에너지가 전달됩니다.",
@@ -396,7 +397,7 @@ export const things: Thing[] = [
     slug: "transformer",
     name: "변압기",
     category: "에너지",
-    level: "middle",
+    level: "high",
     summary: "자기장으로 전압을 높이거나 낮춰 전기를 멀리 보냅니다.",
     steps: ["교류가 한쪽 코일을 흐르면 철심에 변하는 자기장이 생깁니다.","다른쪽 코일이 그 자기장 변화를 받아 다른 전압의 전기를 유도합니다.","감은 횟수 비로 전압을 조절합니다. 송전은 고압으로 보내 손실을 줄입니다."],
     everydayLink: "휴대폰 충전기 안의 작은 변압·변환 회로가 전압을 맞춰 줍니다.",
@@ -458,7 +459,7 @@ export const things: Thing[] = [
     slug: "generator",
     name: "발전기",
     category: "에너지",
-    level: "middle",
+    level: "high",
     summary: "운동으로 자석과 코일을 상대적으로 움직여 전기를 유도합니다.",
     steps: ["코일 근처에서 자기장이 변하면 전기가 유도됩니다.","물·바람·증기가 터빈을 돌리면 그 회전이 발전기를 구동합니다.","모터와 반대로, 운동→전기 방향의 변환입니다."],
     everydayLink: "손으로 돌리는 손전등도 작은 발전기 원리입니다.",
@@ -2039,7 +2040,7 @@ export const things: Thing[] = [
     slug: "neuron",
     name: "뉴런(신경세포)",
     category: "생물",
-    level: "middle",
+    level: "high",
     summary: "전기·화학 신호로 정보를 전달하는 몸의 전선 같은 세포입니다.",
     steps: ["자극이 오면 세포막의 이온 흐름으로 전기 신호가 생깁니다.","축삭을 따라 신호가 빠르게 전달됩니다.","시냅스에서 신경전달물질이 다음 세포로 메시지를 넘깁니다."],
     everydayLink: "초인종이 전선으로 신호를 보내 벨을 울리듯, 뉴런이 메시지를 보냅니다.",
@@ -2194,7 +2195,7 @@ export const things: Thing[] = [
     slug: "chemical-bond",
     name: "화학 결합",
     category: "화학",
-    level: "middle",
+    level: "high",
     summary: "원자들이 전자를 주고받거나 나누어 가져 분자를 이룹니다.",
     steps: ["원자들은 더 안정한 전자 배치를 향해 결합합니다.","이온 결합은 전자를 주고받아 반대 전하가 끌어당깁니다.","공유 결합은 전자쌍을 함께 소유해 분자를 만듭니다."],
     everydayLink: "레고 블록이 돌기와 홈으로 맞물리듯, 원자가 전자로 연결됩니다.",
@@ -2380,7 +2381,7 @@ export const things: Thing[] = [
     slug: "catalyst",
     name: "촉매",
     category: "화학",
-    level: "middle",
+    level: "high",
     summary: "자신은 거의 변하지 않으면서 반응을 빠르게 돕는 물질입니다.",
     steps: ["촉매는 반응이 넘어야 할 ‘언덕’을 낮춰 줍니다.","같은 양으로도 여러 번 반응을 도울 수 있습니다.","자동차 촉매변환기·효소가 대표적 예입니다."],
     everydayLink: "미끄럼틀을 낮추면 아이들이 더 쉽게 내려가듯, 반응이 쉬워집니다.",
@@ -2411,7 +2412,7 @@ export const things: Thing[] = [
     slug: "electrolysis",
     name: "전기분해",
     category: "화학",
-    level: "middle",
+    level: "high",
     summary: "전기 에너지로 화합물을 강제 분해하는 산화·환원 반응입니다.",
     steps: ["전극에 전압을 걸면 이온이 이동하기 시작합니다.","한쪽에서는 전자를 얻고(환원), 다른쪽에서는 잃습니다(산화).","물을 전기분해하면 수소와 산소 기체를 얻을 수 있습니다."],
     everydayLink: "충전식 배터리에 전기를 넣어 물질을 ‘되돌리는’ 과정과 맞닿아 있습니다.",
@@ -3217,7 +3218,7 @@ export const things: Thing[] = [
     slug: "aurora",
     name: "오로라",
     category: "지구과학",
-    level: "middle",
+    level: "high",
     summary: "태양풍 입자가 지구 자기장에 유도되어 대기 분자와 부딪히며 빛을 냅니다.",
     steps: ["태양에서 날아온 하전 입자가 지구 근처에 도착합니다.","자기장이 입자들을 극지방 쪽으로 안내해요.","대기 산소·질소와 충돌하며 에너지가 빛(초록·붉은 장관)으로 나타납니다."],
     everydayLink: "형광등 안에서 기체가 빛나듯, 대기 입자가 들떴다가 빛을 내요.",
@@ -6073,7 +6074,8 @@ export const things: Thing[] = [
     figure: "generic",
     captions: ["언어 표현","생성·이해","응용"],
     
-  }
+  },
+  ...highExtraThings,
 ];
 
 export function getThingBySlug(slug: string): Thing | undefined {

@@ -2,13 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { LEVELS } from "@/data/levels";
 import { TECH_TREES } from "@/data/tech-trees";
 import { getThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
-import { supabase } from "@/lib/supabase";
-import { useUser } from "@/lib/useUser";
+import { useReadSlugs } from "@/lib/useReadSlugs";
 
 type Line = { d: string; done: boolean };
 
@@ -16,17 +15,8 @@ export default function TechTree({ things }: { things: Thing[] }) {
   const [treeId, setTreeId] = useState(TECH_TREES[0].id);
   const tree = TECH_TREES.find((t) => t.id === treeId)!;
   const byslug = new Map(things.map((t) => [t.slug, t]));
-  const user = useUser();
-  const [read, setRead] = useState<Set<string>>(new Set());
-
   // 로그인했으면 읽은 주제를 완료로 표시합니다.
-  useEffect(() => {
-    if (!supabase || !user) return;
-    supabase
-      .from("topic_views")
-      .select("slug")
-      .then(({ data }) => setRead(new Set((data ?? []).map((r) => r.slug as string))));
-  }, [user]);
+  const { user, read } = useReadSlugs();
 
   const nodes = tree.tiers.flat();
   const doneCount = nodes.filter(([s]) => read.has(s)).length;
@@ -75,7 +65,7 @@ export default function TechTree({ things }: { things: Thing[] }) {
         </h2>
         <p className="mt-1 text-sm leading-relaxed text-slate-600 m:text-xs dark:text-slate-300">
           원리는 서로 이어져 있어요. 앞 단계 주제를 알면 다음 주제가 쉬워집니다. 노드를 눌러 공부하고
-          {user ? " 읽은 주제는 ✓로 표시돼요." : " 로그인하면 읽은 주제가 ✓로 표시돼요."}
+          {user ? " 읽은 주제에는 학습완료가 표시돼요." : " 로그인하면 읽은 주제에 학습완료가 표시돼요."}
         </p>
       </div>
 
@@ -141,7 +131,7 @@ export default function TechTree({ things }: { things: Thing[] }) {
                   data-node={slug}
                   className={`group relative flex w-36 items-center gap-2 rounded-xl border bg-white p-1.5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md m:w-[4.6rem] m:flex-col m:gap-1 m:p-1 dark:bg-slate-900 ${
                     done
-                      ? "border-teal-500 ring-2 ring-teal-500/30"
+                      ? "border-teal-400 [&>span:not(:last-child)]:opacity-40"
                       : "border-slate-200 hover:border-teal-300 dark:border-slate-700"
                   }`}
                 >
@@ -157,8 +147,10 @@ export default function TechTree({ things }: { things: Thing[] }) {
                     </span>
                   </span>
                   {done && (
-                    <span className="absolute -right-1.5 -top-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-teal-500 text-[11px] font-bold text-white">
-                      ✓
+                    <span className="absolute inset-0 flex items-center justify-center">
+                      <span className="rounded-full bg-teal-600 px-2 py-0.5 text-[10px] font-bold text-white shadow">
+                        학습완료
+                      </span>
                     </span>
                   )}
                 </Link>
