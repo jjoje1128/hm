@@ -1,11 +1,16 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
+
+const noop = () => () => {};
 
 // 하단의 PC/모바일 버전 전환 버튼. 선택은 localStorage에 기억하고, 화면 폭 설정이 바뀌므로 새로고침합니다.
 export default function ViewSwitch() {
-  const [view, setView] = useState<string | null>(null);
-  useEffect(() => setView(document.documentElement.dataset.view ?? "desktop"), []);
+  const view = useSyncExternalStore(
+    noop,
+    () => document.documentElement.dataset.view ?? "desktop",
+    () => null,
+  );
   if (!view) return <span className="inline-block h-8" />;
   const next = view === "mobile" ? "desktop" : "mobile";
   return (
