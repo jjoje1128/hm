@@ -1,35 +1,66 @@
-# 손안의 박물관
+# 손안의 박물관 — AI 선생님과 떠나는 원리탐험
 
-초·중·고·대학 난이도로 나누어, 일상과 교육과정의 과학 원리를 사진·도해·쉬운 설명으로 탐험하는 학습 웹앱입니다.
+전자레인지, 리튬이온 배터리, 트랜지스터, 비행기 날개처럼 매일 쓰지만 원리는 잘 모르는 사물과 교과서 속 과학 개념 266개를 실제 사진과 쉬운 설명으로 알려주는 학습 웹서비스입니다. 설명을 읽고도 막히면 AI 선생님에게 물어, 내 학년에 맞는 말로 다시 들을 수 있습니다.
 
-## 실행 방법
+- **접속 URL**: https://hm1-two.vercel.app
+- **개발 기록**: [DEVLOG.md](DEVLOG.md)
 
-```bash
-npm install
-npm run dev
-```
+## 왜 만들었나
 
-브라우저에서 [http://localhost:3456](http://localhost:3456) 을 엽니다.
+기존 과학 설명 사이트와 교과서는 모든 사람에게 같은 설명 한 가지를 보여줍니다. 그 설명이 어렵게 느껴지면 더 쉬운 말로 다시 들을 곳이 마땅하지 않습니다. 손안의 박물관은 같은 원리를 초·중·고·대학 수준으로 나눠 보여주고, 막힌 지점을 그 자리에서 AI에게 물을 수 있게 했습니다.
 
-```bash
-npm run build
-npm start
-```
+## 주요 기능
 
-## 사용 방법
+| 기능 | 내용 |
+| --- | --- |
+| 학년 탭 | 초등학교 50개, 중학교 64개, 고등학교 35개, 대학교 117개 주제 |
+| 사진·설명 슬라이드 | 주제마다 Wikimedia Commons 실제 사진과 3단계 설명 |
+| 퀴즈 | 초·중·고 149개 주제에 객관식 3문제씩 |
+| 대학 학과 필터 | 이공계 24개 학과를 고르면 그 학과의 대표 학문(예: 전기전자공학과 → 전자기학·회로이론·디지털공학) |
+| AI 선생님 | 지금 보는 주제의 설명과 내 학년을 함께 AI에 전달해, 학년에 맞는 말과 일상 비유로 3~5문장 답변 |
+| 전국 박물관 | 시·도별 과학관·박물관 23곳의 운영 시간과 프로그램 |
+| 로그인·내 학습 | 이메일로 로그인하면 읽은 주제와 AI에게 한 질문이 저장되고, '내 학습'에서 학년별 진도와 질문 기록을 다시 볼 수 있음 |
+| 다크 모드 | 시스템 설정을 따르고, 버튼으로 바꿀 수 있음 |
 
-1. 왼쪽(모바일에서는 상단)에서 **초등학교 / 중학교 / 고등학교 / 대학교** 난이도, 또는 **전국 박물관**을 고릅니다.
-2. 대학교 탭은 이공계 **학과**(예: 전기전자공학과)를 고르면 그 학과에서 배우는 대표 학문(예: 전자기학·회로이론·신호및시스템·디지털공학)을 소개하며, 퀴즈는 없습니다.
-3. 주제 카드를 열어 슬라이드를 넘깁니다. 사진은 위쪽 칸, 설명은 아래 칸에 있습니다.
-4. 전국 박물관 탭에서 **시·도별**로 운영일·시간, 진행·예정 프로그램, 주소·지도 링크를 확인할 수 있습니다.
-
-## 주제 데이터
-
-- `scripts/generate-things.mjs` — 주제 생성
-- `scripts/curriculum-topics.mjs` — 2022 개정 과학과 교육과정 보충 주제
-- `scripts/level-map.mjs` — 난이도 배치
-- `scripts/fetch-galleries.mjs` — 슬라이드용 Wikimedia 사진 수집
+설명·퀴즈·박물관 정보는 로그인 없이 바로 볼 수 있습니다.
 
 ## 기술 스택
 
-Next.js (App Router) · TypeScript · Tailwind CSS
+- Next.js 16 (App Router), TypeScript, Tailwind CSS
+- Google Gemini API (서버 route `/api/ask`에서만 호출)
+- Supabase (이메일 인증, Postgres, RLS)
+- Vercel 배포
+
+266개 주제 페이지는 빌드 때 미리 만들어 두어 빠르게 열리고, AI 선생님만 서버에서 그때그때 실행됩니다.
+
+## 로컬에서 실행하기
+
+```bash
+npm install
+cp .env.example .env.local   # 값을 채웁니다
+npm run dev
+```
+
+브라우저에서 http://localhost:3456 을 엽니다.
+
+| 환경 변수 | 용도 | 어디서 쓰나 |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | AI 선생님 | 서버 전용 |
+| `GEMINI_MODEL` | 모델 이름(선택, 기본 gemini-3.8-flash) | 서버 전용 |
+| `NEXT_PUBLIC_SUPABASE_URL` | Supabase 프로젝트 주소 | 브라우저 |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Supabase 공개 키 | 브라우저 |
+
+로그인 기능을 쓰려면 Supabase SQL Editor에서 [`supabase/schema.sql`](supabase/schema.sql)을 한 번 실행합니다. Supabase 키가 없으면 로그인만 꺼지고 나머지 기능은 그대로 동작합니다.
+
+## 보안
+
+- Gemini 키는 서버 환경 변수에만 있고, 브라우저 코드에는 들어가지 않습니다. 질문은 300자로 제한합니다.
+- 브라우저에는 Supabase 공개(publishable) 키만 씁니다. secret/service role 키는 쓰지 않습니다.
+- `topic_views`, `ai_questions` 테이블은 RLS로 `auth.uid() = user_id`인 행만 읽고 쓸 수 있습니다. 다른 사용자의 기록은 보이지 않습니다.
+- `.env*` 파일은 `.gitignore`로 저장소에서 제외했고, `.env.example`만 올립니다.
+
+## 데이터와 사진 출처
+
+- 주제 데이터: `src/data/things.ts` (스크립트 `scripts/generate-things.mjs`, `scripts/curriculum-topics.mjs`로 생성). 손으로 보강한 설명은 `src/data/enrichments*.ts`에 있습니다.
+- 초·중·고 주제는 2022 개정 과학과 교육과정을 참고했습니다.
+- 사진: 각 주제의 위키백과 문서에 실린 [Wikimedia Commons](https://commons.wikimedia.org) 사진입니다. 슬라이드마다 저작자와 라이선스를 표시하고 원본 페이지로 연결합니다. 사진 목록은 `scripts/rebuild-galleries.mjs`로 다시 만들 수 있습니다.
