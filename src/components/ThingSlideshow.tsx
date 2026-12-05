@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import AskTeacher from "@/components/AskTeacher";
 import Quiz from "@/components/Quiz";
 import type { ThingGallery, ThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
@@ -321,9 +322,10 @@ export default function ThingSlideshow({
       </div>
 
       <p className="text-center text-xs text-slate-500 dark:text-slate-400">
-        사진은 위쪽 칸에 전체를 보여 주고, 설명은 아래 칸에 따로 둡니다. 좌우
-        화살표·스와이프로 넘길 수 있어요.
+        좌우 화살표·스와이프로 넘길 수 있어요.
       </p>
+
+      <AskTeacher slug={thing.slug} name={thing.name} />
     </div>
   );
 }

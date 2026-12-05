@@ -238,61 +238,52 @@ export const enrichments: Record<string, Enrichment> = {
     ],
     captions: ["원자핵", "전자의 배치", "양성자 수=원소"],
   },
+  microwave: {
+    summary:
+      "눈에 보이지 않는 전파(마이크로파)가 음식 속 물 분자를 빠르게 흔들어, 음식이 안에서부터 데워집니다.",
+    steps: [
+      "전자레인지 안에는 마그네트론이라는 ‘전파 발생기’가 있어요. 여기서 나온 마이크로파는 휴대폰 전파와 같은 종류지만 훨씬 세고, 금속 벽에 튕기며 음식 쪽으로 모입니다.",
+      "물 분자는 한쪽은 +, 한쪽은 −를 띤 작은 막대자석 같아요(극성). 마이크로파의 전기장이 1초에 약 24억 번 진동하며 방향을 바꾸면 물 분자도 계속 따라 돌려고 흔들리고, 이 흔들림 에너지가 주변 분자와 부딪히며 열로 퍼집니다.",
+      "그래서 물이 많은 음식은 잘 데워지고, 마른 그릇은 잘 안 데워져요. 금속은 전파를 반사해 불꽃이 튈 수 있어 넣으면 안 되고, 회전판은 전파가 센 곳과 약한 곳을 골고루 지나가게 해 줍니다.",
+    ],
+    captions: ["마그네트론이 마이크로파 발생", "물 분자가 따라 흔들림", "회전판으로 고르게 가열"],
+    everydayLink:
+      "식은 밥에 물을 조금 뿌리고 데우면 더 촉촉해지는 이유가, 바로 물 분자가 열을 만드는 주인공이기 때문이에요.",
+  },
+  touchscreen: {
+    summary:
+      "화면 아래 투명한 전극 격자가 손가락이 닿은 곳의 ‘전기 저장량(정전용량)’ 변화를 읽어 위치를 알아냅니다.",
+    steps: [
+      "스마트폰 유리 아래에는 눈에 안 보이는 투명 전극이 가로·세로 바둑판처럼 깔려 있어요. 각 교차점은 전기를 조금씩 담아 두는 작은 그릇(축전기) 역할을 합니다.",
+      "사람 몸은 전기가 통하는 물체(도체)라서, 손가락이 다가오면 그 교차점의 전기 일부를 끌어가 정전용량이 달라져요. 컨트롤러 칩은 1초에 수백 번 모든 교차점을 훑어 값이 변한 곳의 좌표를 계산합니다.",
+      "변한 지점이 여러 곳이면 각각을 따로 추적해 두 손가락 확대 같은 멀티터치가 됩니다. 장갑이나 마른 나무 막대로는 전기가 잘 안 통해 반응하지 않는 이유도 여기에 있어요.",
+    ],
+    captions: ["투명 전극 격자", "손가락이 정전용량을 바꿈", "여러 점을 동시에 추적"],
+    everydayLink:
+      "겨울에 장갑을 끼면 폰이 안 눌리는데, 전기가 통하는 실을 넣은 ‘터치 장갑’은 손가락 대신 전기를 전달해 줍니다.",
+  },
+  "airplane-wing": {
+    summary:
+      "날개가 공기를 아래로 밀어 내리고, 그 반작용과 날개 위아래의 압력 차이로 비행기를 들어 올리는 힘(양력)이 생깁니다.",
+    steps: [
+      "달리는 차 창문 밖으로 손바닥을 살짝 기울여 내밀면 손이 위로 들리죠? 비행기 날개도 앞쪽이 살짝 들린 각도(받음각)와 둥근 모양으로 공기 흐름을 아래로 꺾어 보냅니다.",
+      "공기를 아래로 밀면 공기도 날개를 위로 밉니다(작용·반작용). 동시에 날개 윗면을 지나는 공기는 휘어 흐르며 압력이 낮아지고, 아랫면은 압력이 높아져 위로 미는 힘이 더해져요. 두 설명은 같은 현상을 다른 방향에서 본 것입니다.",
+      "속도가 빠를수록, 받음각이 클수록 양력이 커지지만, 각도가 너무 크면 윗면 공기가 날개에서 떨어져 나가 양력이 갑자기 줄어드는 ‘실속’이 생겨요. 이착륙 때 날개 뒤쪽 플랩을 펴는 것도 느린 속도에서 양력을 키우기 위해서입니다.",
+    ],
+    captions: ["받음각으로 공기를 아래로", "반작용 + 압력 차 = 양력", "각도가 지나치면 실속"],
+    everydayLink:
+      "종이비행기 날개 끝을 살짝 위로 접으면 더 오래 나는 것도, 공기 흐름을 바꿔 양력과 균형을 조절하기 때문이에요.",
+  },
 };
-
-const STEP_PREFIX = [
-  "먼저 큰그림부터 볼게요. ",
-  "원리를 한 단계 더 보면, ",
-  "조금 더 깊이 들어가면, ",
-] as const;
-
-const STEP_SUFFIX = [
-  " 일상에서 본 느낌과 연결해 보면 기억하기 쉬워요.",
-  " 이 부분만 잡아도 절반은 이해한 거예요.",
-  " 아래 추천 주제와 퀴즈로 연결해 보면 더 확실해집니다.",
-] as const;
 
 export function applyEnrichment<T extends Enrichable>(thing: T): T {
   const patch = enrichments[thing.slug];
-  const merged = patch
-    ? {
-        ...thing,
-        summary: patch.summary ?? thing.summary,
-        steps: (patch.steps ?? thing.steps) as T["steps"],
-        captions: (patch.captions ?? thing.captions) as T["captions"],
-        everydayLink: patch.everydayLink ?? thing.everydayLink,
-      }
-    : thing;
-
-  // 손수 보강한 항목은 그대로 두고, 짧은 원문만 친절 말투로 덧붙입니다.
-  const steps = (
-    patch?.steps
-      ? merged.steps
-      : merged.steps.map((s, i) => {
-          if (s.length >= 100) return s;
-          return `${STEP_PREFIX[i]}${s}${STEP_SUFFIX[i]}`;
-        })
-  ) as T["steps"];
-
-  const captions = (
-    patch?.captions
-      ? merged.captions
-      : merged.captions.map((c) =>
-          c.length >= 14 ? c : `${c} — 사진과 함께 살펴보세요`,
-        )
-  ) as T["captions"];
-
-  const summary = patch?.summary
-    ? merged.summary
-    : merged.summary.length >= 36
-      ? merged.summary
-      : `${merged.summary} 차근차근 살펴보면 어렵지 않아요.`;
-
-  const everydayLink = patch?.everydayLink
-    ? merged.everydayLink
-    : merged.everydayLink.length >= 40
-      ? merged.everydayLink
-      : `${merged.everydayLink} 주변을 관찰하며 같은 원리를 찾아보세요.`;
-
-  return { ...merged, steps, captions, summary, everydayLink };
+  if (!patch) return thing;
+  return {
+    ...thing,
+    summary: patch.summary ?? thing.summary,
+    steps: (patch.steps ?? thing.steps) as T["steps"],
+    captions: (patch.captions ?? thing.captions) as T["captions"],
+    everydayLink: patch.everydayLink ?? thing.everydayLink,
+  };
 }
