@@ -372,12 +372,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "toaster": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Toast-1.jpg/960px-Toast-1.jpg",
-      "alt": "토스터 관련 사진 1",
-      "credit": "Rainer Z ... · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Toast-1.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Toaster_Filaments.JPG/960px-Toaster_Filaments.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "토스터 대표 사진",
+      "credit": "Nick carson at en.wikipedia · CC BY 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Toaster_Filaments.JPG"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Toaster_Filaments.JPG/960px-Toaster_Filaments.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "토스터 대표 사진",
+        "credit": "Nick carson at en.wikipedia · CC BY 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Toaster_Filaments.JPG"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Toast-1.jpg/960px-Toast-1.jpg",
         "alt": "토스터 관련 사진 1",
@@ -389,12 +395,6 @@ export const thingGalleries: Record<string, ThingGallery> = {
         "alt": "토스터 관련 사진 2",
         "credit": "Rainer Z ... · CC BY-SA 3.0 · Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Toast-2.jpg"
-      },
-      {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Toaster_Filaments.JPG/960px-Toaster_Filaments.JPG",
-        "alt": "토스터 관련 사진 3",
-        "credit": "Nick carson at en.wikipedia · CC BY 3.0 · Wikimedia Commons",
-        "page": "https://commons.wikimedia.org/wiki/File:Toaster_Filaments.JPG"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Black_%26_Decker_toaster_oven.jpg/960px-Black_%26_Decker_toaster_oven.jpg",
@@ -476,12 +476,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "solar-panel": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg/960px-Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg",
-      "alt": "태양광 패널 관련 사진 1",
-      "credit": "Wikipedeon · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Solar_panels_on_a_roof.jpg/960px-Solar_panels_on_a_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "태양광 패널 대표 사진",
+      "credit": "Pujanak · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Solar_panels_on_a_roof.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Solar_panels_on_a_roof.jpg/960px-Solar_panels_on_a_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "태양광 패널 대표 사진",
+        "credit": "Pujanak · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Solar_panels_on_a_roof.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg/960px-Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg",
         "alt": "태양광 패널 관련 사진 1",
@@ -822,12 +828,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "touchscreen": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ecobee4_on_the_wall_from_an_angle_showing_home_screen.jpg/960px-Ecobee4_on_the_wall_from_an_angle_showing_home_screen.jpg",
-      "alt": "스마트폰 터치스크린 관련 사진 2",
-      "credit": "Shadowncs · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Ecobee4_on_the_wall_from_an_angle_showing_home_screen.jpg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Scrolling_on_phone_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "스마트폰 터치스크린 대표 사진",
+      "credit": "Japanexperterna.se · CC BY-SA 2.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Scrolling_on_phone_(cropped).jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Scrolling_on_phone_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "스마트폰 터치스크린 대표 사진",
+        "credit": "Japanexperterna.se · CC BY-SA 2.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Scrolling_on_phone_(cropped).jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ecobee4_on_the_wall_from_an_angle_showing_home_screen.jpg/960px-Ecobee4_on_the_wall_from_an_angle_showing_home_screen.jpg",
         "alt": "스마트폰 터치스크린 관련 사진 2",
@@ -874,12 +886,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "speaker": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Electrodynamic-loudspeaker.png",
-      "alt": "스피커 관련 사진 1",
-      "credit": "Svjo · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Electrodynamic-loudspeaker.png"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sansui_SP-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "스피커 대표 사진",
+      "credit": "Ookami-no-rei · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Sansui_SP-100.jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sansui_SP-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "스피커 대표 사진",
+        "credit": "Ookami-no-rei · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Sansui_SP-100.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Electrodynamic-loudspeaker.png",
         "alt": "스피커 관련 사진 1",
@@ -1238,12 +1256,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "fuse": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Myslivna%2C_taven%C3%AD_pojistky_%28011%29_%28cropped%29.jpg/960px-Myslivna%2C_taven%C3%AD_pojistky_%28011%29_%28cropped%29.jpg",
-      "alt": "퓨즈 관련 사진 1",
-      "credit": "Juandev · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Myslivna,_taven%C3%AD_pojistky_(011)_(cropped).jpg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/G-Sicherung_ausgel%C3%B6st.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "퓨즈 대표 사진",
+      "credit": "SLXViper · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:G-Sicherung_ausgel%C3%B6st.png"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/G-Sicherung_ausgel%C3%B6st.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "퓨즈 대표 사진",
+        "credit": "SLXViper · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:G-Sicherung_ausgel%C3%B6st.png"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Myslivna%2C_taven%C3%AD_pojistky_%28011%29_%28cropped%29.jpg/960px-Myslivna%2C_taven%C3%AD_pojistky_%28011%29_%28cropped%29.jpg",
         "alt": "퓨즈 관련 사진 1",
@@ -1342,12 +1366,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "seatbelt": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lives_Saved_by_Safety_Belts_and_Air_Bags%2C_NHTSA%2C_DOT.svg/960px-Lives_Saved_by_Safety_Belts_and_Air_Bags%2C_NHTSA%2C_DOT.svg.png",
-      "alt": "안전벨트 관련 사진 2",
-      "credit": "Fred the Oyster · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Lives_Saved_by_Safety_Belts_and_Air_Bags,_NHTSA,_DOT.svg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Seat_belt_BX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "안전벨트 대표 사진",
+      "credit": "M.Minderhoud · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Seat_belt_BX.jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Seat_belt_BX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "안전벨트 대표 사진",
+        "credit": "M.Minderhoud · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Seat_belt_BX.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lives_Saved_by_Safety_Belts_and_Air_Bags%2C_NHTSA%2C_DOT.svg/960px-Lives_Saved_by_Safety_Belts_and_Air_Bags%2C_NHTSA%2C_DOT.svg.png",
         "alt": "안전벨트 관련 사진 2",
@@ -1377,12 +1407,6 @@ export const thingGalleries: Record<string, ThingGallery> = {
         "alt": "안전벨트 관련 사진 6",
         "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Passenger_Experience_Week_2018,_Hamburg_(1X7A3813).jpg"
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Seat_belt_BX.jpg",
-        "alt": "안전벨트 관련 사진 7",
-        "credit": "M.Minderhoud · CC BY-SA 4.0 · Wikimedia Commons",
-        "page": "https://commons.wikimedia.org/wiki/File:Seat_belt_BX.jpg"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ferrari_F430_dash_at_2006_Chicago_Auto_Show.jpg/960px-Ferrari_F430_dash_at_2006_Chicago_Auto_Show.jpg",
@@ -1642,12 +1666,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "drone": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/960px-MQ-9_Reaper_UAV_%28cropped%29.jpg",
-      "alt": "드론 관련 사진 1",
-      "credit": "Lt. Col. Leslie Pratt · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2015_Dron_DJI_Phantom_3_Advanced.JPG/960px-2015_Dron_DJI_Phantom_3_Advanced.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "드론 대표 사진",
+      "credit": "Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:2015_Dron_DJI_Phantom_3_Advanced.JPG"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2015_Dron_DJI_Phantom_3_Advanced.JPG/960px-2015_Dron_DJI_Phantom_3_Advanced.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "드론 대표 사진",
+        "credit": "Jacek Halicki · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:2015_Dron_DJI_Phantom_3_Advanced.JPG"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/960px-MQ-9_Reaper_UAV_%28cropped%29.jpg",
         "alt": "드론 관련 사진 1",
@@ -1746,12 +1776,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "parachute": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Conical_Parachute%2C_1470s%2C_British_Museum_Add._MSS_34%2C113%2C_fol._200v.jpg",
-      "alt": "낙하산 관련 사진 2",
-      "credit": "Francesco di Giorgio Martini · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Conical_Parachute,_1470s,_British_Museum_Add._MSS_34,113,_fol._200v.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gunfighter_Skies_2026_%289687504%29.jpg/960px-Gunfighter_Skies_2026_%289687504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "낙하산 대표 사진",
+      "credit": "U.S. Air Force photo by Senior Airman Whitney Gillespie · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Gunfighter_Skies_2026_(9687504).jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gunfighter_Skies_2026_%289687504%29.jpg/960px-Gunfighter_Skies_2026_%289687504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "낙하산 대표 사진",
+        "credit": "U.S. Air Force photo by Senior Airman Whitney Gillespie · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Gunfighter_Skies_2026_(9687504).jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Conical_Parachute%2C_1470s%2C_British_Museum_Add._MSS_34%2C113%2C_fol._200v.jpg",
         "alt": "낙하산 관련 사진 2",
@@ -1850,12 +1886,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "car-engine": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Four_stroke_engine_diagram.jpg",
-      "alt": "자동차 엔진 관련 사진 1",
-      "credit": "User:Wapcaplet · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Four_stroke_engine_diagram.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Engine_bay_of_Merkur_XR4Ti.jpg/960px-Engine_bay_of_Merkur_XR4Ti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "자동차 엔진 대표 사진",
+      "credit": "Greg Gjerdingen from United States · CC BY 2.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Engine_bay_of_Merkur_XR4Ti.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Engine_bay_of_Merkur_XR4Ti.jpg/960px-Engine_bay_of_Merkur_XR4Ti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "자동차 엔진 대표 사진",
+        "credit": "Greg Gjerdingen from United States · CC BY 2.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Engine_bay_of_Merkur_XR4Ti.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Four_stroke_engine_diagram.jpg",
         "alt": "자동차 엔진 관련 사진 1",
@@ -1954,12 +1996,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "bicycle-gear": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Rohloff-nabe.jpg",
-      "alt": "자전거 기어 관련 사진 1",
-      "credit": "Unknown · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Rohloff-nabe.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bicycle_cassette_-_10-speed.jpg/960px-Bicycle_cassette_-_10-speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "자전거 기어 대표 사진",
+      "credit": "Cjp24 · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Bicycle_cassette_-_10-speed.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bicycle_cassette_-_10-speed.jpg/960px-Bicycle_cassette_-_10-speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "자전거 기어 대표 사진",
+        "credit": "Cjp24 · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Bicycle_cassette_-_10-speed.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Rohloff-nabe.jpg",
         "alt": "자전거 기어 관련 사진 1",
@@ -2006,12 +2054,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "hydraulic-jack": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%D7%9E%D7%92%D7%91%D7%94_%D7%A9%D7%9C_%D7%A7%D7%A8%D7%95%D7%95%D7%90%D7%9F.jpg/960px-%D7%9E%D7%92%D7%91%D7%94_%D7%A9%D7%9C_%D7%A7%D7%A8%D7%95%D7%95%D7%90%D7%9F.jpg",
-      "alt": "유압 잭 관련 사진 2",
-      "credit": "Eliran t · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%92%D7%91%D7%94_%D7%A9%D7%9C_%D7%A7%D7%A8%D7%95%D7%95%D7%90%D7%9F.jpg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hydraulic_Jack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "유압 잭 대표 사진",
+      "credit": "Vanjaxsales · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_Jack.jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hydraulic_Jack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "유압 잭 대표 사진",
+        "credit": "Vanjaxsales · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_Jack.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%D7%9E%D7%92%D7%91%D7%94_%D7%A9%D7%9C_%D7%A7%D7%A8%D7%95%D7%95%D7%90%D7%9F.jpg/960px-%D7%9E%D7%92%D7%91%D7%94_%D7%A9%D7%9C_%D7%A7%D7%A8%D7%95%D7%95%D7%90%D7%9F.jpg",
         "alt": "유압 잭 관련 사진 2",
@@ -2058,12 +2112,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "elevator": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG/960px-Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG",
-      "alt": "엘리베이터 관련 사진 1",
-      "credit": "Another Believer · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg/960px-Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "엘리베이터 대표 사진",
+      "credit": "Baron Maddock · CC BY 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg/960px-Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "엘리베이터 대표 사진",
+        "credit": "Baron Maddock · CC BY 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG/960px-Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG",
         "alt": "엘리베이터 관련 사진 1",
@@ -2266,12 +2326,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "lens": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Double-lens_burning_apparatus%2C_Ehrenfried_Walther_von_Tschirnhaus%2C_Kieslingswalde_%28today_Slawonice%2C_Poland%29%2C_c._1690_-_Mathematisch-Physikalischer_Salon%2C_Dresden_-_DSC08133.JPG/960px-thumbnail.jpg",
-      "alt": "렌즈 관련 사진 1",
-      "credit": "Daderot · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus,_Ehrenfried_Walther_von_Tschirnhaus,_Kieslingswalde_(today_Slawonice,_Poland),_c._1690_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08133.JPG"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Magnifying_glass_with_focus_on_paper.png/960px-Magnifying_glass_with_focus_on_paper.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "렌즈 대표 사진",
+      "credit": "Niabot · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Magnifying_glass_with_focus_on_paper.png"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Magnifying_glass_with_focus_on_paper.png/960px-Magnifying_glass_with_focus_on_paper.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "렌즈 대표 사진",
+        "credit": "Niabot · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Magnifying_glass_with_focus_on_paper.png"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Double-lens_burning_apparatus%2C_Ehrenfried_Walther_von_Tschirnhaus%2C_Kieslingswalde_%28today_Slawonice%2C_Poland%29%2C_c._1690_-_Mathematisch-Physikalischer_Salon%2C_Dresden_-_DSC08133.JPG/960px-thumbnail.jpg",
         "alt": "렌즈 관련 사진 1",
@@ -2456,12 +2522,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "spring-scale": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Force_Gauge.jpg/960px-Force_Gauge.jpg",
-      "alt": "용수철저울 관련 사진 1",
-      "credit": "Huugo · CC0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Force_Gauge.jpg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Spring_scale_-_3241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "용수철저울 대표 사진",
+      "credit": "Amada44 · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Spring_scale_-_3241.jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Spring_scale_-_3241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "용수철저울 대표 사진",
+        "credit": "Amada44 · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Spring_scale_-_3241.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Force_Gauge.jpg/960px-Force_Gauge.jpg",
         "alt": "용수철저울 관련 사진 1",
@@ -2560,12 +2632,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "qr-code": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/460-0095-COVID-19_7-2021-hinnerk-ruemenapf.jpg/960px-460-0095-COVID-19_7-2021-hinnerk-ruemenapf.jpg",
-      "alt": "QR코드 관련 사진 1",
-      "credit": "Hinnerk Rümenapf (Hinnerk R), https://hinnerk.ruemenapf.de · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:460-0095-COVID-19_7-2021-hinnerk-ruemenapf.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/QR_Code_Linking_to_QR_Code_Apps.png/960px-QR_Code_Linking_to_QR_Code_Apps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "QR코드 대표 사진",
+      "credit": "User1042 · CC BY 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:QR_Code_Linking_to_QR_Code_Apps.png"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/QR_Code_Linking_to_QR_Code_Apps.png/960px-QR_Code_Linking_to_QR_Code_Apps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "QR코드 대표 사진",
+        "credit": "User1042 · CC BY 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:QR_Code_Linking_to_QR_Code_Apps.png"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/460-0095-COVID-19_7-2021-hinnerk-ruemenapf.jpg/960px-460-0095-COVID-19_7-2021-hinnerk-ruemenapf.jpg",
         "alt": "QR코드 관련 사진 1",
@@ -2612,12 +2690,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "nfc": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Data_Networks_classification_by_spatial_scope.svg/960px-Data_Networks_classification_by_spatial_scope.svg.png",
-      "alt": "NFC 관련 사진 1",
-      "credit": "Michel Bakni · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Data_Networks_classification_by_spatial_scope.svg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/NFC_tag.jpg/960px-NFC_tag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "NFC 대표 사진",
+      "credit": "Andreas · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:NFC_tag.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/NFC_tag.jpg/960px-NFC_tag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "NFC 대표 사진",
+        "credit": "Andreas · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NFC_tag.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Data_Networks_classification_by_spatial_scope.svg/960px-Data_Networks_classification_by_spatial_scope.svg.png",
         "alt": "NFC 관련 사진 1",
@@ -2640,12 +2724,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "clock-quartz": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Clock_lock.jpg/960px-Clock_lock.jpg",
-      "alt": "수정시계 관련 사진 1",
-      "credit": "FML (talk · contribs) · CC BY-SA 2.5 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Clock_lock.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ronda_startech_quartz_movement_5040.F.tif/lossless-page1-330px-Ronda_startech_quartz_movement_5040.F.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "수정시계 대표 사진",
+      "credit": "Movements for watchbrands · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Ronda_startech_quartz_movement_5040.F.tif"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ronda_startech_quartz_movement_5040.F.tif/lossless-page1-330px-Ronda_startech_quartz_movement_5040.F.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "수정시계 대표 사진",
+        "credit": "Movements for watchbrands · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Ronda_startech_quartz_movement_5040.F.tif"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Clock_lock.jpg/960px-Clock_lock.jpg",
         "alt": "수정시계 관련 사진 1",
@@ -2744,12 +2834,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "magnet": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Magnetite_sample_with_neodymium_magnet.jpg/960px-Magnetite_sample_with_neodymium_magnet.jpg",
-      "alt": "자석 관련 사진 1",
-      "credit": "GOKLuLe 盧樂 · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Magnetite_sample_with_neodymium_magnet.jpg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/A-1_horseshoe-magnet-red-silver-iron-filings-AHD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "자석 대표 사진",
+      "credit": "Oguraclutch · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:A-1_horseshoe-magnet-red-silver-iron-filings-AHD.jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/A-1_horseshoe-magnet-red-silver-iron-filings-AHD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "자석 대표 사진",
+        "credit": "Oguraclutch · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:A-1_horseshoe-magnet-red-silver-iron-filings-AHD.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Magnetite_sample_with_neodymium_magnet.jpg/960px-Magnetite_sample_with_neodymium_magnet.jpg",
         "alt": "자석 관련 사진 1",
@@ -2848,12 +2944,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "humidifier": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Augsburg_Schaezlerpalais_Mattes_2013-05-05_%2823%29.JPG/960px-Augsburg_Schaezlerpalais_Mattes_2013-05-05_%2823%29.JPG",
-      "alt": "가습기 관련 사진 1",
-      "credit": "User:Mattes · CC BY 2.0 de · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Augsburg_Schaezlerpalais_Mattes_2013-05-05_(23).JPG"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ultrasonic_humidifier.jpg/960px-Ultrasonic_humidifier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "가습기 대표 사진",
+      "credit": "MaxSem · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Ultrasonic_humidifier.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ultrasonic_humidifier.jpg/960px-Ultrasonic_humidifier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "가습기 대표 사진",
+        "credit": "MaxSem · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Ultrasonic_humidifier.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Augsburg_Schaezlerpalais_Mattes_2013-05-05_%2823%29.JPG/960px-Augsburg_Schaezlerpalais_Mattes_2013-05-05_%2823%29.JPG",
         "alt": "가습기 관련 사진 1",
@@ -3950,12 +4052,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "earthquake": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Quake_epicenters_1963-98.png",
-      "alt": "지진 관련 사진 1",
-      "credit": "NASA, DTAM project team · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98.png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg/960px-Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "지진 대표 사진",
+      "credit": "總統府 (Office of the President, Taiwan) / Basile Morin · CC BY 2.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg/960px-Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "지진 대표 사진",
+        "credit": "總統府 (Office of the President, Taiwan) / Basile Morin · CC BY 2.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Quake_epicenters_1963-98.png",
         "alt": "지진 관련 사진 1",
@@ -4954,12 +5062,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "fermentation": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Phylogenetic_tree_of_bacteria_and_archaea%2C_highlighting_those_that_carry_out_fermentation.png/960px-Phylogenetic_tree_of_bacteria_and_archaea%2C_highlighting_those_that_carry_out_fermentation.png",
-      "alt": "발효 관련 사진 1",
-      "credit": "Tjhackmann · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Phylogenetic_tree_of_bacteria_and_archaea,_highlighting_those_that_carry_out_fermentation.png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fermentation_%28Uchtelfangen%29_2023-11-29_%2801%29.jpg/960px-Fermentation_%28Uchtelfangen%29_2023-11-29_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "발효 대표 사진",
+      "credit": "Simon Mannweiler · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Fermentation_(Uchtelfangen)_2023-11-29_(01).jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fermentation_%28Uchtelfangen%29_2023-11-29_%2801%29.jpg/960px-Fermentation_%28Uchtelfangen%29_2023-11-29_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "발효 대표 사진",
+        "credit": "Simon Mannweiler · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fermentation_(Uchtelfangen)_2023-11-29_(01).jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Phylogenetic_tree_of_bacteria_and_archaea%2C_highlighting_those_that_carry_out_fermentation.png/960px-Phylogenetic_tree_of_bacteria_and_archaea%2C_highlighting_those_that_carry_out_fermentation.png",
         "alt": "발효 관련 사진 1",
@@ -5248,12 +5362,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "fossil": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fossil_Diversity.png/960px-Fossil_Diversity.png",
-      "alt": "화석 관련 사진 1",
-      "credit": "PaleoNeolitic (montage creator) · CC BY 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Fossil_Diversity.png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ammonite_fossil_3.jpg/960px-Ammonite_fossil_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "화석 대표 사진",
+      "credit": "Michael Rowe · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Ammonite_fossil_3.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ammonite_fossil_3.jpg/960px-Ammonite_fossil_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "화석 대표 사진",
+        "credit": "Michael Rowe · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Ammonite_fossil_3.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fossil_Diversity.png/960px-Fossil_Diversity.png",
         "alt": "화석 관련 사진 1",
@@ -5508,12 +5628,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "sound-wave": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/MIT_4.401_Introduction_to_Building_Technology%2C_Spring_2006_-_Sound_source%2C_Wavelength%2C_and_Amplitude_-_3043793636.jpg",
-      "alt": "소리(음파) 관련 사진 2",
-      "credit": "mitopencourseware · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:MIT_4.401_Introduction_to_Building_Technology,_Spring_2006_-_Sound_source,_Wavelength,_and_Amplitude_-_3043793636.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tuning_Fork_288_HZ.jpg/960px-Tuning_Fork_288_HZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "소리(음파) 대표 사진",
+      "credit": "K.Venkataramana · CC0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Tuning_Fork_288_HZ.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tuning_Fork_288_HZ.jpg/960px-Tuning_Fork_288_HZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "소리(음파) 대표 사진",
+        "credit": "K.Venkataramana · CC0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Tuning_Fork_288_HZ.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/MIT_4.401_Introduction_to_Building_Technology%2C_Spring_2006_-_Sound_source%2C_Wavelength%2C_and_Amplitude_-_3043793636.jpg",
         "alt": "소리(음파) 관련 사진 2",
@@ -5554,12 +5680,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "ecosystem": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Blue_Linckia_Starfish.JPG/960px-Blue_Linckia_Starfish.JPG",
-      "alt": "생태계 관련 사진 1",
-      "credit": "Richard Ling &lt;wikipedia@rling.com&gt; · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Forest_by_the_pond_at_ESRI_Marsh_Plant_and_Pond_Ecosystem_Area%2C_looking_south-southeast%2C_as_taken_on_13_March_2021.jpg/960px-Forest_by_the_pond_at_ESRI_Marsh_Plant_and_Pond_Ecosystem_Area%2C_looking_south-southeast%2C_as_taken_on_13_March_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "생태계 대표 사진",
+      "credit": "Kai3952 · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Forest_by_the_pond_at_ESRI_Marsh_Plant_and_Pond_Ecosystem_Area,_looking_south-southeast,_as_taken_on_13_March_2021.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Forest_by_the_pond_at_ESRI_Marsh_Plant_and_Pond_Ecosystem_Area%2C_looking_south-southeast%2C_as_taken_on_13_March_2021.jpg/960px-Forest_by_the_pond_at_ESRI_Marsh_Plant_and_Pond_Ecosystem_Area%2C_looking_south-southeast%2C_as_taken_on_13_March_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "생태계 대표 사진",
+        "credit": "Kai3952 · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Forest_by_the_pond_at_ESRI_Marsh_Plant_and_Pond_Ecosystem_Area,_looking_south-southeast,_as_taken_on_13_March_2021.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Blue_Linckia_Starfish.JPG/960px-Blue_Linckia_Starfish.JPG",
         "alt": "생태계 관련 사진 1",
@@ -5762,12 +5894,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "lever": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Palanca-ejemplo.jpg",
-      "alt": "지레와 수평 관련 사진 1",
-      "credit": "CR at Spanish Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Palanca-ejemplo.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Stand-up_seesaw_playground_Achim.jpg/960px-Stand-up_seesaw_playground_Achim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "지레와 수평 대표 사진",
+      "credit": "RogerWiki · CC0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Stand-up_seesaw_playground_Achim.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Stand-up_seesaw_playground_Achim.jpg/960px-Stand-up_seesaw_playground_Achim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "지레와 수평 대표 사진",
+        "credit": "RogerWiki · CC0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Stand-up_seesaw_playground_Achim.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Palanca-ejemplo.jpg",
         "alt": "지레와 수평 관련 사진 1",
@@ -5814,12 +5952,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "moon-phases": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Moondrop.jpg/960px-Moondrop.jpg",
-      "alt": "달의 위상 관련 사진 1",
-      "credit": "Jessie Eastland · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Moondrop.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Moon_phases_and_visible_features.jpg/960px-Moon_phases_and_visible_features.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "달의 위상 대표 사진",
+      "credit": "Unmismoobjetivo · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Moon_phases_and_visible_features.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Moon_phases_and_visible_features.jpg/960px-Moon_phases_and_visible_features.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "달의 위상 대표 사진",
+        "credit": "Unmismoobjetivo · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Moon_phases_and_visible_features.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Moondrop.jpg/960px-Moondrop.jpg",
         "alt": "달의 위상 관련 사진 1",
@@ -5918,12 +6062,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "life-cycle-insect": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ontwikkelstadia_wespenpoppen.jpg",
-      "alt": "곤충의 한살이 관련 사진 1",
-      "credit": "Asaf at Dutch Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Ontwikkelstadia_wespenpoppen.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Monarch_Chrysalis_%2848671250082%29.jpg/960px-Monarch_Chrysalis_%2848671250082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "곤충의 한살이 대표 사진",
+      "credit": "U. S. Fish and Wildlife Service - Northeast Region · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Monarch_Chrysalis_(48671250082).jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Monarch_Chrysalis_%2848671250082%29.jpg/960px-Monarch_Chrysalis_%2848671250082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "곤충의 한살이 대표 사진",
+        "credit": "U. S. Fish and Wildlife Service - Northeast Region · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Monarch_Chrysalis_(48671250082).jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ontwikkelstadia_wespenpoppen.jpg",
         "alt": "곤충의 한살이 관련 사진 1",
@@ -5970,12 +6120,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "plant-life-cycle": {
     "cover": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mice_X_Y_chromosomes.jpg",
-      "alt": "식물의 한살이 관련 사진 1",
-      "credit": "Janice Y Ahn, Jeannie T Lee · CC BY 2.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Mice_X_Y_chromosomes.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Navy_Bean_Seed_to_Seedling_Germination.jpg/960px-Navy_Bean_Seed_to_Seedling_Germination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "식물의 한살이 대표 사진",
+      "credit": "B. Domangue · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Navy_Bean_Seed_to_Seedling_Germination.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Navy_Bean_Seed_to_Seedling_Germination.jpg/960px-Navy_Bean_Seed_to_Seedling_Germination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "식물의 한살이 대표 사진",
+        "credit": "B. Domangue · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Navy_Bean_Seed_to_Seedling_Germination.jpg"
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mice_X_Y_chromosomes.jpg",
         "alt": "식물의 한살이 관련 사진 1",
@@ -6282,12 +6438,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "gas-properties": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Purplesmoke.jpg/960px-Purplesmoke.jpg",
-      "alt": "기체의 성질 관련 사진 1",
-      "credit": "Macluskie · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Purplesmoke.jpg"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Congrats_bqt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "alt": "기체의 성질 대표 사진",
+      "credit": "Warren Denning · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Congrats_bqt.jpg"
     },
     "slides": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Congrats_bqt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "alt": "기체의 성질 대표 사진",
+        "credit": "Warren Denning · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Congrats_bqt.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Purplesmoke.jpg/960px-Purplesmoke.jpg",
         "alt": "기체의 성질 관련 사진 1",
@@ -6594,12 +6756,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "newton-laws": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg/960px-Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
-      "alt": "뉴턴의 운동 법칙 관련 사진 1",
-      "credit": "NASA · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Four-ball_carom_billiard_balls.jpg/960px-Four-ball_carom_billiard_balls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "뉴턴의 운동 법칙 대표 사진",
+      "credit": "Countakeshi · CC BY-SA 4.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Four-ball_carom_billiard_balls.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Four-ball_carom_billiard_balls.jpg/960px-Four-ball_carom_billiard_balls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "뉴턴의 운동 법칙 대표 사진",
+        "credit": "Countakeshi · CC BY-SA 4.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Four-ball_carom_billiard_balls.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg/960px-Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
         "alt": "뉴턴의 운동 법칙 관련 사진 1",
@@ -6894,12 +7062,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "star-universe": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/960px-The_Sun_in_white_light.jpg",
-      "alt": "별과 우주 관련 사진 1",
-      "credit": "Matúš Motlo · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stars_01_%28MK%29.jpg/960px-Stars_01_%28MK%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "별과 우주 대표 사진",
+      "credit": "Mathias Krumbholz · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Stars_01_(MK).jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stars_01_%28MK%29.jpg/960px-Stars_01_%28MK%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "별과 우주 대표 사진",
+        "credit": "Mathias Krumbholz · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Stars_01_(MK).jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/960px-The_Sun_in_white_light.jpg",
         "alt": "별과 우주 관련 사진 1",
@@ -7060,12 +7234,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "energy-conservation": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Joule%27s_Apparatus_%28Harper%27s_Scan%29.png/960px-Joule%27s_Apparatus_%28Harper%27s_Scan%29.png",
-      "alt": "역학적 에너지 보존 관련 사진 6",
-      "credit": "Jacob Abbott · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Joule%27s_Apparatus_(Harper%27s_Scan).png"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Loop_Coaster_MOMOnGA_helix_-_Yomiuriland.jpg/960px-Loop_Coaster_MOMOnGA_helix_-_Yomiuriland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "역학적 에너지 보존 대표 사진",
+      "credit": "Jeremy Thompson · CC BY 2.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Loop_Coaster_MOMOnGA_helix_-_Yomiuriland.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Loop_Coaster_MOMOnGA_helix_-_Yomiuriland.jpg/960px-Loop_Coaster_MOMOnGA_helix_-_Yomiuriland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "역학적 에너지 보존 대표 사진",
+        "credit": "Jeremy Thompson · CC BY 2.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Loop_Coaster_MOMOnGA_helix_-_Yomiuriland.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Joule%27s_Apparatus_%28Harper%27s_Scan%29.png/960px-Joule%27s_Apparatus_%28Harper%27s_Scan%29.png",
         "alt": "역학적 에너지 보존 관련 사진 6",
@@ -8240,12 +8420,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "chemistry-field": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/BeF2_glass.svg/960px-BeF2_glass.svg.png",
-      "alt": "화학 관련 사진 1",
-      "credit": "Silica.svg: *Silica.jpg: Jdrewitt / derivative work: NikNaks · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:BeF2_glass.svg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Birnenkolben.jpg/960px-Birnenkolben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "화학 대표 사진",
+      "credit": "Tinux · CC0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Birnenkolben.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Birnenkolben.jpg/960px-Birnenkolben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "화학 대표 사진",
+        "credit": "Tinux · CC0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Birnenkolben.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/BeF2_glass.svg/960px-BeF2_glass.svg.png",
         "alt": "화학 관련 사진 1",
@@ -10406,12 +10592,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "civil-engineering": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg",
-      "alt": "토목공학 관련 사진 4",
-      "credit": "Daniel Schwen · CC BY-SA 4.0 · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cincinnati-roebling-suspension-bridge.jpg/960px-Cincinnati-roebling-suspension-bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "토목공학 대표 사진",
+      "credit": "Derek Jensen (Tysto) · Public domain · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cincinnati-roebling-suspension-bridge.jpg/960px-Cincinnati-roebling-suspension-bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "토목공학 대표 사진",
+        "credit": "Derek Jensen (Tysto) · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/960px-Pont_du_Gard_BLS.jpg",
         "alt": "토목공학 관련 사진 3",
@@ -11272,12 +11464,18 @@ export const thingGalleries: Record<string, ThingGallery> = {
   },
   "operations-research": {
     "cover": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg/960px-Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg",
-      "alt": "운영연구 관련 사진 1",
-      "credit": "The original uploader was Bzuk at English Wikipedia. · Public domain · Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg"
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pantos_Logistics_-_Warehouse_picture.jpg/960px-Pantos_Logistics_-_Warehouse_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "운영연구 대표 사진",
+      "credit": "Romlogistics · CC BY-SA 3.0 · Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantos_Logistics_-_Warehouse_picture.jpg"
     },
     "slides": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pantos_Logistics_-_Warehouse_picture.jpg/960px-Pantos_Logistics_-_Warehouse_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "운영연구 대표 사진",
+        "credit": "Romlogistics · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Pantos_Logistics_-_Warehouse_picture.jpg"
+      },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg/960px-Liberator_B_Mk.I_in_RAF_service_23_03_05.jpg",
         "alt": "운영연구 관련 사진 1",
