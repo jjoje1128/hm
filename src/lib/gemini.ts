@@ -15,14 +15,14 @@ export async function askGemini(parts: Part[], json = false): Promise<string | n
   });
   let res: Response | undefined;
   for (const [i, model] of MODELS.entries()) {
-    // 첫 모델이 붐비면 20초 넘게 걸리기도 해서, 7초 안에 답이 없으면 다음 모델로 넘어갑니다.
+    // 첫 모델이 붐비면 20초 넘게 걸리기도 해서, 4초 안에 답이 없으면 다음 모델로 넘어갑니다.
     const last = i === MODELS.length - 1;
     try {
       res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: "POST",
         headers: { "content-type": "application/json", "x-goog-api-key": key },
         body,
-        signal: last ? undefined : AbortSignal.timeout(7000),
+        signal: last ? undefined : AbortSignal.timeout(4000),
       });
     } catch {
       continue;
