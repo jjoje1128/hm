@@ -53,6 +53,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <footer className="space-y-3 border-t border-slate-200/70 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
             <ViewSwitch />
             <p>손안의 박물관 · 사진으로 배우는 과학 원리</p>
+            <p className="mx-auto max-w-3xl px-4 leading-relaxed">
+              출처: 사진은 <a className="underline" href="https://commons.wikimedia.org">Wikimedia Commons</a>(사진마다 저작자·라이선스 표시) · AI 답변 Google Gemini API · 로그인·DB Supabase · Next.js · Vercel · 글꼴 Noto Sans KR, Fredoka(Google Fonts, SIL OFL)
+            </p>
           </footer>
         </div>
         <MobileNav />
