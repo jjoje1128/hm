@@ -7,9 +7,10 @@ type Props = {
   questions: QuizQuestion[];
   thingSlug: string;
   onSubmitScore?: (score: number, total: number) => void;
+  title?: string;
 };
 
-export default function Quiz({ questions, thingSlug, onSubmitScore }: Props) {
+export default function Quiz({ questions, thingSlug, onSubmitScore, title = "이해 확인 퀴즈" }: Props) {
   const [answers, setAnswers] = useState<(number | null)[]>(
     () => questions.map(() => null),
   );
@@ -49,7 +50,7 @@ export default function Quiz({ questions, thingSlug, onSubmitScore }: Props) {
           id={`quiz-${thingSlug}`}
           className="text-xl font-bold text-slate-800 dark:text-slate-100"
         >
-          이해 확인 퀴즈
+          {title}
         </h2>
         {submitted && (
           <p className="text-sm font-semibold text-teal-700 dark:text-teal-300">

@@ -8,6 +8,7 @@ import { TECH_TREES } from "@/data/tech-trees";
 import { getThingImage } from "@/data/thing-images";
 import type { Thing } from "@/data/things";
 import { useReadSlugs } from "@/lib/useReadSlugs";
+import { nextTopics } from "@/lib/nextTopics";
 
 type Line = { d: string; done: boolean };
 
@@ -19,6 +20,7 @@ export default function TechTree({ things }: { things: Thing[] }) {
   const { user, read } = useReadSlugs();
 
   const nodes = tree.tiers.flat();
+  const next = new Set(nextTopics(read, tree.id).map((n) => n.slug));
   const doneCount = nodes.filter(([s]) => read.has(s)).length;
 
   // 노드 위치를 재서 선수 → 다음 주제 연결선을 그립니다. PC는 왼쪽→오른쪽, 모바일은 위→아래.
@@ -124,6 +126,7 @@ export default function TechTree({ things }: { things: Thing[] }) {
               if (!t) return null;
               const img = getThingImage(slug);
               const done = read.has(slug);
+              const isNext = next.has(slug);
               return (
                 <Link
                   key={slug}
@@ -132,7 +135,9 @@ export default function TechTree({ things }: { things: Thing[] }) {
                   className={`group relative flex w-36 items-center gap-2 rounded-xl border bg-white p-1.5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md m:w-[4.6rem] m:flex-col m:gap-1 m:p-1 dark:bg-slate-900 ${
                     done
                       ? "border-teal-400 [&>span:not(:last-child)]:opacity-40"
-                      : "border-slate-200 hover:border-teal-300 dark:border-slate-700"
+                      : isNext
+                        ? "border-amber-400 ring-2 ring-amber-400/50"
+                        : "border-slate-200 hover:border-teal-300 dark:border-slate-700"
                   }`}
                 >
                   <span className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-slate-100 m:h-12 m:w-full dark:bg-slate-800">
@@ -146,6 +151,11 @@ export default function TechTree({ things }: { things: Thing[] }) {
                       {LEVELS.find((l) => l.id === t.level)?.short}
                     </span>
                   </span>
+                  {isNext && (
+                    <span className="absolute -top-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-amber-400 px-1.5 text-[9px] font-bold text-amber-950">
+                      다음 추천
+                    </span>
+                  )}
                   {done && (
                     <span className="absolute inset-0 flex items-center justify-center">
                       <span className="rounded-full bg-teal-600 px-2 py-0.5 text-[10px] font-bold text-white shadow">
