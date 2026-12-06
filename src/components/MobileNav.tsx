@@ -17,6 +17,9 @@ export default function MobileNav() {
       <Link href="/" className={item(path === "/")}>
         <span className="text-lg">🏛️</span>홈
       </Link>
+      <Link href="/photo" className={item(path === "/photo")}>
+        <span className="text-lg">📷</span>사진 질문
+      </Link>
       <Link href={user ? "/me" : "/login"} className={item(path === "/me" || path === "/login")}>
         <span className="text-lg">📒</span>
         {user ? "내 학습" : "로그인"}
