@@ -121,8 +121,8 @@ export default function ThingExplorer({ things }: { things: Thing[] }) {
                   : "text-slate-800 dark:text-slate-100"
               }`}
             >
-              <span className="m:hidden">테크트리</span>
-              <span className="hidden m:inline">트리</span>
+              <span className="m:hidden">원리 지도</span>
+              <span className="hidden m:inline">지도</span>
             </span>
             <span className="mt-1 block text-xs text-slate-500 m:hidden dark:text-slate-400">
               학습 경로 {TECH_TREES.length}개

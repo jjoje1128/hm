@@ -63,7 +63,7 @@ export default function TechTree({ things }: { things: Thing[] }) {
     <div className="space-y-4">
       <div className="rounded-2xl border border-slate-200/80 bg-white/70 p-4 dark:border-slate-700 dark:bg-slate-900/50">
         <h2 className="font-display text-lg font-bold text-slate-900 dark:text-white">
-          테크트리 학습 경로
+          원리 지도
         </h2>
         <p className="mt-1 text-sm leading-relaxed text-slate-600 m:text-xs dark:text-slate-300">
           원리는 서로 이어져 있어요. 앞 단계 주제를 알면 다음 주제가 쉬워집니다. 노드를 눌러 공부하고

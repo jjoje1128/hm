@@ -112,7 +112,7 @@ export default function MyLearningPage() {
 
       <section className={card}>
         <h2 className="font-display text-lg font-bold text-slate-900 dark:text-white">🧭 다음에 열어 볼 주제</h2>
-        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">테크트리에서 앞 단계를 다 읽은 주제예요. 지금 열면 이해가 쉬워요.</p>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">원리 지도에서 앞 단계를 다 읽은 주제예요. 지금 열면 이해가 쉬워요.</p>
         {(() => {
           const next = nextTopics(new Set((views ?? []).map((v) => v.slug))).slice(0, 8);
           return next.length ? (
@@ -131,7 +131,7 @@ export default function MyLearningPage() {
             </ul>
           ) : (
             <p className="mt-2 text-sm text-slate-500">
-              <Link href="/" className="text-teal-700 underline dark:text-teal-300">테크트리</Link>의 1단계 주제를 하나 읽으면 다음 주제를 추천해 드려요.
+              <Link href="/" className="text-teal-700 underline dark:text-teal-300">원리 지도</Link>의 1단계 주제를 하나 읽으면 다음 주제를 추천해 드려요.
             </p>
           );
         })()}
