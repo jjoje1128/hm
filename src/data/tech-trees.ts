@@ -1,4 +1,4 @@
-// 원리 지도: 원리가 이어지는 학습 경로. tiers는 앞 단계부터, 각 노드는 [주제 slug, ...선수 주제 slug].
+// 테크트리: 원리가 이어지는 학습 경로. tiers는 앞 단계부터, 각 노드는 [주제 slug, ...선수 주제 slug].
 export type TechTree = {
   id: string;
   title: string;

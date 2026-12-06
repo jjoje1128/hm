@@ -1,6 +1,6 @@
 import { TECH_TREES } from "@/data/tech-trees";
 
-/** 원리 지도에서 선수 주제를 모두 읽었지만 아직 안 읽은 주제 (= 다음에 열어 볼 주제). 경로 이름과 함께 돌려줍니다. */
+/** 테크트리에서 선수 주제를 모두 읽었지만 아직 안 읽은 주제 (= 다음에 열어 볼 주제). 경로 이름과 함께 돌려줍니다. */
 export function nextTopics(read: Set<string>, treeId?: string) {
   const out: { slug: string; tree: string; after: string[] }[] = [];
   const seen = new Set<string>();
