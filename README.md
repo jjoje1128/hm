@@ -49,7 +49,7 @@ npm run dev
 | 환경 변수 | 용도 | 어디서 쓰나 |
 | --- | --- | --- |
 | `GEMINI_API_KEY` | AI 선생님 | 서버 전용 |
-| `GEMINI_MODEL` | 모델 이름(선택, 기본 gemini-3.8-flash) | 서버 전용 |
+| `GEMINI_MODEL` | 모델 이름(선택, 기본 gemini-3.5-flash) | 서버 전용 |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase 프로젝트 주소 | 브라우저 |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Supabase 공개 키 | 브라우저 |
 
